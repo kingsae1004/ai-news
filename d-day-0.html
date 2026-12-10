@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12월 10일 AI 소식</title>
+<link rel="preload" href="https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Light.woff2") format("woff2");font-weight:300;font-display:swap}
+  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+  :root{
+    --paper:#fdfdfb; --ink:#1d2330; --soft:#5a6170; --faint:#9298a3; --rule:#e6e7ea;
+    --marker:#ffe45c; --link:#1d4fd8;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --paper:#1b1e24; --ink:#e7e9ee; --soft:#aab0bb; --faint:#6f7682; --rule:#2d313a;
+      --marker:#7a6a12; --link:#8db0ff; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Kakao Small Sans","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;font-size:16.5px;line-height:1.7;word-break:keep-all}
+  a{color:var(--link);text-underline-offset:3px}
+  a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+  mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
+
+  .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
+
+  .note{font-size:13px;color:var(--faint);margin:0 0 28px}
+
+  nav.top{display:flex;justify-content:space-between;font-size:14.5px;margin-bottom:40px}
+  nav.top a{text-decoration:none}
+  nav.top .off{color:var(--faint)}
+
+  h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
+  .when{color:var(--soft);font-size:15px;margin:0 0 30px}
+
+  .lede{font-size:clamp(18px,3.6vw,20px);line-height:1.75;margin:0 0 48px}
+
+  h2{font-size:15px;font-weight:700;color:var(--soft);margin:48px 0 6px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+
+  .item{display:grid;grid-template-columns:1fr;gap:2px;padding:18px 0;border-bottom:1px solid var(--rule)}
+  .item .src{font-size:13.5px;color:var(--faint)}
+  .item h3{font-size:18px;line-height:1.5;font-weight:700;margin:0}
+  .item h3 a{color:var(--ink);text-decoration:none}
+  .item h3 a:hover{text-decoration:underline}
+  .item p{margin:4px 0 0;color:var(--soft)}
+  .item .mine{margin-top:8px;color:var(--ink)}
+
+  @media (min-width:700px){
+    .page{padding-top:48px}
+    .item{grid-template-columns:128px 1fr;gap:0 24px}
+    .item .src{padding-top:3px}
+    .item .body{grid-column:2}
+  }
+
+  /* 달력 */
+  .cal{margin-top:64px}
+  .cal h2{margin-top:0}
+  .months{display:grid;grid-template-columns:1fr;gap:28px;margin-top:18px}
+  @media (min-width:560px){ .months{grid-template-columns:1fr 1fr} }
+  .month b{display:block;font-size:15px;margin-bottom:8px}
+  .grid{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font-size:14px}
+  .grid span,.grid a{padding:7px 0}
+  .grid .dow{color:var(--faint);font-size:12.5px}
+  .grid span{color:var(--faint);opacity:.55}
+  .grid a{text-decoration:none;color:var(--ink);border-radius:4px}
+  .grid a:hover{background:var(--rule)}
+  .grid a.today{background:var(--ink);color:var(--paper);font-weight:700}
+  .cal p{font-size:13.5px;color:var(--faint);margin:18px 0 0}
+
+  footer{margin-top:56px;font-size:13.5px;color:var(--faint)}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <p class="note">템플릿 예시입니다. 아래 기사 내용은 자리를 채우려고 넣은 가짜 문장이에요.</p>
+
+  <nav class="top" aria-label="날짜 이동">
+    <a href="d-day-1.html">12월 9일 소식 보기</a>
+    <span class="off">오늘이 최신</span>
+  </nav>
+
+  <h1>12월 10일 목요일,<br>AI 쪽에서 있었던 일</h1>
+  <p class="when">오전 7시에 정리 · 9개 골라 담음</p>
+
+  <p class="lede">
+    오늘은 영상 쪽 소식이 많았다. 큰 회사 두 곳이 긴 영상을 장면 단위로 이해하는 모델을 내놨고,
+    <mark>1B 이하 크기로 ARM 기기에서 돌아가는 모델</mark>도 하나 공개됐다.
+    국내에서는 통신사들의 AI 에이전트 경쟁 기사가 이어졌다.
+  </p>
+
+  <h2>모델과 연구</h2>
+
+  <article class="item">
+    <div class="src">매체 이름<br>3시간 전</div>
+    <div class="body">
+      <h3><a href="#">긴 영상을 장면별로 나눠 설명하는 멀티모달 모델 발표</a></h3>
+      <p>한 시간 넘는 영상을 넣으면 장면 경계와 등장 인물, 사물을 시간 코드와 함께 뽑아준다고 한다. 공개 벤치마크에서 기존 모델보다 높은 점수를 냈다.</p>
+      <p class="mine"><mark>장면 메타데이터 DB 구상에 바로 써볼 만하다.</mark></p>
+    </div>
+  </article>
+
+  <article class="item">
+    <div class="src">GeekNews<br>5시간 전</div>
+    <div class="body">
+      <h3><a href="#">ARM 보드에서 실시간으로 도는 1B 이하 언어 모델 공개</a></h3>
+      <p>양자화 버전 기준 메모리 600MB 안팎. 댓글에서는 한국어 품질은 아직 부족하다는 의견이 많았다.</p>
+    </div>
+  </article>
+
+  <h2>제품과 서비스</h2>
+
+  <article class="item">
+    <div class="src">GeekNews<br>8시간 전</div>
+    <div class="body">
+      <h3><a href="#">오픈소스 AI 영상 편집기 1.0 정식 출시</a></h3>
+      <p>자막 자동 생성, 컷 편집, 배경 제거를 한 화면에서 처리한다. MIT 라이선스.</p>
+    </div>
+  </article>
+
+  <h2>국내</h2>
+
+  <article class="item">
+    <div class="src">매체 이름<br>1시간 전</div>
+    <div class="body">
+      <h3><a href="#">통신 3사, 내년 AI 에이전트 서비스 확대 계획 밝혀</a></h3>
+      <p>IPTV 음성 검색과 고객센터 상담부터 적용한다는 내용이 공통으로 나왔다.</p>
+    </div>
+  </article>
+
+  <h2>영상과 SNS</h2>
+
+  <article class="item">
+    <div class="src">YouTube<br>12분 34초</div>
+    <div class="body">
+      <h3><a href="#">이번 주 AI 소식 정리 (채널 이름)</a></h3>
+      <p>새 모델 세 개를 직접 써보고 비교한 영상. 5분부터 보면 된다.</p>
+    </div>
+  </article>
+
+  <article class="item">
+    <div class="src">Instagram<br>@계정이름</div>
+    <div class="body">
+      <h3><a href="#">AI로만 만든 30초 광고 제작 과정</a></h3>
+      <p>이미지 생성부터 편집까지 쓴 도구 목록을 캡션에 정리해 뒀다.</p>
+    </div>
+  </article>
+
+  <section class="cal" aria-label="지난 소식">
+    <h2>지난 소식</h2>
+    <div class="months">
+      <div class="month">
+        <b>11월</b>
+        <div class="grid">
+          <span class="dow">일</span><span class="dow">월</span><span class="dow">화</span><span class="dow">수</span><span class="dow">목</span><span class="dow">금</span><span class="dow">토</span>
+          <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span>
+          <span>8</span><span>9</span><a href="d-day-30.html">10</a><a href="d-day-29.html">11</a><a href="d-day-28.html">12</a><a href="d-day-27.html">13</a><a href="d-day-26.html">14</a>
+          <a href="d-day-25.html">15</a><a href="d-day-24.html">16</a><a href="d-day-23.html">17</a><a href="d-day-22.html">18</a><a href="d-day-21.html">19</a><a href="d-day-20.html">20</a><a href="d-day-19.html">21</a>
+          <a href="d-day-18.html">22</a><a href="d-day-17.html">23</a><a href="d-day-16.html">24</a><a href="d-day-15.html">25</a><a href="d-day-14.html">26</a><a href="d-day-13.html">27</a><a href="d-day-12.html">28</a>
+          <a href="d-day-11.html">29</a><a href="d-day-10.html">30</a>
+        </div>
+      </div>
+      <div class="month">
+        <b>12월</b>
+        <div class="grid">
+          <span class="dow">일</span><span class="dow">월</span><span class="dow">화</span><span class="dow">수</span><span class="dow">목</span><span class="dow">금</span><span class="dow">토</span>
+          <span></span><span></span><a href="d-day-9.html">1</a><a href="d-day-8.html">2</a><a href="d-day-7.html">3</a><a href="d-day-6.html">4</a><a href="d-day-5.html">5</a>
+          <a href="d-day-4.html">6</a><a href="d-day-3.html">7</a><a href="d-day-2.html">8</a><a href="d-day-1.html">9</a><a class="today" href="d-day-0.html" aria-current="page">10</a><span>11</span><span>12</span>
+          <span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span>
+          <span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span>
+          <span>27</span><span>28</span><span>29</span><span>30</span><span>31</span>
+        </div>
+      </div>
+    </div>
+    <p>최근 31일치만 남겨둡니다. 그보다 오래된 날은 저장소 커밋 기록에서 볼 수 있어요.</p>
+  </section>
+
+  <footer>GeekNews, YouTube, Instagram, 뉴스 기사에서 골라 매일 아침 정리합니다.</footer>
+</div>
+</body>
+</html>
