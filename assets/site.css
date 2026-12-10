@@ -26,6 +26,12 @@ mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit
 .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
 @media (min-width:700px){ .page{padding-top:48px} }
 
+/* 로고 */
+.brand{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;
+  color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;letter-spacing:-.01em}
+.brand img{display:block;width:32px;height:32px}
+.brand:hover{text-decoration:underline}
+
 /* 상단 이동 링크 */
 nav.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}
 nav.top a{text-decoration:none}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AI 쪽에서 있었던 일">
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14" fill="#fdfdfb" stroke="#1d2330" stroke-width="3"/>
+  <rect x="7" y="33" width="50" height="15" rx="2" fill="#ffe45c" transform="rotate(-4 32 40)"/>
+  <path fill="#1d2330" fill-rule="evenodd" d="M10 52 L22 12 H30 L42 52 H34 L31.6 43.5 H20.4 L18 52 Z M22.6 36.5 H29.4 L26 24 Z"/>
+  <rect x="46" y="12" width="8" height="40" fill="#1d2330"/>
+</svg>

@@ -36,7 +36,8 @@ GeekNews를 중심으로 그날 올라온 AI 글을 모으고, 한 문단짜리 
 ```
 .
 ├── build.py          # data/ → index.html, d-day-*.html 생성기 (공통 컴포넌트 포함)
-├── assets/site.css   # 모든 페이지가 같이 쓰는 스타일
+├── assets/           # site.css(공통 스타일), logo.svg와 아이콘 PNG
+├── favicon.ico       # 브라우저 탭 아이콘
 ├── data/             # 날짜별 소식 데이터 (YYYY-MM-DD.json)
 ├── fonts/            # 카카오 작은글씨 웹폰트 (woff2)
 ├── tools/            # 처음 31일치 데이터를 만든 스크립트
@@ -97,7 +98,7 @@ GeekNews를 중심으로 그날 올라온 AI 글을 모으고, 한 문단짜리 
 
 | 함수 | 만드는 것 |
 | --- | --- |
-| `head()` | `<head>`, 폰트 미리 읽기, CSS 연결 |
+| `head()` | `<head>`, 파비콘, 폰트 미리 읽기, CSS 연결, 상단 로고 |
 | `top_nav()` | 맨 위 이동 링크 |
 | `masthead()` | 큰 제목, 날짜 줄, 요약 문단 |
 | `row()` | 목록 한 줄(왼쪽 메타 + 오른쪽 본문). 기사(`item_row`)와 날짜 목록(`day_row`)이 같이 씀 |

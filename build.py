@@ -67,11 +67,21 @@ def head(title, description=""):
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>{desc}
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#fdfdfb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b1e24" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="{e(title)}">
+<meta property="og:image" content="assets/logo-512.png">
 <link rel="preload" href="fonts/KakaoSmallSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <div class="page">
+
+  <a class="brand" href="index.html"><img src="assets/logo.svg" width="32" height="32" alt="">{SITE_NAME}</a>
 """
 
 
