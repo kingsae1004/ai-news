@@ -8,7 +8,8 @@
    "url": "https://alexwang.ai/posts/reasoning-as-pathfinding/",
    "topic": "https://news.hada.io/topic?id=37055",
    "points": 12,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "추론을 토큰 공간의 길 찾기로 보고, 강화학습이 정답으로 가는 경로의 확률을 어떻게 올리는지 설명한다."
   },
   {
    "cat": "model",
@@ -16,7 +17,8 @@
    "url": "https://machinelearning.apple.com/research/faster-retrieval",
    "topic": "https://news.hada.io/topic?id=37031",
    "points": 10,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "작은 신경망을 미리 학습시켜 벡터 검색(MIPS)의 속도와 정확도를 함께 높이는 Apple 연구다."
   },
   {
    "cat": "product",
@@ -24,7 +26,8 @@
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
    "topic": "https://news.hada.io/topic?id=37011",
    "points": 13,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "텍스트·이미지·오디오·영상·PDF를 한 입력으로 묶어 예/아니오 같은 질문 최대 1,000개를 한 번에 판단한다."
   },
   {
    "cat": "product",
@@ -32,7 +35,8 @@
    "url": "https://github.com/THU-MAIC/OpenMAIC",
    "topic": "https://news.hada.io/topic?id=37017",
    "points": 10,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "주제나 자료를 넣으면 슬라이드, 퀴즈, 시뮬레이션이 들어간 수업을 자동으로 만드는 칭화대 오픈소스다."
   },
   {
    "cat": "product",
@@ -40,7 +44,8 @@
    "url": "https://blog.atuin.sh/threads-agent-sessions/",
    "topic": "https://news.hada.io/topic?id=37009",
    "points": 9,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "셸 기록 도구 Atuin이 18.24부터 여러 머신의 코딩 에이전트 세션도 검색하고 이어서 실행할 수 있게 했다."
   },
   {
    "cat": "industry",
@@ -48,15 +53,17 @@
    "url": "https://ipo.anthropic.com/us/",
    "topic": "https://news.hada.io/topic?id=37054",
    "points": 5,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Class A 보통주 8억 2,500만 주를 주당 70~78달러에 공모하며, 일부는 기존 주주 매각분이다."
   },
   {
    "cat": "essay",
-   "title": "AI와 일할 때 가장 자주 던지는 질문: 지금 관성에 끌려가고 있는가?",
+   "title": "AI 에이전트와 일할 때 환각보다 무서운 건 '관성'",
    "url": "https://medium.com/@ibare/inertia-not-hallucination-working-with-ai-agents-247475c4986d",
    "topic": "https://news.hada.io/topic?id=37030",
    "points": 7,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "단계마다 그럴듯해 보여도 처음 전제를 의심하지 않고 밀고 나가는 문제가 더 자주 생긴다는 1년 경험담이다."
   },
   {
    "cat": "essay",
@@ -64,7 +71,8 @@
    "url": "https://www.reddit.com/r/ClaudeCode/comments/1xq2n3t/a_year_after_the_100_ai_mandate_nobody/",
    "topic": "https://news.hada.io/topic?id=37006",
    "points": 4,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "회사가 1년 전 AI 100% 사용을 의무화한 뒤 아무도 코드를 이해하지 못하게 됐다는 Reddit 글이다."
   },
   {
    "cat": "showgn",
@@ -72,7 +80,8 @@
    "url": "https://ssamtool.com",
    "topic": "https://news.hada.io/topic?id=37022",
    "points": 6,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "크롬에서 바로 쓰는 무료 영상 편집기로 설치·광고·워터마크가 없고, MCP로 Claude나 ChatGPT가 편집을 대신할 수 있다."
   }
  ]
 }

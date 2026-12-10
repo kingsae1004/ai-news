@@ -8,15 +8,17 @@
    "url": "https://cohere.com/blog/transcribe-2",
    "topic": "https://news.hada.io/topic?id=38563",
    "points": 12,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Apache 2.0 라이선스로 풀린 음성 인식 모델로, 한국어를 포함한 14개 언어를 지원하고 기기 안이나 자체 서버에서 돌릴 수 있다."
   },
   {
    "cat": "model",
-   "title": "AI 수학은 어떤 모습인가: n log n보다 빠른 정수 곱셈 알고리듬 살펴보기",
+   "title": "비탈릭 부테린, AI가 찾은 'n log n보다 빠른 곱셈' 알고리듬이 실제로는 왜 못 쓰이는지 설명",
    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
    "topic": "https://news.hada.io/topic?id=38550",
    "points": 10,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "이론상 더 빠르지만 실제 계산에서는 쓰기 어려운 이유를 따라가며 AI가 하는 수학이 어떤 모습인지 보여 준다."
   },
   {
    "cat": "industry",
@@ -24,7 +26,8 @@
    "url": "https://intrect.io/research/ai-music-index-2026/",
    "topic": "https://news.hada.io/topic?id=38593",
    "points": 3,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "멜론 국내 신보 6,652곡을 포렌식 분석 도구로 조사해 AI가 만든 곡이 얼마나 섞여 있는지 수치로 냈다."
   },
   {
    "cat": "essay",
@@ -32,7 +35,8 @@
    "url": "https://news.ycombinator.com/item?id=50796504",
    "topic": "https://news.hada.io/topic?id=38581",
    "points": 8,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "회사에서 AI 작업 방식을 공유해 보니 'AI를 잘 쓰는 능력'이란 게 따로 없는 것 같다는 생각이 들었다는 질문형 토론이다."
   },
   {
    "cat": "essay",
@@ -40,15 +44,17 @@
    "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
    "topic": "https://news.hada.io/topic?id=38572",
    "points": 6,
-   "source": "GeekNews · New Yorker"
+   "source": "GeekNews · New Yorker",
+   "desc": "SNS 시대 전 세계 카페·숙소가 비슷해진 'AirSpace' 현상이 AI 시대에 더 심해진다고 분석한 New Yorker 글이다."
   },
   {
    "cat": "essay",
-   "title": "어쩌면 병목은 암기가 될 수도 (Anki와 AI Agent)",
+   "title": "AI가 있으면 암기는 덜 중요해질까? Anki 사용자의 고민",
    "url": "https://thinkingsian.com/anki-with-ai",
    "topic": "https://news.hada.io/topic?id=38603",
    "points": 3,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "간격 반복 암기 도구 Anki를 AI 에이전트와 함께 쓰며 무엇을 외워야 하는지 다시 생각해 본 글이다."
   },
   {
    "cat": "showgn",
@@ -56,7 +62,8 @@
    "url": "https://news.hada.io/topic?id=38592",
    "topic": "https://news.hada.io/topic?id=38592",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "콕탈 옥창훈이 만든 앱으로, AI가 성향이 맞는 사람을 찾아 연결해 준다."
   }
  ]
 }

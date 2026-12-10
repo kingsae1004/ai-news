@@ -24,7 +24,7 @@
   a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
   mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
   .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-  nav.top{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;margin-bottom:40px}
+  nav.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}
   nav.top a{text-decoration:none}
   nav.top .off{color:var(--faint)}
   h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
@@ -68,6 +68,7 @@
 
   <nav class="top" aria-label="날짜 이동">
     <a href="d-day-7.html">12월 3일 소식 보기</a>
+    <a href="index.html">31일 목록</a>
     <a href="d-day-5.html">12월 5일 소식 보기</a>
   </nav>
 
@@ -82,6 +83,7 @@
     <div class="src">GeekNews<br>6점</div>
     <div class="body">
       <h3><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener">Qwen4-35B-A3B - 100만 토큰 컨텍스트를 지원하는 멀티모달 MoE 모델</a></h3>
+      <p>텍스트·이미지·동영상을 입력받는 350억 파라미터 모델로 Apache-2.0 가중치가 공개됐다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38350" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -89,7 +91,8 @@
   <article class="item">
     <div class="src">GeekNews<br>2점</div>
     <div class="body">
-      <h3><a href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener">Welcome Qwen 4: Cutting-edge intelligence on-device</a></h3>
+      <h3><a href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener">Hugging Face가 소개한 Qwen 4 - 기기 안에서 돌리는 멀티모달 MoE</a></h3>
+      <p>여러 종류의 입력을 처음부터 받도록 설계한 Qwen의 차세대 구조를 설명한다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38356" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -98,6 +101,7 @@
     <div class="src">GeekNews<br>3점</div>
     <div class="body">
       <h3><a href="https://github.com/MiniMax-AI/MiniMax-M4" target="_blank" rel="noopener">MiniMax M4 발표 - 100만 토큰을 지원하는 멀티모달 MoE 모델</a></h3>
+      <p>전체 2조 7,400억 파라미터 MoE 모델로 텍스트·이미지·동영상을 받는다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38318" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -106,6 +110,7 @@
     <div class="src">GeekNews<br>4점</div>
     <div class="body">
       <h3><a href="https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090" target="_blank" rel="noopener">DeepSeek-V4.1-Flash 748B를 RTX 4090 한 장과 RAM 약 470GiB로 실행</a></h3>
+      <p>재양자화 없이 공식 가중치를 그대로 RTX 4090 24GB 한 장과 EPYC CPU로 돌린 실험이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38342" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -114,6 +119,7 @@
     <div class="src">GeekNews<br>13점</div>
     <div class="body">
       <h3><a href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html" target="_blank" rel="noopener">오픈 웨이트 모델은 얼마나 뒤처져 있을까?</a></h3>
+      <p>Artificial Analysis 지표로 보면 공개 가중치 모델은 비공개 모델보다 출시 시점에 약 2~6개월 뒤처져 있었다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38323" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -124,6 +130,7 @@
     <div class="src">GeekNews<br>2점</div>
     <div class="body">
       <h3><a href="https://claude.com/resources/articles/introducing-personal-finance-in-claude" target="_blank" rel="noopener">Personal Finance in Claude - 은행과 카드 계좌를 연결해 개인 재무를 묻는 기능</a></h3>
+      <p>연결한 은행·카드 계좌의 잔액과 거래 내역을 바탕으로 금융 질문에 답하고 낯선 용어를 설명한다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38372" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -132,6 +139,7 @@
     <div class="src">GeekNews<br>5점</div>
     <div class="body">
       <h3><a href="https://github.com/davidtemkin/declarelang" target="_blank" rel="noopener">Declare - 사람과 AI 에이전트를 위한 선언형 UI 언어</a></h3>
+      <p>화면 구조·상태·레이아웃·애니메이션은 한 파일에 선언하고, 동작과 계산은 TypeScript로 쓰는 UI 언어다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38335" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -142,6 +150,7 @@
     <div class="src">GeekNews<br>14점</div>
     <div class="body">
       <h3><a href="https://anil.recoil.org/notes/ai-prepping" target="_blank" rel="noopener">AI 시대에 대비해 지금 할 수 있는 일</a></h3>
+      <p>AI가 생활 서비스에 깊이 들어오기 전에 이메일과 계정 복구 수단을 직접 챙기고, AI에 보여 줄 정보를 고르는 습관을 들이자고 제안한다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38357" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -150,6 +159,7 @@
     <div class="src">GeekNews<br>12점</div>
     <div class="body">
       <h3><a href="https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem" target="_blank" rel="noopener">AI 도입은 조직 설계의 문제다</a></h3>
+      <p>AI 사용을 강제하기보다 업무 방식과 책임 배분을 바꾸지 않으면 병목만 생긴다는 주장이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38312" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -160,6 +170,7 @@
     <div class="src">GeekNews<br>2점</div>
     <div class="body">
       <h3><a href="https://news.hada.io/topic?id=38346" target="_blank" rel="noopener">Show GN: 쇼츠 속 그 목소리를 쓸 수 있는 타입캐스트 공식 ChatGPT 플러그인</a></h3>
+      <p>쇼츠에서 많이 쓰이는 AI 목소리를 ChatGPT 안에서 바로 쓸 수 있게 한 타입캐스트의 공식 플러그인이다.</p>
     </div>
   </article>
 

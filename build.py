@@ -146,15 +146,82 @@ def main():
         data = json.loads(files[d].read_text(encoding="utf-8"))
         n = (today - d).days
         (ROOT / f"d-day-{n}.html").write_text(page(d, data, today, available, cal), encoding="utf-8")
-    (ROOT / "index.html").write_text(INDEX, encoding="utf-8")
+    entries = []
+    for d in sorted(available, reverse=True):
+        data = json.loads(files[d].read_text(encoding="utf-8"))
+        n = (today - d).days
+        label = "오늘" if n == 0 else ("어제" if n == 1 else f"{n}일 전")
+        entries.append(
+            f'  <article class="day">\n'
+            f'    <div class="src"><a href="d-day-{n}.html">{kdate(d, False)}</a><br>{WEEKDAYS[d.weekday()]}요일 · {label}</div>\n'
+            f'    <div class="body">\n'
+            f'      <p>{lede_html(data["lede"])}</p>\n'
+            f'      <p class="more"><a href="d-day-{n}.html">{len(data["items"])}개 소식 보기</a></p>\n'
+            f'    </div>\n'
+            f'  </article>')
+    style = TEMPLATE[TEMPLATE.index("<style>"):TEMPLATE.index("</style>") + 8].format(font=FONT_BASE)
+    (ROOT / "index.html").write_text(INDEX.format(
+        style=style, font=FONT_BASE, year=today.year,
+        range=f"{kdate(min(available), False)} ~ {kdate(today, False)}",
+        days="\n\n".join(entries), calendar=cal, count=len(available),
+    ), encoding="utf-8")
     print(f"D-0 = {today}, 페이지 {len(available)}개 생성")
 
 
 INDEX = """<!DOCTYPE html>
-<html lang="ko"><head><meta charset="UTF-8">
-<meta http-equiv="refresh" content="0; url=d-day-0.html">
-<title>AI 소식</title></head>
-<body><a href="d-day-0.html">오늘의 AI 소식으로 이동</a></body></html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 쪽에서 있었던 일 - 최근 31일</title>
+<meta name="description" content="GeekNews, YouTube, Instagram에서 고른 AI 소식을 매일 아침 한 페이지로 정리합니다.">
+<link rel="preload" href="{font}/KakaoSmallSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+{style}
+<style>
+  .day{{display:grid;grid-template-columns:1fr;gap:2px;padding:20px 0;border-bottom:1px solid var(--rule)}}
+  .day .src{{font-size:13.5px;color:var(--faint)}}
+  .day .src a{{color:var(--ink);font-weight:700;font-size:17px;text-decoration:none}}
+  .day .src a:hover{{text-decoration:underline}}
+  .day p{{margin:6px 0 0}}
+  .day .more{{font-size:14px}}
+  @media (min-width:700px){{
+    .day{{grid-template-columns:128px 1fr;gap:0 24px}}
+    .day .body p:first-child{{margin-top:0}}
+  }}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <nav class="top" aria-label="바로 가기">
+    <a href="d-day-0.html">오늘 소식 바로 보기</a>
+    <a href="https://github.com/kingsae1004/ai-news">GitHub 저장소</a>
+  </nav>
+
+  <h1>AI 쪽에서 있었던 일</h1>
+  <p class="when">{range} · {count}일치</p>
+
+  <p class="lede">GeekNews를 중심으로 YouTube와 Instagram에서 고른 AI 소식을 매일 아침 한 페이지로 정리합니다. 날짜를 누르면 그날 소식 전체를 볼 수 있어요.</p>
+
+  <h2>날짜별 요약</h2>
+
+{days}
+
+  <section class="cal" aria-label="달력">
+    <h2>달력으로 찾기</h2>
+    <div class="months">
+{calendar}
+    </div>
+    <p>최근 31일치만 남겨둡니다. 그보다 오래된 날은 저장소 커밋 기록에서 볼 수 있어요.</p>
+  </section>
+
+  <footer>
+    <p>매일 아침 6시 전후에 새 소식이 추가됩니다.</p>
+    <p class="copy">© {year} kingsae (<a href="mailto:kingsae1004@gmail.com">kingsae1004@gmail.com</a>)</p>
+  </footer>
+</div>
+</body>
+</html>
 """
 
 TEMPLATE = """<!DOCTYPE html>
@@ -183,7 +250,7 @@ TEMPLATE = """<!DOCTYPE html>
   a:focus-visible{{outline:2px solid var(--link);outline-offset:3px}}
   mark{{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}}
   .page{{max-width:720px;margin:0 auto;padding:28px 20px 60px}}
-  nav.top{{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;margin-bottom:40px}}
+  nav.top{{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}}
   nav.top a{{text-decoration:none}}
   nav.top .off{{color:var(--faint)}}
   h1{{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}}
@@ -227,6 +294,7 @@ TEMPLATE = """<!DOCTYPE html>
 
   <nav class="top" aria-label="날짜 이동">
     {prev}
+    <a href="index.html">31일 목록</a>
     {next}
   </nav>
 

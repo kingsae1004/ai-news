@@ -24,7 +24,7 @@
   a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
   mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
   .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-  nav.top{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;margin-bottom:40px}
+  nav.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}
   nav.top a{text-decoration:none}
   nav.top .off{color:var(--faint)}
   h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
@@ -68,6 +68,7 @@
 
   <nav class="top" aria-label="날짜 이동">
     <a href="d-day-6.html">12월 4일 소식 보기</a>
+    <a href="index.html">31일 목록</a>
     <a href="d-day-4.html">12월 6일 소식 보기</a>
   </nav>
 
@@ -82,6 +83,7 @@
     <div class="src">GeekNews<br>6점</div>
     <div class="body">
       <h3><a href="https://bfl.ai/blog/flux-3-1" target="_blank" rel="noopener">FLUX 3.1 Image - 3초 이미지 생성과 정밀 편집을 지원하는 모델</a></h3>
+      <p>1메가픽셀은 3초, 16메가픽셀은 15초 안에 만들고 정밀 편집도 된다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38391" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -89,7 +91,8 @@
   <article class="item">
     <div class="src">GeekNews<br>1점</div>
     <div class="body">
-      <h3><a href="https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf" target="_blank" rel="noopener">OpenAI: 매끄러운 4차원 푸앵카레 추측의 반증 [pdf]</a></h3>
+      <h3><a href="https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf" target="_blank" rel="noopener">OpenAI 수학팀, 매끄러운 4차원 푸앵카레 추측을 반증했다는 논문 공개 [pdf]</a></h3>
+      <p>Khovanov 호몰로지로 이색 4차원 구면을 찾아냈다는 프리프린트다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38414" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -98,6 +101,7 @@
     <div class="src">GeekNews<br>New Scientist<br>1점</div>
     <div class="body">
       <h3><a href="https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/" target="_blank" rel="noopener">OpenAI 행렬 곱셈 논문에 컴퓨터 과학의 또 다른 난제 해법이 숨어 있었다</a></h3>
+      <p>OpenAI가 행렬 곱셈 지수 ω=9/4를 증명한 논문에서 외부 연구자들이 &#x27;목록에 같은 항목이 있는지&#x27; 판별하는 오래된 회로 문제의 해법도 찾아냈다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38416" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -108,6 +112,7 @@
     <div class="src">GeekNews<br>1점</div>
     <div class="body">
       <h3><a href="https://www.anthropic.com/research/honeytokens" target="_blank" rel="noopener">허니토큰으로 AI 에이전트를 작업 범위 안에 가두기</a></h3>
+      <p>Anthropic 레드팀이 일부러 미끼 토큰을 심어 두고, 에이전트가 맡은 범위를 넘어 건드리면 바로 멈추게 하는 방법을 제안했다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38417" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -118,6 +123,7 @@
     <div class="src">GeekNews<br>Guardian<br>2점</div>
     <div class="body">
       <h3><a href="https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off" target="_blank" rel="noopener">OpenAI 매출 목표 미달 우려에 기술주 매도세 확산</a></h3>
+      <p>WSJ 보도에 따르면 9월 이후 매출 확대가 막혀 내부 목표에 못 미치고 있으며 GPT-6.2 성과도 부진하다고 한다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38384" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -125,7 +131,8 @@
   <article class="item">
     <div class="src">GeekNews<br>5점</div>
     <div class="body">
-      <h3><a href="https://tornikeo.com/your-attention-costs-100k/" target="_blank" rel="noopener">AI 제품이 X에서 입소문을 타는 데 드는 비용, 10만 달러</a></h3>
+      <h3><a href="https://tornikeo.com/your-attention-costs-100k/" target="_blank" rel="noopener">X에서 입소문 난 AI 제품들 뒤에 유료 마케팅 대행사가 있었다</a></h3>
+      <p>Jev·Griffin·Tacit·Truffle 출시 때 Doomers AI라는 대행사가 참여했고, 비용은 10만 달러 수준이었다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38419" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -136,6 +143,7 @@
     <div class="src">GeekNews<br>18점</div>
     <div class="body">
       <h3><a href="https://dmitryfrank.com/articles/ai_for_coding_in_2026" target="_blank" rel="noopener">코딩과 바이브 코딩 사이의 스펙트럼</a></h3>
+      <p>AI를 쓰냐 안 쓰냐가 아니라, 사람이 설계와 코드를 얼마나 이해하고 책임지느냐에 따라 연속된 단계가 있다고 설명한다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38410" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -146,6 +154,7 @@
     <div class="src">GeekNews<br>2점</div>
     <div class="body">
       <h3><a href="https://news.hada.io/topic?id=38415" target="_blank" rel="noopener">Show GN: 로컬 Qwen4 한국어 답의 한자 섞임, logit_bias 로 60건 중 0건까지 줄인 측정</a></h3>
+      <p>로컬 Qwen4 35B가 한국어 답에 한자를 섞는 문제를 질문 60개로 재고, logit_bias로 0건까지 줄였다.</p>
     </div>
   </article>
 

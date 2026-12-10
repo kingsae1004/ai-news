@@ -8,7 +8,8 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
    "topic": "https://news.hada.io/topic?id=37068",
    "points": 14,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "깊은 추론용 Carbon·Argon 아래에서 일상 코딩과 에이전트 작업을 빠르게 처리하는 모델이다."
   },
   {
    "cat": "model",
@@ -16,7 +17,8 @@
    "url": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer",
    "topic": "https://news.hada.io/topic?id=37100",
    "points": 7,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Qwen 기반 145B/120B 가중치와 로컬 추론 엔진을 공개해 개인 컴퓨터에서 코딩·에이전트 작업을 돌리게 한다."
   },
   {
    "cat": "product",
@@ -24,7 +26,8 @@
    "url": "https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/",
    "topic": "https://news.hada.io/topic?id=37077",
    "points": 8,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Orchestrator가 한 코딩 세션 안에서도 작업 단계에 따라 Carbon과 Hydrogen을 바꿔 가며 쓴다."
   },
   {
    "cat": "product",
@@ -32,7 +35,8 @@
    "url": "https://developer.apple.com/foundation-models-framework/",
    "topic": "https://news.hada.io/topic?id=37098",
    "points": 4,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Apple 온디바이스 모델, Private Cloud Compute, Claude, Gemini를 같은 Swift API로 부를 수 있다."
   },
   {
    "cat": "product",
@@ -40,7 +44,8 @@
    "url": "https://github.com/arcee-ai/nac",
    "topic": "https://news.hada.io/topic?id=37085",
    "points": 7,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "실험·모델 학습·인프라 구축처럼 오래 걸리는 작업이 처음 목표에서 벗어나지 않게 하는 오픈소스 에이전트 하네스다."
   },
   {
    "cat": "essay",
@@ -48,15 +53,17 @@
    "url": "https://brunch.co.kr/@17a5cc92f24e4d6/454",
    "topic": "https://news.hada.io/topic?id=37105",
    "points": 3,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "영업직 비개발자가 GeekNews에 물었던 질문 세 가지와 받은 답을 정리했다. AI가 쓴 메일 이야기도 들어 있다."
   },
   {
    "cat": "essay",
-   "title": "자애로운 수출 통제 기계",
+   "title": "아모데이 에세이를 패러디해 수출 통제 찬성론을 비꼰 글",
    "url": "https://mercuriusdream.com/loving-controls/",
    "topic": "https://news.hada.io/topic?id=37088",
    "points": 3,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "'Machines of Loving Grace'를 흉내 내어 극단적 AI 안전론자들이 수출 통제를 무조건 지지한다고 풍자한다."
   },
   {
    "cat": "showgn",
@@ -64,7 +71,8 @@
    "url": "https://news.hada.io/topic?id=37099",
    "topic": "https://news.hada.io/topic?id=37099",
    "points": 6,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "오픈 모델을 RTX 4090 한 장에서 직접 돌려 잰 속도, VRAM, 정확도, 라이선스를 모은 사이트다."
   }
  ]
 }

@@ -24,7 +24,7 @@
   a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
   mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
   .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-  nav.top{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;margin-bottom:40px}
+  nav.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}
   nav.top a{text-decoration:none}
   nav.top .off{color:var(--faint)}
   h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
@@ -68,6 +68,7 @@
 
   <nav class="top" aria-label="날짜 이동">
     <a href="d-day-12.html">11월 28일 소식 보기</a>
+    <a href="index.html">31일 목록</a>
     <a href="d-day-10.html">11월 30일 소식 보기</a>
   </nav>
 
@@ -82,6 +83,7 @@
     <div class="src">GeekNews<br>The Times<br>5점</div>
     <div class="body">
       <h3><a href="https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8" target="_blank" rel="noopener">AI가 공개키 암호를 위협할 수 있다고 수학자들이 경고</a></h3>
+      <p>AI가 수십 년 묵은 수학 문제를 잇따라 풀면서 공개키 암호의 수학적 기반이 흔들릴 수 있다는 경고가 나왔다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38021" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -90,6 +92,7 @@
     <div class="src">GeekNews<br>20점</div>
     <div class="body">
       <h3><a href="https://revfactory.github.io/slotbound-case-study/" target="_blank" rel="noopener">슬롯바운드 - AI로 만들고 약 20억 매출을 낸 1인 개발 게임</a></h3>
+      <p>게임 개발 경험이 없던 대표가 AI로 3×3 슬롯 기반 게임을 만들어 392일 만에 스팀에 냈고 약 20억 원 매출을 올렸다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38029" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -100,6 +103,7 @@
     <div class="src">GeekNews<br>5점</div>
     <div class="body">
       <h3><a href="https://ryo.lu/journal/the-race-is-not-inevitable" target="_blank" rel="noopener">AI 개발 경쟁은 불가피하지 않다</a></h3>
+      <p>이제 원하는 걸 설명만 하면 완성품이 나오니 AI 개발 경쟁도 &#x27;어쩔 수 없는 흐름&#x27;이 아니라 선택이라고 말한다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38022" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -109,7 +113,8 @@
   <article class="item">
     <div class="src">YouTube<br>18점</div>
     <div class="body">
-      <h3><a href="https://www.youtube.com/watch?v=O_zcc6Xl12g" target="_blank" rel="noopener">모든 코드가 엉망이다, 내 코드만 빼고</a></h3>
+      <h3><a href="https://www.youtube.com/watch?v=O_zcc6Xl12g" target="_blank" rel="noopener">Grok Bot 팀, 에이전트가 한 달 PR 3,000건을 병합하게 만든 방법</a></h3>
+      <p>에이전트가 사람 없이 밤새 PR을 병합할 수 있는 환경을 만드는 데 6개월이 걸린 과정을 소개한 영상이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38035" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -120,6 +125,7 @@
     <div class="src">GeekNews<br>8점</div>
     <div class="body">
       <h3><a href="https://news.hada.io/topic?id=38055" target="_blank" rel="noopener">Show GN: agent-kakao - AI 에이전트가 카카오톡을 읽고 보내는 CLI·MCP 서버</a></h3>
+      <p>Claude Code 같은 에이전트가 Windows·macOS 카카오톡 데스크톱 앱의 대화방을 읽고 메시지를 보낼 수 있게 한다.</p>
     </div>
   </article>
 
@@ -127,6 +133,7 @@
     <div class="src">GeekNews<br>2점</div>
     <div class="body">
       <h3><a href="https://news.hada.io/topic?id=38056" target="_blank" rel="noopener">Show GN: AI Manga Translator - 만화·웹툰 페이지를 말풍선 모양 그대로 번역해 주는 서비스</a></h3>
+      <p>만화·웹툰 페이지를 말풍선 모양 그대로 번역하는 서비스로, 1인 개발자가 9개월째 운영 중이다.</p>
     </div>
   </article>
 
@@ -134,6 +141,7 @@
     <div class="src">GeekNews<br>2점</div>
     <div class="body">
       <h3><a href="https://news.hada.io/topic?id=38040" target="_blank" rel="noopener">Show GN: 폰에서 집 PC의 Claude Code 세션 이어 보기 – DeepLink 원격 터미널(베타)</a></h3>
+      <p>집 Windows PC에서 돌고 있는 Claude Code·Codex 세션을 폰에서 이어 보는 원격 터미널 베타다.</p>
     </div>
   </article>
 

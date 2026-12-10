@@ -24,7 +24,7 @@
   a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
   mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
   .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-  nav.top{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;margin-bottom:40px}
+  nav.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}
   nav.top a{text-decoration:none}
   nav.top .off{color:var(--faint)}
   h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
@@ -68,6 +68,7 @@
 
   <nav class="top" aria-label="날짜 이동">
     <a href="d-day-24.html">11월 16일 소식 보기</a>
+    <a href="index.html">31일 목록</a>
     <a href="d-day-22.html">11월 18일 소식 보기</a>
   </nav>
 
@@ -82,6 +83,7 @@
     <div class="src">GeekNews<br>32점</div>
     <div class="body">
       <h3><a href="https://developer.chrome.com/blog/modern-web-guidance-v1?hl=ko" target="_blank" rel="noopener">Modern Web Guidance 1.0 - 코딩 에이전트에 최신 웹 개발 지침을 제공하는 스킬 모음</a></h3>
+      <p>크롬 팀이 코딩 에이전트에 최신 웹 플랫폼 지식과 브라우저 호환성 데이터를 넣어 성능·접근성·보안을 챙기게 한다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37324" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -90,6 +92,7 @@
     <div class="src">GeekNews<br>10점</div>
     <div class="body">
       <h3><a href="https://github.com/antvis/AVA" target="_blank" rel="noopener">AVA - AI 에이전트용 데이터 분석 및 시각화 프레임워크</a></h3>
+      <p>자연어로 데이터를 분석하고 차트를 그리는 기능을 앱이나 AI 에이전트에 붙이는 JavaScript 프레임워크다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37317" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -98,6 +101,7 @@
     <div class="src">GeekNews<br>4점</div>
     <div class="body">
       <h3><a href="https://opencode.ai/product/browse" target="_blank" rel="noopener">OpenCode Browse - 쓰던 브라우저를 코딩 에이전트에 연결하는 도구</a></h3>
+      <p>크롬 확장과 MCP 서버로, 코딩 에이전트가 내가 쓰던 브라우저의 로그인 상태와 확장을 그대로 쓸 수 있게 한다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37333" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -108,6 +112,7 @@
     <div class="src">GeekNews<br>45점</div>
     <div class="body">
       <h3><a href="https://zonderlabs.com/slop" target="_blank" rel="noopener">AI 슬롭은 왜 이렇게 읽기 짜증날까?</a></h3>
+      <p>단어는 다 아는데 누가 무엇을 했는지, 요점이 뭔지 다시 따져야 하는 불명확한 문장 때문이라고 분석한다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37316" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -116,6 +121,7 @@
     <div class="src">GeekNews<br>8점</div>
     <div class="body">
       <h3><a href="https://brunch.co.kr/@hongchanchoi/20" target="_blank" rel="noopener">AI 시대, 전 이제 뭘 해야 하나요? : 바뀐 것과 바뀌지 않은 것</a></h3>
+      <p>AI 시대에 무엇을 해야 할지 고민하며, 바뀐 것과 바뀌지 않은 것을 나눠 독자 의견을 구하는 브런치 글이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37310" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -124,6 +130,7 @@
     <div class="src">GeekNews<br>6점</div>
     <div class="body">
       <h3><a href="https://neuseunhan.pages.dev/ai/llm-wiki-half-year/" target="_blank" rel="noopener">카파시식 LLM 위키를 업무에 반년 운영하며 남은 규칙과 실패</a></h3>
+      <p>카파시가 제안한, AI가 원본을 요약·연결해 둔 위키를 계속 고쳐 쓰는 방식을 업무에 반년 써 본 규칙과 실패담이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37331" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -132,6 +139,7 @@
     <div class="src">GeekNews<br>5점</div>
     <div class="body">
       <h3><a href="https://velog.io/@doolyk/coding-agent-deletion-incidents-shell-analysis" target="_blank" rel="noopener">코딩 에이전트 삭제 사고 10건, 실행된 셸 명령으로 본 원인과 안전한 형태</a></h3>
+      <p>9~11월 Claude Code·Codex·Antigravity·opencode에서 공개된 삭제 사고 10건의 실제 실행 명령을 분석했다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37349" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -142,6 +150,7 @@
     <div class="src">GeekNews<br>9점</div>
     <div class="body">
       <h3><a href="https://news.hada.io/topic?id=37312" target="_blank" rel="noopener">Show GN: Taskhand - 한 번 해 보이면 따라 하는 Windows 업무 자동화 (로컬 AI 내장·무료)</a></h3>
+      <p>웹 작업, 엑셀·CSV 정리, 폴더 백업을 한 번 해 보이면 따라 하는 무료 Windows 자동화 도구로, 로컬 AI가 들어 있다.</p>
     </div>
   </article>
 
@@ -149,6 +158,7 @@
     <div class="src">GeekNews<br>8점</div>
     <div class="body">
       <h3><a href="https://news.hada.io/topic?id=37309" target="_blank" rel="noopener">Show GN: docs-suit - 문서 종류와 읽는 사람에 맞춰 AI 글쓰기 지침을 조립하는 한국어 도구</a></h3>
+      <p>굵은 라벨·이모지·상투적인 첫 문장 같은 AI 글 버릇을 막는 지침을 문서 종류와 독자에 맞춰 조립해 준다.</p>
     </div>
   </article>
 

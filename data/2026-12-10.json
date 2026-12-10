@@ -9,23 +9,25 @@
    "topic": "https://news.hada.io/topic?id=38696",
    "points": 1,
    "source": "GeekNews",
-   "desc": "영국 AI 보안연구소(AISI)가 새로 만든 사이버 공격 평가 환경에서 나온 결과다."
+   "desc": "영국 AI 보안연구소가 모의 기업망 3곳을 공격하게 해 봤더니, 공개 가중치 모델 Kimi K3.1 Pro가 6월 기준 최상위 비공개 모델인 Claude Mythos 5와 비슷한 수준을 보였다."
   },
   {
    "cat": "model",
-   "title": "Theta - 신경망 5만 개의 가중치로 학습한 파운데이션 모델",
+   "title": "Theta - AI 모델의 가중치를 압축했다가 다시 실행 가능한 모델로 되살리는 모델",
    "url": "https://weightspacelabs.ai/theta/",
    "topic": "https://news.hada.io/topic?id=38683",
    "points": 1,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Hugging Face에서 모은 모델 5만 개의 가중치를 학습 데이터로 썼다."
   },
   {
    "cat": "industry",
-   "title": "Anthropic, Claude의 보안 시스템 해킹 악용 차단 추진",
+   "title": "Anthropic, Claude가 암호 체계 공격 기법 개발에 쓰이지 않도록 안전장치 강화",
    "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
    "topic": "https://news.hada.io/topic?id=38690",
    "points": 1,
-   "source": "GeekNews · BBC"
+   "source": "GeekNews · BBC",
+   "desc": "Claude Fable 등에 디지털 인프라 암호를 공격하는 방법을 만드는 요청을 막는 정책과 장치를 적용한다."
   },
   {
    "cat": "industry",
@@ -33,31 +35,35 @@
    "url": "https://twitter.com/i/trending/2130681329087906197",
    "topic": "https://news.hada.io/topic?id=38694",
    "points": 1,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "X 트렌드에 올라온 주장을 GeekNews에 공유한 글이다. 근거 자료는 원문에서 직접 확인이 필요하다."
   },
   {
    "cat": "essay",
-   "title": "특이점: 순수 수학 연구에 닥친 AI의 변화",
+   "title": "AI가 리만 가설·푸앵카레 추측 증명을 잇따라 내놓는 상황을 다룬 수학자의 글",
    "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
    "topic": "https://news.hada.io/topic?id=38684",
    "points": 1,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "컬럼비아대 Peter Woit가 정수론과 순수 수학 난제에 대한 AI발 증명·반증 주장이 쏟아지는 현상을 정리했다."
   },
   {
    "cat": "essay",
-   "title": "정리 경제를 넘어서",
+   "title": "AI가 정리를 대신 증명하면 수학자의 명성과 일자리 체계는 어떻게 되나",
    "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
    "topic": "https://news.hada.io/topic?id=38689",
    "points": 1,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "증명 실적으로 평판과 자리를 나눠 온 수학계 구조가 흔들린다고 보고, 수학을 형식적 추론 이상의 활동으로 보자고 제안한다."
   },
   {
    "cat": "essay",
-   "title": "우리는 왜 AI 기업 경영진의 말을 진지하게 받아들이는가?",
+   "title": "Ask HN: AI 기업 경영진의 말을 왜 그대로 믿나요?",
    "url": "https://news.ycombinator.com/item?id=50822944",
    "topic": "https://news.hada.io/topic?id=38681",
    "points": 1,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "AI 과열과 경영진 발언을 비판 없이 받아들이는 분위기, LLM 의식 논쟁까지 과하다고 묻는 Hacker News 토론이다."
   },
   {
    "cat": "video",

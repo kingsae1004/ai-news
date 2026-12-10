@@ -8,7 +8,8 @@
    "url": "https://openai.com/ko-KR/index/introducing-businesses-chatgpt/",
    "topic": "https://news.hada.io/topic?id=37183",
    "points": 7,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "기업이 ChatGPT 안에 비즈니스 계정을 등록하고 고객과 소통할 수 있는 기능을 베타로 열었다."
   },
   {
    "cat": "product",
@@ -16,7 +17,8 @@
    "url": "https://sugarmount21.com/ax/topic/quality/",
    "topic": "https://news.hada.io/topic?id=37202",
    "points": 4,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Android 앱 개발을 Claude Code에 맡겼더니 '테스트 통과'라고 해 놓고 요구사항은 못 지킨 사례들을 모아 확인 항목 9가지로 정리했다."
   },
   {
    "cat": "industry",
@@ -24,7 +26,8 @@
    "url": "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/",
    "topic": "https://news.hada.io/topic?id=37180",
    "points": 3,
-   "source": "GeekNews · Fortune"
+   "source": "GeekNews · Fortune",
+   "desc": "독립 로보틱스 팀을 없애고 인력을 연구 조직으로 옮겼다. 로봇을 접는 게 아니라 범용 모델로 개발을 가속하려는 것이라고 설명했다."
   },
   {
    "cat": "essay",
@@ -32,7 +35,8 @@
    "url": "https://blog.lexxo.co.kr/posts/pickle-ai-first-look/",
    "topic": "https://news.hada.io/topic?id=37188",
    "points": 5,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "앱스토어 상위권 AI 에이전트 '피클'에 예약, 홈택스 조회, 스마트스토어 상품 등록을 하루 동안 맡겨 보고 공개된 코드도 읽어 본 후기다."
   },
   {
    "cat": "showgn",
@@ -40,7 +44,8 @@
    "url": "https://agent-standup.com",
    "topic": "https://news.hada.io/topic?id=37203",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "여러 에이전트가 끝났는지, 막혔는지, 내 답을 기다리는지 한눈에 보도록 세션을 화상회의 화면처럼 보여 준다."
   },
   {
    "cat": "showgn",
@@ -48,7 +53,8 @@
    "url": "https://news.hada.io/topic?id=37198",
    "topic": "https://news.hada.io/topic?id=37198",
    "points": 1,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Claude Code·Codex·Gemini CLI의 사용량과 비용, 도구 호출을 기간별로 나란히 보여 주는 오픈소스 대시보드다."
   }
  ]
 }

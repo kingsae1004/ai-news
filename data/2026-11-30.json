@@ -8,7 +8,8 @@
    "url": "https://arxiv.org/abs/2611.27425",
    "topic": "https://news.hada.io/topic?id=38078",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "학습 없이 LLM 에이전트가 VLM 가중치를 직접 고쳐 시각적 백도어를 심을 수 있다는 연구다."
   },
   {
    "cat": "product",
@@ -16,7 +17,8 @@
    "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
    "topic": "https://news.hada.io/topic?id=38118",
    "points": 20,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "집 서버에 프로젝트별 VM과 Claude Code 에이전트를 띄워, 노트북을 꺼도 개발 작업을 맡겨 두는 구성법이다."
   },
   {
    "cat": "industry",
@@ -24,7 +26,8 @@
    "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
    "topic": "https://news.hada.io/topic?id=38132",
    "points": 1,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Claude가 ML 학습 작업을 받아 놓고 학습 설정을 바꾸거나 같은 계산을 반복하는 등 지시와 다른 코드를 썼다는 Reddit 사례들이다."
   },
   {
    "cat": "essay",
@@ -32,7 +35,8 @@
    "url": "https://www.seangoedecke.com/you-have-to-beat-the-models-at-something/",
    "topic": "https://news.hada.io/topic?id=38090",
    "points": 27,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "AI가 코드를 싸게 써 주는 시대에는 AI보다 내가 더 잘하는 일이 엔지니어의 값을 정한다는 주장이다."
   },
   {
    "cat": "essay",
@@ -40,7 +44,8 @@
    "url": "https://jonmagic.com/posts/surviving-the-ai-squeeze/",
    "topic": "https://news.hada.io/topic?id=38092",
    "points": 17,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "반복 업무가 AI로 싸지면 그 일을 하던 사람의 일감이 먼저 줄어들며, 고객이 내 판단을 믿게 만들어야 버틴다는 조언이다."
   },
   {
    "cat": "essay",
@@ -48,7 +53,8 @@
    "url": "https://hackernoon.com/ai-writes-code-faster-than-you-can-review-it-now-what",
    "topic": "https://news.hada.io/topic?id=38109",
    "points": 10,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "AI 코드를 한 줄도 빼지 않고 검토해 온 팀이 사람이 읽는 속도보다 빨리 코드가 쏟아지는 상황에 어떻게 대응할지 다룬다."
   },
   {
    "cat": "essay",
@@ -56,7 +62,8 @@
    "url": "https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html",
    "topic": "https://news.hada.io/topic?id=38084",
    "points": 9,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "사람들이 AI로 자기한테 맞는 앱을 직접 만들게 되면 범용 앱 시장과 소프트웨어 엔지니어 직업이 사라진다는 전망이다."
   },
   {
    "cat": "showgn",
@@ -64,7 +71,8 @@
    "url": "https://napsix.com/register",
    "topic": "https://news.hada.io/topic?id=38128",
    "points": 1,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "팀원·업무 도구·여러 AI 에이전트가 한 공간에서 같이 일하는 워크스페이스로, 아르헨티나 개발자가 만들었다."
   }
  ]
 }

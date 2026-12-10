@@ -8,15 +8,17 @@
    "url": "https://bfl.ai/blog/flux-3-1",
    "topic": "https://news.hada.io/topic?id=38391",
    "points": 6,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "1메가픽셀은 3초, 16메가픽셀은 15초 안에 만들고 정밀 편집도 된다."
   },
   {
    "cat": "model",
-   "title": "OpenAI: 매끄러운 4차원 푸앵카레 추측의 반증 [pdf]",
+   "title": "OpenAI 수학팀, 매끄러운 4차원 푸앵카레 추측을 반증했다는 논문 공개 [pdf]",
    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
    "topic": "https://news.hada.io/topic?id=38414",
    "points": 1,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Khovanov 호몰로지로 이색 4차원 구면을 찾아냈다는 프리프린트다."
   },
   {
    "cat": "model",
@@ -24,7 +26,8 @@
    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
    "topic": "https://news.hada.io/topic?id=38416",
    "points": 1,
-   "source": "GeekNews · New Scientist"
+   "source": "GeekNews · New Scientist",
+   "desc": "OpenAI가 행렬 곱셈 지수 ω=9/4를 증명한 논문에서 외부 연구자들이 '목록에 같은 항목이 있는지' 판별하는 오래된 회로 문제의 해법도 찾아냈다."
   },
   {
    "cat": "product",
@@ -32,7 +35,8 @@
    "url": "https://www.anthropic.com/research/honeytokens",
    "topic": "https://news.hada.io/topic?id=38417",
    "points": 1,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Anthropic 레드팀이 일부러 미끼 토큰을 심어 두고, 에이전트가 맡은 범위를 넘어 건드리면 바로 멈추게 하는 방법을 제안했다."
   },
   {
    "cat": "industry",
@@ -40,15 +44,17 @@
    "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
    "topic": "https://news.hada.io/topic?id=38384",
    "points": 2,
-   "source": "GeekNews · Guardian"
+   "source": "GeekNews · Guardian",
+   "desc": "WSJ 보도에 따르면 9월 이후 매출 확대가 막혀 내부 목표에 못 미치고 있으며 GPT-6.2 성과도 부진하다고 한다."
   },
   {
    "cat": "industry",
-   "title": "AI 제품이 X에서 입소문을 타는 데 드는 비용, 10만 달러",
+   "title": "X에서 입소문 난 AI 제품들 뒤에 유료 마케팅 대행사가 있었다",
    "url": "https://tornikeo.com/your-attention-costs-100k/",
    "topic": "https://news.hada.io/topic?id=38419",
    "points": 5,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Jev·Griffin·Tacit·Truffle 출시 때 Doomers AI라는 대행사가 참여했고, 비용은 10만 달러 수준이었다."
   },
   {
    "cat": "essay",
@@ -56,7 +62,8 @@
    "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
    "topic": "https://news.hada.io/topic?id=38410",
    "points": 18,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "AI를 쓰냐 안 쓰냐가 아니라, 사람이 설계와 코드를 얼마나 이해하고 책임지느냐에 따라 연속된 단계가 있다고 설명한다."
   },
   {
    "cat": "showgn",
@@ -64,7 +71,8 @@
    "url": "https://news.hada.io/topic?id=38415",
    "topic": "https://news.hada.io/topic?id=38415",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "로컬 Qwen4 35B가 한국어 답에 한자를 섞는 문제를 질문 60개로 재고, logit_bias로 0건까지 줄였다."
   }
  ]
 }

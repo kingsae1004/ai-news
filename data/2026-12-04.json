@@ -8,15 +8,17 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "topic": "https://news.hada.io/topic?id=38350",
    "points": 6,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "텍스트·이미지·동영상을 입력받는 350억 파라미터 모델로 Apache-2.0 가중치가 공개됐다."
   },
   {
    "cat": "model",
-   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "title": "Hugging Face가 소개한 Qwen 4 - 기기 안에서 돌리는 멀티모달 MoE",
    "url": "https://huggingface.co/blog/qwen4",
    "topic": "https://news.hada.io/topic?id=38356",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "여러 종류의 입력을 처음부터 받도록 설계한 Qwen의 차세대 구조를 설명한다."
   },
   {
    "cat": "model",
@@ -24,7 +26,8 @@
    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
    "topic": "https://news.hada.io/topic?id=38318",
    "points": 3,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "전체 2조 7,400억 파라미터 MoE 모델로 텍스트·이미지·동영상을 받는다."
   },
   {
    "cat": "model",
@@ -32,7 +35,8 @@
    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
    "topic": "https://news.hada.io/topic?id=38342",
    "points": 4,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "재양자화 없이 공식 가중치를 그대로 RTX 4090 24GB 한 장과 EPYC CPU로 돌린 실험이다."
   },
   {
    "cat": "model",
@@ -40,7 +44,8 @@
    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
    "topic": "https://news.hada.io/topic?id=38323",
    "points": 13,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Artificial Analysis 지표로 보면 공개 가중치 모델은 비공개 모델보다 출시 시점에 약 2~6개월 뒤처져 있었다."
   },
   {
    "cat": "product",
@@ -48,7 +53,8 @@
    "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
    "topic": "https://news.hada.io/topic?id=38372",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "연결한 은행·카드 계좌의 잔액과 거래 내역을 바탕으로 금융 질문에 답하고 낯선 용어를 설명한다."
   },
   {
    "cat": "product",
@@ -56,7 +62,8 @@
    "url": "https://github.com/davidtemkin/declarelang",
    "topic": "https://news.hada.io/topic?id=38335",
    "points": 5,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "화면 구조·상태·레이아웃·애니메이션은 한 파일에 선언하고, 동작과 계산은 TypeScript로 쓰는 UI 언어다."
   },
   {
    "cat": "essay",
@@ -64,7 +71,8 @@
    "url": "https://anil.recoil.org/notes/ai-prepping",
    "topic": "https://news.hada.io/topic?id=38357",
    "points": 14,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "AI가 생활 서비스에 깊이 들어오기 전에 이메일과 계정 복구 수단을 직접 챙기고, AI에 보여 줄 정보를 고르는 습관을 들이자고 제안한다."
   },
   {
    "cat": "essay",
@@ -72,7 +80,8 @@
    "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
    "topic": "https://news.hada.io/topic?id=38312",
    "points": 12,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "AI 사용을 강제하기보다 업무 방식과 책임 배분을 바꾸지 않으면 병목만 생긴다는 주장이다."
   },
   {
    "cat": "showgn",
@@ -80,7 +89,8 @@
    "url": "https://news.hada.io/topic?id=38346",
    "topic": "https://news.hada.io/topic?id=38346",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "쇼츠에서 많이 쓰이는 AI 목소리를 ChatGPT 안에서 바로 쓸 수 있게 한 타입캐스트의 공식 플러그인이다."
   }
  ]
 }

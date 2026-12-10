@@ -8,7 +8,8 @@
    "url": "https://github.com/lsernau/grh-lean",
    "topic": "https://news.hada.io/topic?id=37854",
    "points": 3,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Claude와 함께 만든 일반화 리만 가설 증명을 Anthropic 동료들과 Claude가 Lean으로 다시 정리해 약 7만 6,000줄로 줄였다."
   },
   {
    "cat": "product",
@@ -16,7 +17,8 @@
    "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html",
    "topic": "https://news.hada.io/topic?id=37853",
    "points": 7,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "RAM 512KiB짜리 9달러 MP3 플레이어에 LLM이 코드를 쓰고 사람은 방향과 테스트만 맡아 Rockbox 펌웨어를 이식했다."
   },
   {
    "cat": "essay",
@@ -24,7 +26,8 @@
    "url": "https://www.choosingvictory.com/p/the-rise-of-the-one-person-institution",
    "topic": "https://news.hada.io/topic?id=37871",
    "points": 43,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "AI 에이전트와 지식 생산 시스템을 굴리면 혼자서도 연구소처럼 조사·정리·발행까지 할 수 있다는 주장이다."
   },
   {
    "cat": "essay",
@@ -32,15 +35,17 @@
    "url": "https://www.iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools",
    "topic": "https://news.hada.io/topic?id=37851",
    "points": 23,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "LLM은 쓰는 사람의 태도를 키워서, 책임감 있는 엔지니어는 더 넓은 일을 하고 무책임한 엔지니어는 문제를 더 키운다고 설명한다."
   },
   {
    "cat": "essay",
-   "title": "세상에, 세상에, 세상에, 세상에: 지금 벌어지는 일의 엄청난 규모",
+   "title": "스콧 애런슨, AI의 수학 난제 해결 러시가 얼마나 큰 일인지 돌아보다",
    "url": "https://scottaaronson.blog/?p=10379",
    "topic": "https://news.hada.io/topic?id=37850",
    "points": 13,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "개별 문제의 답을 넘어 수학 전체에 미칠 영향을 이론 컴퓨터과학자의 시각으로 정리했다."
   },
   {
    "cat": "showgn",
@@ -48,7 +53,8 @@
    "url": "https://hearlog.umicorp.kr",
    "topic": "https://news.hada.io/topic?id=37844",
    "points": 8,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "통화 녹음을 내 Gemini API 키로 받아 적고 요약해 지정한 폴더에 Markdown 파일로 저장하는 앱이다."
   },
   {
    "cat": "showgn",
@@ -56,7 +62,8 @@
    "url": "https://lodelai.com",
    "topic": "https://news.hada.io/topic?id=37855",
    "points": 3,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "내 에이전트가 동료만 아는 정보가 필요할 때 사람을 거치지 않고 동료의 에이전트에게 직접 묻는 팀 메신저다."
   }
  ]
 }

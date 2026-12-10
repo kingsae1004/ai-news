@@ -8,7 +8,8 @@
    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
    "topic": "https://news.hada.io/topic?id=37361",
    "points": 7,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "고난도용 Astra와 일상 업무용 Sol 두 모델로, 어려운 작업에서 출력 토큰을 줄이면서 전문 업무와 코딩 성능을 높였다."
   },
   {
    "cat": "model",
@@ -16,7 +17,8 @@
    "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
    "topic": "https://news.hada.io/topic?id=37368",
    "points": 4,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Code 2는 깊은 디버깅과 여러 파일 구현, Flash는 코드 설명과 간단한 수정에 맞춘 Microsoft 모델이다."
   },
   {
    "cat": "model",
@@ -24,7 +26,8 @@
    "url": "https://csat.mercuriusdream.com/",
    "topic": "https://news.hada.io/topic?id=37366",
    "points": 5,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "7.16GB짜리 Gemma 4 12B 오프라인 모델로 2026학년도 수능을 풀어 원점수 합 399.2점을 받았다."
   },
   {
    "cat": "model",
@@ -32,7 +35,8 @@
    "url": "https://kernel.dev/blog/why-is-gemini-4-carbon-taking-so-long/",
    "topic": "https://news.hada.io/topic?id=37411",
    "points": 3,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "비공개 버그 수정 평가에서 Opus와 Astra가 몇 분 만에 끝낸 일을 Gemini 4 Carbon은 거의 한 시간 걸렸다."
   },
   {
    "cat": "product",
@@ -40,7 +44,8 @@
    "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
    "topic": "https://news.hada.io/topic?id=37359",
    "points": 48,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "코드의 약 90%를 Claude가 쓰는 Claude Code 팀은 사람이 모든 변경을 읽는 대신 에이전트가 실행 결과로 작동을 증명하게 한다."
   },
   {
    "cat": "product",
@@ -48,7 +53,8 @@
    "url": "https://runta.com/blog/introducing-frontierharness-eval-v1-1/",
    "topic": "https://news.hada.io/topic?id=37362",
    "points": 12,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "모델 5개에 하네스 구성 22개를 붙여 비교해 보니 비용 대비 가장 좋은 하네스가 모델마다 달랐다."
   },
   {
    "cat": "industry",
@@ -56,15 +62,17 @@
    "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
    "topic": "https://news.hada.io/topic?id=37405",
    "points": 4,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "655개 기업, 72만 명 데이터를 분석하니 코딩 에이전트 도입 후 코드 작성량은 44% 늘었지만 병목이 코드 리뷰로 옮겨 갔다."
   },
   {
    "cat": "essay",
-   "title": "AI가 All About Berlin을 죽이고 있다",
+   "title": "베를린 생활 안내 사이트, 구글 AI 요약 때문에 트래픽 75% 잃어",
    "url": "https://nicolasbouliane.com/blog/death-by-ai",
    "topic": "https://news.hada.io/topic?id=37403",
    "points": 3,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "7년간 키운 All About Berlin 운영자가 Google AI Overviews를 원인으로 지목했다."
   }
  ]
 }

@@ -24,7 +24,7 @@
   a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
   mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
   .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-  nav.top{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;margin-bottom:40px}
+  nav.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}
   nav.top a{text-decoration:none}
   nav.top .off{color:var(--faint)}
   h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
@@ -68,6 +68,7 @@
 
   <nav class="top" aria-label="날짜 이동">
     <a href="d-day-21.html">11월 19일 소식 보기</a>
+    <a href="index.html">31일 목록</a>
     <a href="d-day-19.html">11월 21일 소식 보기</a>
   </nav>
 
@@ -82,6 +83,7 @@
     <div class="src">GeekNews<br>2점</div>
     <div class="body">
       <h3><a href="https://www.anthropic.com/research/claude-black-hole-physics" target="_blank" rel="noopener">Claude, 블랙홀 물리학의 미해결 문제 두 가지 해결</a></h3>
+      <p>Claude Fable 5.2가 20여 년 미완성이던 블랙홀 형성 상전이 계산을 마무리하는 등 양자중력 문제 두 가지를 풀었다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37487" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -92,6 +94,7 @@
     <div class="src">GeekNews<br>7점</div>
     <div class="body">
       <h3><a href="https://thedataexchange.media/pete-warden-moonshine/" target="_blank" rel="noopener">AI는 왜 로컬로 향하는가</a></h3>
+      <p>Moonshine 음성 모델 개발자 Pete Warden은 로컬 AI의 걸림돌이 이제 모델 품질이 아니라 사용성이라고 본다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37491" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -101,7 +104,8 @@
   <article class="item">
     <div class="src">GeekNews<br>3점</div>
     <div class="body">
-      <h3><a href="https://ounapuu.ee/posts/2026/11/19/unsafeguards/" target="_blank" rel="noopener">너희 AI 안전장치 따위 엿 먹어라</a></h3>
+      <h3><a href="https://ounapuu.ee/posts/2026/11/19/unsafeguards/" target="_blank" rel="noopener">AI 안전장치 때문에 보안 취약점 한 줄 수정을 못 한 엔지니어의 불만</a></h3>
+      <p>제품 보안을 점검하던 시니어 엔지니어가 Claude Code의 거절에 막힌 경험을 거칠게 적었다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37484" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -112,6 +116,7 @@
     <div class="src">GeekNews<br>7점</div>
     <div class="body">
       <h3><a href="https://news.hada.io/topic?id=37495" target="_blank" rel="noopener">Show GN: OpenDocKit - HWP부터 PDF·엑셀까지, 실제로 올라오는 문서를 LLM용 Markdown으로 바꾸는 파이썬 라이브러리</a></h3>
+      <p>병합 셀이 풀려 값이 엉뚱한 행에 붙거나 2단 PDF가 꼬이는 문제를 잡으며 HWP·PDF·엑셀을 LLM용 Markdown으로 바꾼다.</p>
     </div>
   </article>
 
@@ -119,6 +124,7 @@
     <div class="src">GeekNews<br>3점</div>
     <div class="body">
       <h3><a href="https://namoo.ai" target="_blank" rel="noopener">Show GN: Namoo - 부모님의 이야기를 AI 인터뷰로 기록해 이북과 오디오북으로 만들어 주는 앱</a></h3>
+      <p>AI가 부모님을 인터뷰해 이야기를 기록하고 이북과 오디오북으로 만들어 준다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37506" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -127,6 +133,7 @@
     <div class="src">GeekNews<br>2점</div>
     <div class="body">
       <h3><a href="https://news.hada.io/topic?id=37522" target="_blank" rel="noopener">Show GN: rdocs2md – Rust로 만든 경량 문서→Markdown 변환 CLI/MCP (HWP/PDF/Office 지원)</a></h3>
+      <p>외부 프로그램 없이 HWP·PDF·Office 문서를 빠르게 Markdown으로 바꾸는 Rust CLI이자 MCP 서버다.</p>
     </div>
   </article>
 
@@ -134,6 +141,7 @@
     <div class="src">GeekNews<br>2점</div>
     <div class="body">
       <h3><a href="https://news.hada.io/topic?id=37486" target="_blank" rel="noopener">Show GN: Clipnote - 내 PC 안에서만 영상을 요약하는 크롬 확장 (Qwen3 4B, WebGPU)</a></h3>
+      <p>회의 녹화나 사내 교육 영상을 외부로 보내지 않고 브라우저 안에서 Qwen3 4B로 받아 적고 요약한다.</p>
     </div>
   </article>
 

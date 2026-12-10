@@ -8,7 +8,8 @@
    "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
    "topic": "https://news.hada.io/topic?id=37749",
    "points": 8,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Qwen3.8-27B를 3·2.5·2비트로 양자화한 GGUF 모델로, 3비트와 2.5비트판이 공개됐다."
   },
   {
    "cat": "model",
@@ -16,7 +17,8 @@
    "url": "https://apple-aiml-research.github.io/ml-fastframes/",
    "topic": "https://news.hada.io/topic?id=37743",
    "points": 3,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Apple과 코넬대가 만든 영상 모델로, 키보드로 시점을 옮기거나 물체를 끌면 그에 맞춰 다음 장면을 실시간으로 만든다."
   },
   {
    "cat": "product",
@@ -24,7 +26,8 @@
    "url": "https://github.com/pmndre/pine",
    "topic": "https://news.hada.io/topic?id=37742",
    "points": 7,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "새 파일·메일·메시지가 들어오면 알아서 작업을 시작하는 에이전트 실행 환경으로, 스캔한 청구서를 요약하고 납부 기한을 정리하는 예를 든다."
   },
   {
    "cat": "industry",
@@ -32,7 +35,8 @@
    "url": "https://twitter.com/ylecun/status/2124550037912920090",
    "topic": "https://news.hada.io/topic?id=37729",
    "points": 4,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "르쿤이 아모데이가 GPT-2 시절부터 위험을 부풀려 왔고 오픈 모델을 금지해 통제권을 쥐려 한다고 비판했다."
   },
   {
    "cat": "essay",
@@ -40,7 +44,8 @@
    "url": "https://x.com/divaagurlxw/status/2115418017891020888",
    "topic": "https://news.hada.io/topic?id=37745",
    "points": 25,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "지표부터 만들지 말고 실제 운영 기록 100개 이상을 직접 보며 실패 유형을 찾는 것부터 하라는 조언이다."
   },
   {
    "cat": "essay",
@@ -48,7 +53,8 @@
    "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
    "topic": "https://news.hada.io/topic?id=37778",
    "points": 7,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Claude Code가 Bandcamp API 인증을 우회하는 일을 돕지 않겠다고 먼저 거절한 경험에서, 에이전트가 누구 편인지 묻는다."
   },
   {
    "cat": "showgn",
@@ -56,7 +62,8 @@
    "url": "https://news.hada.io/topic?id=37768",
    "topic": "https://news.hada.io/topic?id=37768",
    "points": 6,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "사람 1명과 AI 세션 수십 개가 함께 개발한 방식을 Claude Code 기반 템플릿으로 만들어 다른 프로젝트에도 쓸 수 있게 했다."
   }
  ]
 }

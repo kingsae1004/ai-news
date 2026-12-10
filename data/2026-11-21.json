@@ -8,7 +8,8 @@
    "url": "https://alpo.ge/remark.pdf",
    "topic": "https://news.hada.io/topic?id=37529",
    "points": 6,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Anthropic 수학자 Levent Alpöge가 Claude와 함께 리만 가설과 일반화 리만 가설의 증명을 찾았다고 발표했다."
   },
   {
    "cat": "model",
@@ -16,7 +17,8 @@
    "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
    "topic": "https://news.hada.io/topic?id=37545",
    "points": 6,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Thinking Machines Lab이 총 264억 파라미터 모델을 공개했고, 약 20GB 메모리로 노트북에서 돌릴 수 있다."
   },
   {
    "cat": "product",
@@ -24,7 +26,8 @@
    "url": "https://claude.com/ko/resources/articles/building-always-on-agents",
    "topic": "https://news.hada.io/topic?id=37550",
    "points": 20,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "세션이 끝나도 맥락을 기억하고, 대부분 대기하다 이벤트가 생기면 잠깐 일하는 상시 에이전트를 만드는 법이다."
   },
   {
    "cat": "product",
@@ -32,7 +35,8 @@
    "url": "https://www.masteringemacs.org/article/announcing-dreamcoder",
    "topic": "https://news.hada.io/topic?id=37564",
    "points": 5,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Mastering Emacs 저자가 15개월 만든 AI 코딩 도구로, 여러 대화창·코드 리뷰·터미널을 브라우저 안에 나란히 둔다."
   },
   {
    "cat": "product",
@@ -40,7 +44,8 @@
    "url": "https://ankitg.me/blog/vibecoding-inference-chip/",
    "topic": "https://news.hada.io/topic?id=37581",
    "points": 5,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "FPGA 경험 없는 개발자가 코딩 에이전트로 AWS FPGA에 LLM 추론을 구현해 기준 출력과 비트 단위로 일치시켰다."
   },
   {
    "cat": "essay",
@@ -48,7 +53,8 @@
    "url": "https://manidoraisamy.com/developer-to-architect.html",
    "topic": "https://news.hada.io/topic?id=37548",
    "points": 20,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "요구사항만 주고 구조를 정하지 않으면 성능과 데이터 설계까지 AI가 결정하게 된다며 Google Forms 애드온 사례를 든다."
   },
   {
    "cat": "essay",
@@ -56,15 +62,17 @@
    "url": "https://institute.deepmind.com/essays/what-comes-after-agi/",
    "topic": "https://news.hada.io/topic?id=37558",
    "points": 8,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "DeepMind가 인간 수준 AGI는 상한이 아니라며, 전문가 집단보다 적은 자원으로 더 나은 성과를 내는 초지능을 논한다."
   },
   {
    "cat": "essay",
-   "title": "‘확률적 앵무새’가 리만 가설을 증명한 모양이다",
+   "title": "스콧 애런슨, Claude의 리만 가설 증명 발표에 대한 첫 반응",
    "url": "https://scottaaronson.blog/?p=10344",
    "topic": "https://news.hada.io/topic?id=37554",
    "points": 3,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "'확률적 앵무새'라 불리던 LLM이 리만 가설을 증명한 것으로 보인다는 소식에 대한 이론 컴퓨터과학자의 글이다."
   },
   {
    "cat": "video",
@@ -72,7 +80,8 @@
    "url": "https://www.youtube.com/watch?v=IPh9YsWvDQk",
    "topic": "https://news.hada.io/topic?id=37556",
    "points": 12,
-   "source": "YouTube"
+   "source": "YouTube",
+   "desc": "Codex가 CLI·데스크톱 앱·ChatGPT·Slack·Agents API로 넓어져 클라우드 장기 작업과 업무 도구까지 잇는 방식을 소개한 OpenAI 영상이다."
   }
  ]
 }

@@ -8,7 +8,8 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
    "topic": "https://news.hada.io/topic?id=37432",
    "points": 8,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "복잡한 코딩과 분석을 빠르고 싸게 처리하는 모델로, 가장 어려운 장기 작업용 Carbon 아래 단계다."
   },
   {
    "cat": "model",
@@ -16,7 +17,8 @@
    "url": "https://micjm.com/blog/gemini-4-neon-looks-like-a-top-model/",
    "topic": "https://news.hada.io/topic?id=37456",
    "points": 3,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Neon이 Carbon 수준 성능에 속도까지 빠르면 코딩 에이전트 대결 평가에서 Opus 5.5에 근접할 수 있다는 전망이다."
   },
   {
    "cat": "model",
@@ -24,7 +26,8 @@
    "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
    "topic": "https://news.hada.io/topic?id=37419",
    "points": 3,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "보안·코딩·이미지·음성·의사결정 분야 모델 7종을 내놓으며 가격 대비 성능을 내세웠다."
   },
   {
    "cat": "model",
@@ -32,7 +35,8 @@
    "url": "https://www.radixark.com/blog/daisyrose-27b",
    "topic": "https://news.hada.io/topic?id=37459",
    "points": 9,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "RadixArk가 작업 1,200개로 H200 144대에서 18일간 강화학습해 장시간 에이전트 작업용으로 만든 모델이다."
   },
   {
    "cat": "product",
@@ -40,7 +44,8 @@
    "url": "https://github.com/reticlehq/reticle",
    "topic": "https://news.hada.io/topic?id=37440",
    "points": 16,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "코딩 에이전트가 기능을 고친 뒤 실제 앱에서 클릭과 입력으로 로그인·결제를 돌려 보고 API 호출까지 확인한다."
   },
   {
    "cat": "product",
@@ -48,7 +53,8 @@
    "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
    "topic": "https://news.hada.io/topic?id=37433",
    "points": 4,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "미국·일본·한국 등 6개국에서 Gemini 4 Hydrogen 기반 개인 비서 기능을 무료로 풀기 시작했다."
   },
   {
    "cat": "product",
@@ -56,7 +62,8 @@
    "url": "https://openai.com/index/advancing-chip-design-with-our-models/",
    "topic": "https://news.hada.io/topic?id=37441",
    "points": 4,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "OpenAI가 자체 추론 칩 Jalapeño와 AMD 칩 회로 설계에 자사 모델을 써서 전력·성능·면적을 개선했다."
   },
   {
    "cat": "essay",
@@ -64,7 +71,8 @@
    "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
    "topic": "https://news.hada.io/topic?id=37466",
    "points": 34,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "20년간 손으로 하던 하드웨어·소프트웨어 역공학을 에이전트와 전용 스킬에 맡기고 사람은 방향만 잡아 시간을 줄인 경험이다."
   },
   {
    "cat": "essay",
@@ -72,7 +80,8 @@
    "url": "https://newsletter.posthog.com/p/decision-models",
    "topic": "https://news.hada.io/topic?id=37415",
    "points": 14,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "PostHog는 예/아니오나 정해진 선택지와 확률만 돌려주는 작은 의사결정 모델로 개인정보 탐지, 모델 선택, 검색 재정렬을 처리한다."
   }
  ]
 }

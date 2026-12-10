@@ -4,7 +4,7 @@
 GeekNews를 중심으로 그날 올라온 AI 글을 모으고, 한 문단짜리 요약과 함께 분류해서 보여줍니다.
 휴대폰과 PC 어디서 열어도 읽기 편하게 만들었고, 서버 없이 HTML 파일만으로 동작합니다.
 
-- 사이트: https://kingsae1004.github.io/ai-news/ (GitHub Pages를 켜면 열립니다)
+- 사이트: https://kingsae1004.github.io/ai-news/ (첫 화면에서 31일치 요약을 날짜별로 볼 수 있습니다)
 - 오늘 소식: [`d-day-0.html`](d-day-0.html)
 
 ## 어떻게 보이나요
@@ -29,7 +29,7 @@ GeekNews를 중심으로 그날 올라온 AI 글을 모으고, 한 문단짜리 
 새 날짜가 추가되면 번호가 하루씩 밀리고, 31일이 지난 날짜는 사이트에서 사라집니다.
 사라진 날짜도 커밋 기록에는 남아 있으니 예전 소식은 Git 히스토리에서 찾아볼 수 있습니다.
 
-`d-day-N.html`은 매일 내용이 바뀌므로, 특정 날짜를 북마크하기보다 `index.html`(오늘 페이지로 이동)이나 달력을 이용하세요.
+`d-day-N.html`은 매일 내용이 바뀌므로, 특정 날짜를 북마크하기보다 `index.html`(31일 목록)이나 달력을 이용하세요.
 
 ## 폴더 구조
 
@@ -39,9 +39,16 @@ GeekNews를 중심으로 그날 올라온 AI 글을 모으고, 한 문단짜리 
 ├── data/             # 날짜별 소식 데이터 (YYYY-MM-DD.json)
 ├── fonts/            # 카카오 작은글씨 웹폰트 (woff2)
 ├── tools/            # 처음 31일치 데이터를 만든 스크립트
-├── index.html        # d-day-0.html로 이동
+├── index.html        # 첫 화면: 31일치 날짜별 요약과 달력
+├── .nojekyll         # GitHub Pages가 파일을 그대로 내보내도록
 └── d-day-0~30.html   # 생성된 페이지 (직접 고치지 말 것)
 ```
+
+## GitHub Pages로 배포하기
+
+1. 저장소 Settings → Pages로 갑니다.
+2. Source를 "Deploy from a branch", Branch를 `main` / `/ (root)`로 정하고 저장합니다.
+3. 1~2분 뒤 https://kingsae1004.github.io/ai-news/ 에서 열립니다. 이후에는 main에 푸시할 때마다 자동으로 갱신됩니다.
 
 ## 하루치 추가하기
 
@@ -59,11 +66,13 @@ GeekNews를 중심으로 그날 올라온 AI 글을 모으고, 한 문단짜리 
          "topic": "https://news.hada.io/topic?id=00000",
          "points": 12,
          "source": "GeekNews",
-         "desc": "(선택) 한두 문장 설명"
+         "desc": "원문을 열지 않아도 무슨 내용인지 알 수 있는 한두 문장"
        }
      ]
    }
    ```
+
+   제목이 모호하면(예: 'Bob의 회사', '정리 경제를 넘어서') 무슨 내용인지 드러나게 바꿔 쓰고, 설명에는 누가 무엇을 했는지와 핵심 수치를 넣습니다.
 
    `cat` 값: `model` 모델과 연구 · `product` 제품과 도구 · `industry` 업계와 정책 · `essay` 생각해 볼 글 · `video` 영상과 SNS(YouTube·Instagram) · `showgn` 국내 개발자가 만든 것
 

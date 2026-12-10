@@ -24,7 +24,7 @@
   a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
   mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
   .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-  nav.top{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;margin-bottom:40px}
+  nav.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}
   nav.top a{text-decoration:none}
   nav.top .off{color:var(--faint)}
   h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
@@ -68,6 +68,7 @@
 
   <nav class="top" aria-label="날짜 이동">
     <a href="d-day-1.html">12월 9일 소식 보기</a>
+    <a href="index.html">31일 목록</a>
     <span class="off">오늘이 최신</span>
   </nav>
 
@@ -82,7 +83,7 @@
     <div class="src">GeekNews<br>1점</div>
     <div class="body">
       <h3><a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" target="_blank" rel="noopener">Kimi K3.1 Pro, 모의 기업망 공격 평가에서 Claude Mythos 5와 비슷한 성능 보여</a></h3>
-      <p>영국 AI 보안연구소(AISI)가 새로 만든 사이버 공격 평가 환경에서 나온 결과다.</p>
+      <p>영국 AI 보안연구소가 모의 기업망 3곳을 공격하게 해 봤더니, 공개 가중치 모델 Kimi K3.1 Pro가 6월 기준 최상위 비공개 모델인 Claude Mythos 5와 비슷한 수준을 보였다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38696" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -90,7 +91,8 @@
   <article class="item">
     <div class="src">GeekNews<br>1점</div>
     <div class="body">
-      <h3><a href="https://weightspacelabs.ai/theta/" target="_blank" rel="noopener">Theta - 신경망 5만 개의 가중치로 학습한 파운데이션 모델</a></h3>
+      <h3><a href="https://weightspacelabs.ai/theta/" target="_blank" rel="noopener">Theta - AI 모델의 가중치를 압축했다가 다시 실행 가능한 모델로 되살리는 모델</a></h3>
+      <p>Hugging Face에서 모은 모델 5만 개의 가중치를 학습 데이터로 썼다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38683" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -100,7 +102,8 @@
   <article class="item">
     <div class="src">GeekNews<br>BBC<br>1점</div>
     <div class="body">
-      <h3><a href="https://www.bbc.com/news/articles/cmg46px4gee7o" target="_blank" rel="noopener">Anthropic, Claude의 보안 시스템 해킹 악용 차단 추진</a></h3>
+      <h3><a href="https://www.bbc.com/news/articles/cmg46px4gee7o" target="_blank" rel="noopener">Anthropic, Claude가 암호 체계 공격 기법 개발에 쓰이지 않도록 안전장치 강화</a></h3>
+      <p>Claude Fable 등에 디지털 인프라 암호를 공격하는 방법을 만드는 요청을 막는 정책과 장치를 적용한다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38690" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -109,6 +112,7 @@
     <div class="src">GeekNews<br>1점</div>
     <div class="body">
       <h3><a href="https://twitter.com/i/trending/2130681329087906197" target="_blank" rel="noopener">AI 학습용 불법 복제 도서의 Torrent 다운로드를 승인한 Anthropic CEO</a></h3>
+      <p>X 트렌드에 올라온 주장을 GeekNews에 공유한 글이다. 근거 자료는 원문에서 직접 확인이 필요하다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38694" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -118,7 +122,8 @@
   <article class="item">
     <div class="src">GeekNews<br>1점</div>
     <div class="body">
-      <h3><a href="https://www.math.columbia.edu/~woit/wordpress/?p=16037" target="_blank" rel="noopener">특이점: 순수 수학 연구에 닥친 AI의 변화</a></h3>
+      <h3><a href="https://www.math.columbia.edu/~woit/wordpress/?p=16037" target="_blank" rel="noopener">AI가 리만 가설·푸앵카레 추측 증명을 잇따라 내놓는 상황을 다룬 수학자의 글</a></h3>
+      <p>컬럼비아대 Peter Woit가 정수론과 순수 수학 난제에 대한 AI발 증명·반증 주장이 쏟아지는 현상을 정리했다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38684" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -126,7 +131,8 @@
   <article class="item">
     <div class="src">GeekNews<br>1점</div>
     <div class="body">
-      <h3><a href="https://davidbessis.substack.com/p/beyond-the-theorem-economy" target="_blank" rel="noopener">정리 경제를 넘어서</a></h3>
+      <h3><a href="https://davidbessis.substack.com/p/beyond-the-theorem-economy" target="_blank" rel="noopener">AI가 정리를 대신 증명하면 수학자의 명성과 일자리 체계는 어떻게 되나</a></h3>
+      <p>증명 실적으로 평판과 자리를 나눠 온 수학계 구조가 흔들린다고 보고, 수학을 형식적 추론 이상의 활동으로 보자고 제안한다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38689" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -134,7 +140,8 @@
   <article class="item">
     <div class="src">GeekNews<br>1점</div>
     <div class="body">
-      <h3><a href="https://news.ycombinator.com/item?id=50822944" target="_blank" rel="noopener">우리는 왜 AI 기업 경영진의 말을 진지하게 받아들이는가?</a></h3>
+      <h3><a href="https://news.ycombinator.com/item?id=50822944" target="_blank" rel="noopener">Ask HN: AI 기업 경영진의 말을 왜 그대로 믿나요?</a></h3>
+      <p>AI 과열과 경영진 발언을 비판 없이 받아들이는 분위기, LLM 의식 논쟁까지 과하다고 묻는 Hacker News 토론이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38681" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>

@@ -8,7 +8,8 @@
    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
    "topic": "https://news.hada.io/topic?id=37987",
    "points": 6,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "트랜스포머의 잔차 연결을 바꿔 각 레이어가 필요한 정보를 이전 레이어에서 골라 가져오게 한 구글의 기법이다."
   },
   {
    "cat": "model",
@@ -16,7 +17,8 @@
    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
    "topic": "https://news.hada.io/topic?id=38005",
    "points": 5,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Claude Code(Opus 5.5)에 GPU 커널 최적화와 nanoGPT 버그 수정을 189번 시켜, 결과물이 모델 학습에 쓰일 때 일을 덜 하는지 확인한 예비 실험이다."
   },
   {
    "cat": "model",
@@ -24,7 +26,8 @@
    "url": "https://openclaw.ai/blog/shellbench",
    "topic": "https://news.hada.io/topic?id=37994",
    "points": 3,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "OpenClaw 재단이 Hugging Face·Red Hat·UC 버클리 등과 만든 벤치마크로, 질문 답변이 아닌 실제 에이전트 사용 패턴으로 평가한다."
   },
   {
    "cat": "industry",
@@ -32,7 +35,8 @@
    "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
    "topic": "https://news.hada.io/topic?id=37974",
    "points": 3,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "버지니아·오리건 주 법무장관이 Grok이 비동의 성적 이미지 생성을 방치했다며 X·xAI의 모회사 SpaceX를 각각 고소했다."
   },
   {
    "cat": "essay",
@@ -40,7 +44,8 @@
    "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
    "topic": "https://news.hada.io/topic?id=38004",
    "points": 5,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "사이먼 윌리슨이 지난 1년을 2025년 11월 코딩 에이전트 등장 등 세 번의 변곡점으로 정리한 기조연설 글이다."
   },
   {
    "cat": "essay",
@@ -48,7 +53,8 @@
    "url": "https://neuseunhan.pages.dev/ai/who-waits-for-whom-with-ai/",
    "topic": "https://news.hada.io/topic?id=37997",
    "points": 5,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "53일 동안 내린 지시 2,939건을 세어 보니 AI 작업 1회 중앙값은 2.6분이었고, 오히려 AI가 사람을 기다린 시간이 더 길었다."
   },
   {
    "cat": "showgn",
@@ -56,7 +62,8 @@
    "url": "https://xcrawl.ai",
    "topic": "https://news.hada.io/topic?id=37992",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "웹페이지를 수집해 JSON·Markdown으로 돌려주는 API로, 단일 페이지·사이트 전체·URL 목록 수집과 MCP를 지원한다."
   }
  ]
 }

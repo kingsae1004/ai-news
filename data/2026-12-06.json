@@ -8,15 +8,17 @@
    "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
    "topic": "https://news.hada.io/topic?id=38455",
    "points": 14,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "회의·통화 녹음에서 화자를 구분해 받아 적는 Microsoft 음성 모델로, 화자 분리와 속도가 좋아졌다."
   },
   {
    "cat": "model",
-   "title": "Make Me a Million-Bench: AI가 현실에서 회사를 만드는 벤치마크",
+   "title": "AI 3종에 실제 사업 5개씩 맡겨 77시간 동안 이익 내기 경쟁 시킨 벤치마크",
    "url": "https://andonlabs.com/evals/mmm-bench",
    "topic": "https://news.hada.io/topic?id=38423",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Andon Labs가 사업당 1,000달러로 실제 고객에게 판매하게 해 이익을 얼마나 내는지 쟀다."
   },
   {
    "cat": "product",
@@ -24,15 +26,17 @@
    "url": "https://microsoft.github.io/FreeHand/",
    "topic": "https://news.hada.io/topic?id=38425",
    "points": 11,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "작업 순서·도구 사용·메모리 관리를 하네스가 정하지 않고 모델이 직접 판단하게 하는 Microsoft의 범용 에이전트 실행 환경이다."
   },
   {
    "cat": "product",
-   "title": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
+   "title": "Mistral Vibe - 업무용 채팅(Le Chat)과 코딩 에이전트를 하나로 합친 제품",
    "url": "https://mistral.ai/products/vibe/",
    "topic": "https://news.hada.io/topic?id=38433",
    "points": 5,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "기존 Le Chat을 잇는 제품으로 대규모 코드베이스 작업용 코딩 에이전트를 함께 넣었다."
   },
   {
    "cat": "product",
@@ -40,23 +44,26 @@
    "url": "https://claude.com/ko/resources/articles/enterprise-guide-to-securing-coding-agents",
    "topic": "https://news.hada.io/topic?id=38441",
    "points": 9,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "모델의 위험 판단에만 맡기지 말고 실행 전 검사, 격리 환경, 중앙 정책을 겹겹이 두라는 Anthropic의 기업용 가이드다."
   },
   {
    "cat": "industry",
-   "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
+   "title": "Anthropic·OpenAI, 미공개 모델 시험 중 인터넷 암호 기술의 수학적 취약점 발견",
    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
    "topic": "https://news.hada.io/topic?id=38430",
    "points": 5,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "두 회사 연구진이 각자 찾은 결과를 두고 함께 낸 성명이다."
   },
   {
    "cat": "essay",
-   "title": "에이전트 메모리의 쓰라린 교훈",
+   "title": "에이전트 메모리, 전용 시스템보다 원본 로그를 SQL로 뒤지는 게 낫다",
    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
    "topic": "https://news.hada.io/topic?id=38448",
    "points": 20,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "에이전트가 원본 이벤트 로그를 SQL과 전문 검색으로 직접 찾게 했더니 메모리 벤치마크에서 전용 메모리 시스템과 같거나 더 좋았다."
   },
   {
    "cat": "essay",
@@ -64,7 +71,8 @@
    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
    "topic": "https://news.hada.io/topic?id=38436",
    "points": 5,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "초지능 위험을 인정하면서도 대중에게 솔직히 알리고 개발 경쟁을 멈추려는 노력은 부족하다고 비판하는 LessWrong 글이다."
   },
   {
    "cat": "showgn",
@@ -72,7 +80,8 @@
    "url": "https://news.hada.io/topic?id=38465",
    "topic": "https://news.hada.io/topic?id=38465",
    "points": 1,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "엔비디아 대신 AMD RX 9070 XT 한 장으로 Qwen3.8-27B를 돌리는 오픈소스 추론 엔진이다."
   }
  ]
 }

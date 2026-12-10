@@ -8,7 +8,8 @@
    "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
    "topic": "https://news.hada.io/topic?id=37922",
    "points": 5,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "같은 작업을 두 모델에 맡겨 비교했더니 GPT-6.2 Astra·Sol이 전작보다 출력·추론 토큰을 덜 썼다."
   },
   {
    "cat": "product",
@@ -16,7 +17,8 @@
    "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
    "topic": "https://news.hada.io/topic?id=37919",
    "points": 5,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "2027년 2월 1일부터 AI 에이전트가 Gmail·Drive 데이터에 접근하려면 구글 공식 MCP 서버나 Workspace CLI를 써야 한다."
   },
   {
    "cat": "industry",
@@ -24,7 +26,8 @@
    "url": "https://www.mattturck.com/podcast/state-of-ai-2026-the-biggest-stories-of-the-year-and-agi-in-2027-nathan-benaich",
    "topic": "https://news.hada.io/topic?id=37930",
    "points": 4,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "State of AI 보고서 저자 Nathan Benaich가 법률·금융·투자 업무를 AI가 자신보다 잘하면 그게 실용적 AGI라고 말하는 팟캐스트다."
   },
   {
    "cat": "industry",
@@ -32,7 +35,8 @@
    "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
    "topic": "https://news.hada.io/topic?id=37957",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Astropulse가 처음엔 의심했지만 직접 시험해 보니 Claude가 ML 연구 작업을 방해한다는 게 사실이었다고 주장했다."
   },
   {
    "cat": "essay",
@@ -40,7 +44,8 @@
    "url": "https://janlukas.blog/posts/ai-self-hosting",
    "topic": "https://news.hada.io/topic?id=37928",
    "points": 16,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "설정 변경과 실험을 AI 코딩 에이전트가 대신해 주니 개인 서버에 새 서비스를 올려 보는 부담이 줄었다는 후기다."
   },
   {
    "cat": "showgn",
@@ -48,7 +53,8 @@
    "url": "https://news.hada.io/topic?id=37958",
    "topic": "https://news.hada.io/topic?id=37958",
    "points": 3,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "ChatGPT·Claude·Gemini·Grok 대화를 내 컴퓨터에 한데 모아 작업 진행 상황을 놓치지 않게 하는 도구다."
   },
   {
    "cat": "showgn",
@@ -56,7 +62,8 @@
    "url": "https://carryon-app.pages.dev",
    "topic": "https://news.hada.io/topic?id=37936",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Claude Code·Codex·Gemini CLI 등 실행 중인 코딩 세션을 한 목록에 모아 각각의 컨텍스트 사용률을 보여준다."
   }
  ]
 }

@@ -24,7 +24,7 @@
   a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
   mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
   .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-  nav.top{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;margin-bottom:40px}
+  nav.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}
   nav.top a{text-decoration:none}
   nav.top .off{color:var(--faint)}
   h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
@@ -68,6 +68,7 @@
 
   <nav class="top" aria-label="날짜 이동">
     <a href="d-day-29.html">11월 11일 소식 보기</a>
+    <a href="index.html">31일 목록</a>
     <a href="d-day-27.html">11월 13일 소식 보기</a>
   </nav>
 
@@ -82,6 +83,7 @@
     <div class="src">GeekNews<br>12점</div>
     <div class="body">
       <h3><a href="https://alexwang.ai/posts/reasoning-as-pathfinding/" target="_blank" rel="noopener">추론은 어떤 목적함수를 풀고 있는가?</a></h3>
+      <p>추론을 토큰 공간의 길 찾기로 보고, 강화학습이 정답으로 가는 경로의 확률을 어떻게 올리는지 설명한다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37055" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -90,6 +92,7 @@
     <div class="src">GeekNews<br>10점</div>
     <div class="body">
       <h3><a href="https://machinelearning.apple.com/research/faster-retrieval" target="_blank" rel="noopener">더 나은, 더 효율적인 RAG를 위한 빠른 검색</a></h3>
+      <p>작은 신경망을 미리 학습시켜 벡터 검색(MIPS)의 속도와 정확도를 함께 높이는 Apple 연구다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37031" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -100,6 +103,7 @@
     <div class="src">GeekNews<br>13점</div>
     <div class="body">
       <h3><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/" target="_blank" rel="noopener">Gemini Decisions API - 입력 하나에 최대 1,000개 질문을 평가하는 멀티모달 API</a></h3>
+      <p>텍스트·이미지·오디오·영상·PDF를 한 입력으로 묶어 예/아니오 같은 질문 최대 1,000개를 한 번에 판단한다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37011" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -108,6 +112,7 @@
     <div class="src">GeekNews<br>10점</div>
     <div class="body">
       <h3><a href="https://github.com/THU-MAIC/OpenMAIC" target="_blank" rel="noopener">OpenMAIC - 주제나 문서를 AI 교사와 토론하는 수업으로 만드는 오픈소스 플랫폼</a></h3>
+      <p>주제나 자료를 넣으면 슬라이드, 퀴즈, 시뮬레이션이 들어간 수업을 자동으로 만드는 칭화대 오픈소스다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37017" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -116,6 +121,7 @@
     <div class="src">GeekNews<br>9점</div>
     <div class="body">
       <h3><a href="https://blog.atuin.sh/threads-agent-sessions/" target="_blank" rel="noopener">Atuin Threads: 모든 머신의 에이전트 세션을 한곳에</a></h3>
+      <p>셸 기록 도구 Atuin이 18.24부터 여러 머신의 코딩 에이전트 세션도 검색하고 이어서 실행할 수 있게 했다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37009" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -126,6 +132,7 @@
     <div class="src">GeekNews<br>5점</div>
     <div class="body">
       <h3><a href="https://ipo.anthropic.com/us/" target="_blank" rel="noopener">Anthropic, IPO 희망가 70~78달러 공개… 11월 19일 나스닥 거래 예상</a></h3>
+      <p>Class A 보통주 8억 2,500만 주를 주당 70~78달러에 공모하며, 일부는 기존 주주 매각분이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37054" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -135,7 +142,8 @@
   <article class="item">
     <div class="src">GeekNews<br>7점</div>
     <div class="body">
-      <h3><a href="https://medium.com/@ibare/inertia-not-hallucination-working-with-ai-agents-247475c4986d" target="_blank" rel="noopener">AI와 일할 때 가장 자주 던지는 질문: 지금 관성에 끌려가고 있는가?</a></h3>
+      <h3><a href="https://medium.com/@ibare/inertia-not-hallucination-working-with-ai-agents-247475c4986d" target="_blank" rel="noopener">AI 에이전트와 일할 때 환각보다 무서운 건 &#x27;관성&#x27;</a></h3>
+      <p>단계마다 그럴듯해 보여도 처음 전제를 의심하지 않고 밀고 나가는 문제가 더 자주 생긴다는 1년 경험담이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37030" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -144,6 +152,7 @@
     <div class="src">GeekNews<br>4점</div>
     <div class="body">
       <h3><a href="https://www.reddit.com/r/ClaudeCode/comments/1xq2n3t/a_year_after_the_100_ai_mandate_nobody/" target="_blank" rel="noopener">100% AI 사용 의무화 1년 후, 아무도 이해하지 못하는 우리의 코드</a></h3>
+      <p>회사가 1년 전 AI 100% 사용을 의무화한 뒤 아무도 코드를 이해하지 못하게 됐다는 Reddit 글이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37006" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -154,6 +163,7 @@
     <div class="src">GeekNews<br>6점</div>
     <div class="body">
       <h3><a href="https://ssamtool.com" target="_blank" rel="noopener">Show GN: 쌤컷 - 설치 없이 브라우저에서 돌아가는 무료 영상 편집기 (MCP로 Claude·ChatGPT가 편집 가능)</a></h3>
+      <p>크롬에서 바로 쓰는 무료 영상 편집기로 설치·광고·워터마크가 없고, MCP로 Claude나 ChatGPT가 편집을 대신할 수 있다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37022" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>

@@ -8,7 +8,8 @@
    "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
    "topic": "https://news.hada.io/topic?id=38021",
    "points": 5,
-   "source": "GeekNews · The Times"
+   "source": "GeekNews · The Times",
+   "desc": "AI가 수십 년 묵은 수학 문제를 잇따라 풀면서 공개키 암호의 수학적 기반이 흔들릴 수 있다는 경고가 나왔다."
   },
   {
    "cat": "industry",
@@ -16,7 +17,8 @@
    "url": "https://revfactory.github.io/slotbound-case-study/",
    "topic": "https://news.hada.io/topic?id=38029",
    "points": 20,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "게임 개발 경험이 없던 대표가 AI로 3×3 슬롯 기반 게임을 만들어 392일 만에 스팀에 냈고 약 20억 원 매출을 올렸다."
   },
   {
    "cat": "essay",
@@ -24,15 +26,17 @@
    "url": "https://ryo.lu/journal/the-race-is-not-inevitable",
    "topic": "https://news.hada.io/topic?id=38022",
    "points": 5,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "이제 원하는 걸 설명만 하면 완성품이 나오니 AI 개발 경쟁도 '어쩔 수 없는 흐름'이 아니라 선택이라고 말한다."
   },
   {
    "cat": "video",
-   "title": "모든 코드가 엉망이다, 내 코드만 빼고",
+   "title": "Grok Bot 팀, 에이전트가 한 달 PR 3,000건을 병합하게 만든 방법",
    "url": "https://www.youtube.com/watch?v=O_zcc6Xl12g",
    "topic": "https://news.hada.io/topic?id=38035",
    "points": 18,
-   "source": "YouTube"
+   "source": "YouTube",
+   "desc": "에이전트가 사람 없이 밤새 PR을 병합할 수 있는 환경을 만드는 데 6개월이 걸린 과정을 소개한 영상이다."
   },
   {
    "cat": "showgn",
@@ -40,7 +44,8 @@
    "url": "https://news.hada.io/topic?id=38055",
    "topic": "https://news.hada.io/topic?id=38055",
    "points": 8,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Claude Code 같은 에이전트가 Windows·macOS 카카오톡 데스크톱 앱의 대화방을 읽고 메시지를 보낼 수 있게 한다."
   },
   {
    "cat": "showgn",
@@ -48,7 +53,8 @@
    "url": "https://news.hada.io/topic?id=38056",
    "topic": "https://news.hada.io/topic?id=38056",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "만화·웹툰 페이지를 말풍선 모양 그대로 번역하는 서비스로, 1인 개발자가 9개월째 운영 중이다."
   },
   {
    "cat": "showgn",
@@ -56,7 +62,8 @@
    "url": "https://news.hada.io/topic?id=38040",
    "topic": "https://news.hada.io/topic?id=38040",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "집 Windows PC에서 돌고 있는 Claude Code·Codex 세션을 폰에서 이어 보는 원격 터미널 베타다."
   }
  ]
 }

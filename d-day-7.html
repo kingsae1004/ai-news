@@ -24,7 +24,7 @@
   a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
   mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
   .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-  nav.top{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;margin-bottom:40px}
+  nav.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}
   nav.top a{text-decoration:none}
   nav.top .off{color:var(--faint)}
   h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
@@ -68,6 +68,7 @@
 
   <nav class="top" aria-label="날짜 이동">
     <a href="d-day-8.html">12월 2일 소식 보기</a>
+    <a href="index.html">31일 목록</a>
     <a href="d-day-6.html">12월 4일 소식 보기</a>
   </nav>
 
@@ -82,6 +83,7 @@
     <div class="src">GeekNews<br>10점</div>
     <div class="body">
       <h3><a href="https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/" target="_blank" rel="noopener">에이전트 하네스에도 eBPF가 필요하다</a></h3>
+      <p>에이전트가 하네스 코드를 직접 고치지 않고 제한된 인터페이스로 실행 정책만 쓰고, 검증을 통과한 정책만 적용하는 실험적 시스템이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38308" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -90,6 +92,7 @@
     <div class="src">GeekNews<br>2점</div>
     <div class="body">
       <h3><a href="https://github.com/datadog-labs/ephyra" target="_blank" rel="noopener">Ephyra - AI 에이전트를 위한 속성 기반 테스트 라이브러리</a></h3>
+      <p>지켜야 할 조건을 정해 두고 입력을 자동으로 바꿔 가며 에이전트 동작을 검사하는 Datadog의 테스트 라이브러리다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38271" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -100,6 +103,7 @@
     <div class="src">GeekNews<br>4점</div>
     <div class="body">
       <h3><a href="https://gamemaker.io/en/blog/gamemaker-ai-contributions" target="_blank" rel="noopener">GameMaker, Godot의 AI 기여 지침 채택</a></h3>
+      <p>코드 품질과 리뷰 부담 때문에 Godot가 만든 AI 기여 규칙을 GameMaker도 그대로 가져왔다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38282" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -107,7 +111,8 @@
   <article class="item">
     <div class="src">GeekNews<br>5점</div>
     <div class="body">
-      <h3><a href="https://www.dwarkesh.com/p/no-internal-external-gap" target="_blank" rel="noopener">Anthropic과 OpenAI는 비밀리에 사용하는 내부 모델을 공개해야 한다</a></h3>
+      <h3><a href="https://www.dwarkesh.com/p/no-internal-external-gap" target="_blank" rel="noopener">드워케시 파텔 &quot;새 모델은 일반 공개 90일 뒤에야 다음 모델 개발에 쓰게 하자&quot;</a></h3>
+      <p>AI 회사가 공개 전 강력한 모델을 내부에서만 쓰는 걸 법으로 제한하자고 제안한다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38265" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -116,6 +121,7 @@
     <div class="src">GeekNews<br>4점</div>
     <div class="body">
       <h3><a href="https://ai-killchain.airwars.org" target="_blank" rel="noopener">AI 킬 체인의 해부</a></h3>
+      <p>Airwars와 AI Now가 표적 탐지부터 공격, 결과 평가까지 전쟁 각 단계에서 AI 판단이 다음 단계에 어떻게 이어지는지 분석했다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38306" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -125,7 +131,8 @@
   <article class="item">
     <div class="src">GeekNews<br>24점</div>
     <div class="body">
-      <h3><a href="https://twitter.com/Steve_Yegge/status/2127977854944288923" target="_blank" rel="noopener">1년간 시행착오 끝에 내 소프트웨어 공장이 마침내 순조롭게 돌아간다</a></h3>
+      <h3><a href="https://twitter.com/Steve_Yegge/status/2127977854944288923" target="_blank" rel="noopener">스티브 예기, AI 에이전트 &#x27;소프트웨어 공장&#x27;을 여섯 번 만든 끝에 제대로 굴러가게 됐다</a></h3>
+      <p>Gas Town 개발자가 20년 된 게임 커뮤니티를 운영하며 개발을 에이전트로 자동화한 과정을 정리했다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38300" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -133,7 +140,8 @@
   <article class="item">
     <div class="src">GeekNews<br>22점</div>
     <div class="body">
-      <h3><a href="https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/" target="_blank" rel="noopener">쓰라린 교훈이 당신의 AI 팩토리를 집어삼켰다</a></h3>
+      <h3><a href="https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/" target="_blank" rel="noopener">더 똑똑한 모델이 나오면 기존 AI 워크플로는 쓸모없어진다</a></h3>
+      <p>새 모델 위에서는 기존 하네스와 복잡한 지침이 방해가 되는데도 사람들이 몇 달씩 낡은 방식을 고수한다고 지적한다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38258" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -142,6 +150,7 @@
     <div class="src">GeekNews<br>13점</div>
     <div class="body">
       <h3><a href="https://marcarea.com/weblog/2026/11/04/ai-and-me" target="_blank" rel="noopener">프리랜서 웹 개발의 종말</a></h3>
+      <p>17년 차 프리랜서 웹 개발자가 고객이 AI로 더 싸고 좋은 결과를 얻게 되자 폐업을 고민하는 이야기다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38272" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>

@@ -8,7 +8,8 @@
    "url": "https://developer.chrome.com/blog/modern-web-guidance-v1?hl=ko",
    "topic": "https://news.hada.io/topic?id=37324",
    "points": 32,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "크롬 팀이 코딩 에이전트에 최신 웹 플랫폼 지식과 브라우저 호환성 데이터를 넣어 성능·접근성·보안을 챙기게 한다."
   },
   {
    "cat": "product",
@@ -16,7 +17,8 @@
    "url": "https://github.com/antvis/AVA",
    "topic": "https://news.hada.io/topic?id=37317",
    "points": 10,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "자연어로 데이터를 분석하고 차트를 그리는 기능을 앱이나 AI 에이전트에 붙이는 JavaScript 프레임워크다."
   },
   {
    "cat": "product",
@@ -24,7 +26,8 @@
    "url": "https://opencode.ai/product/browse",
    "topic": "https://news.hada.io/topic?id=37333",
    "points": 4,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "크롬 확장과 MCP 서버로, 코딩 에이전트가 내가 쓰던 브라우저의 로그인 상태와 확장을 그대로 쓸 수 있게 한다."
   },
   {
    "cat": "essay",
@@ -32,7 +35,8 @@
    "url": "https://zonderlabs.com/slop",
    "topic": "https://news.hada.io/topic?id=37316",
    "points": 45,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "단어는 다 아는데 누가 무엇을 했는지, 요점이 뭔지 다시 따져야 하는 불명확한 문장 때문이라고 분석한다."
   },
   {
    "cat": "essay",
@@ -40,7 +44,8 @@
    "url": "https://brunch.co.kr/@hongchanchoi/20",
    "topic": "https://news.hada.io/topic?id=37310",
    "points": 8,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "AI 시대에 무엇을 해야 할지 고민하며, 바뀐 것과 바뀌지 않은 것을 나눠 독자 의견을 구하는 브런치 글이다."
   },
   {
    "cat": "essay",
@@ -48,7 +53,8 @@
    "url": "https://neuseunhan.pages.dev/ai/llm-wiki-half-year/",
    "topic": "https://news.hada.io/topic?id=37331",
    "points": 6,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "카파시가 제안한, AI가 원본을 요약·연결해 둔 위키를 계속 고쳐 쓰는 방식을 업무에 반년 써 본 규칙과 실패담이다."
   },
   {
    "cat": "essay",
@@ -56,7 +62,8 @@
    "url": "https://velog.io/@doolyk/coding-agent-deletion-incidents-shell-analysis",
    "topic": "https://news.hada.io/topic?id=37349",
    "points": 5,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "9~11월 Claude Code·Codex·Antigravity·opencode에서 공개된 삭제 사고 10건의 실제 실행 명령을 분석했다."
   },
   {
    "cat": "showgn",
@@ -64,7 +71,8 @@
    "url": "https://news.hada.io/topic?id=37312",
    "topic": "https://news.hada.io/topic?id=37312",
    "points": 9,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "웹 작업, 엑셀·CSV 정리, 폴더 백업을 한 번 해 보이면 따라 하는 무료 Windows 자동화 도구로, 로컬 AI가 들어 있다."
   },
   {
    "cat": "showgn",
@@ -72,7 +80,8 @@
    "url": "https://news.hada.io/topic?id=37309",
    "topic": "https://news.hada.io/topic?id=37309",
    "points": 8,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "굵은 라벨·이모지·상투적인 첫 문장 같은 AI 글 버릇을 막는 지침을 문서 종류와 독자에 맞춰 조립해 준다."
   }
  ]
 }

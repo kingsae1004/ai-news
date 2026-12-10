@@ -8,15 +8,17 @@
    "url": "https://prismml.com/news/bonsai-2-5-27b",
    "topic": "https://news.hada.io/topic?id=37796",
    "points": 10,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "PrismML이 Qwen3.8 27B를 기반으로 같은 5.9GB 크기에서 에이전트 코딩과 여러 턴 도구 사용 성능을 높였다."
   },
   {
    "cat": "industry",
-   "title": "2026년 기업용 AI 현황",
+   "title": "Menlo Ventures, 기업 AI 지출 연 1,770억 달러로 1년 새 5.4배",
    "url": "https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/",
    "topic": "https://news.hada.io/topic?id=37806",
    "points": 4,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "에이전트가 스스로 병렬로 일하면서 지출이 사용자 수보다 빨리 늘고 있다는 2026년 기업용 AI 보고서다."
   },
   {
    "cat": "industry",
@@ -24,15 +26,17 @@
    "url": "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/",
    "topic": "https://news.hada.io/topic?id=37792",
    "points": 4,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "MIT 맥스 테그마크가 Anthropic 직원들과 술자리에서 정부 전복과 세계 장악 이야기가 자주 나온다고 주장했다."
   },
   {
    "cat": "essay",
-   "title": "나는 요즘 부엌에서 와인을 마시고 있다",
+   "title": "스콧 애런슨, AI가 VP≠VNP를 증명한 날의 기쁨과 불안",
    "url": "https://scottaaronson.blog/?p=10362",
    "topic": "https://news.hada.io/topic?id=37826",
    "points": 5,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Anthropic과 OpenAI가 같은 날 P≠NP의 대수적 대응물 관련 성과를 내자 수학자로서 느낀 감정을 적었다."
   },
   {
    "cat": "showgn",
@@ -40,7 +44,8 @@
    "url": "https://acrylichq.com",
    "topic": "https://news.hada.io/topic?id=37833",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "마이크로소프트 출신 엔지니어들이 만든 사무용 에이전트로, 브라우저와 내 컴퓨터에서 직접 업무를 처리한다."
   },
   {
    "cat": "showgn",
@@ -48,7 +53,8 @@
    "url": "https://erweb.io",
    "topic": "https://news.hada.io/topic?id=37830",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "만들고 싶은 앱을 채팅으로 설명하면 요구사항·DB·API·화면·테스트까지 이어서 설계해 주는 Windows용 도구다."
   },
   {
    "cat": "showgn",
@@ -56,7 +62,8 @@
    "url": "https://app.thrupage.com",
    "topic": "https://news.hada.io/topic?id=37828",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Claude·ChatGPT가 MCP로 하루 한 장짜리 할 일 목록을 읽고 쓰며, 사람이 해야 할 일을 카드로 남긴다."
   }
  ]
 }

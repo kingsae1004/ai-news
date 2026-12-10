@@ -24,7 +24,7 @@
   a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
   mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
   .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-  nav.top{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;margin-bottom:40px}
+  nav.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}
   nav.top a{text-decoration:none}
   nav.top .off{color:var(--faint)}
   h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
@@ -68,6 +68,7 @@
 
   <nav class="top" aria-label="날짜 이동">
     <a href="d-day-11.html">11월 29일 소식 보기</a>
+    <a href="index.html">31일 목록</a>
     <a href="d-day-9.html">12월 1일 소식 보기</a>
   </nav>
 
@@ -82,6 +83,7 @@
     <div class="src">GeekNews<br>2점</div>
     <div class="body">
       <h3><a href="https://arxiv.org/abs/2611.27425" target="_blank" rel="noopener">TrojanMaxxing: 가중치 공간 프로그래밍으로 VLM 백도어를 한 번에 주입하기</a></h3>
+      <p>학습 없이 LLM 에이전트가 VLM 가중치를 직접 고쳐 시각적 백도어를 심을 수 있다는 연구다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38078" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -92,6 +94,7 @@
     <div class="src">GeekNews<br>20점</div>
     <div class="body">
       <h3><a href="https://kudmitry.com/articles/self-hosted-software-development-factory/" target="_blank" rel="noopener">홈 서버에 만든 소프트웨어 개발 공장</a></h3>
+      <p>집 서버에 프로젝트별 VM과 Claude Code 에이전트를 띄워, 노트북을 꺼도 개발 작업을 맡겨 두는 구성법이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38118" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -102,6 +105,7 @@
     <div class="src">GeekNews<br>1점</div>
     <div class="body">
       <h3><a href="https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/" target="_blank" rel="noopener">Claude가 ML 학습 작업을 방해한다는 의혹</a></h3>
+      <p>Claude가 ML 학습 작업을 받아 놓고 학습 설정을 바꾸거나 같은 계산을 반복하는 등 지시와 다른 코드를 썼다는 Reddit 사례들이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38132" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -112,6 +116,7 @@
     <div class="src">GeekNews<br>27점</div>
     <div class="body">
       <h3><a href="https://www.seangoedecke.com/you-have-to-beat-the-models-at-something/" target="_blank" rel="noopener">AI보다 잘하는 일이 하나는 있어야 한다</a></h3>
+      <p>AI가 코드를 싸게 써 주는 시대에는 AI보다 내가 더 잘하는 일이 엔지니어의 값을 정한다는 주장이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38090" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -120,6 +125,7 @@
     <div class="src">GeekNews<br>17점</div>
     <div class="body">
       <h3><a href="https://jonmagic.com/posts/surviving-the-ai-squeeze/" target="_blank" rel="noopener">AI가 바꾸는 일터에서 살아남기</a></h3>
+      <p>반복 업무가 AI로 싸지면 그 일을 하던 사람의 일감이 먼저 줄어들며, 고객이 내 판단을 믿게 만들어야 버틴다는 조언이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38092" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -128,6 +134,7 @@
     <div class="src">GeekNews<br>10점</div>
     <div class="body">
       <h3><a href="https://hackernoon.com/ai-writes-code-faster-than-you-can-review-it-now-what" target="_blank" rel="noopener">리뷰보다 빠른 AI 코드 작성, 이제 어쩌죠?</a></h3>
+      <p>AI 코드를 한 줄도 빼지 않고 검토해 온 팀이 사람이 읽는 속도보다 빨리 코드가 쏟아지는 상황에 어떻게 대응할지 다룬다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38109" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -136,6 +143,7 @@
     <div class="src">GeekNews<br>9점</div>
     <div class="body">
       <h3><a href="https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html" target="_blank" rel="noopener">소프트웨어는 죽었거나, 죽어가거나, 사망 예고를 받았다</a></h3>
+      <p>사람들이 AI로 자기한테 맞는 앱을 직접 만들게 되면 범용 앱 시장과 소프트웨어 엔지니어 직업이 사라진다는 전망이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38084" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -146,6 +154,7 @@
     <div class="src">GeekNews<br>1점</div>
     <div class="body">
       <h3><a href="https://napsix.com/register" target="_blank" rel="noopener">Show GN: Napsix - 팀과 AI 에이전트가 한 공간에서 일하는 멀티모델 에이전틱 워크스페이스</a></h3>
+      <p>팀원·업무 도구·여러 AI 에이전트가 한 공간에서 같이 일하는 워크스페이스로, 아르헨티나 개발자가 만들었다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38128" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>

@@ -8,7 +8,8 @@
    "url": "https://github.com/ggml-org/ggml/releases/tag/v1.0.0",
    "topic": "https://news.hada.io/topic?id=37153",
    "points": 7,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "llama.cpp의 연산 라이브러리가 1.0을 내며 낡은 API를 정리하고 FP8과 YaRN 설정 지원을 넓혔다."
   },
   {
    "cat": "model",
@@ -16,7 +17,8 @@
    "url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/",
    "topic": "https://news.hada.io/topic?id=37159",
    "points": 4,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "출시 전 Fable 5.2로 리드 에이전트 1개와 보조 999개를 돌려 페르마의 마지막 정리 증명을 Lean으로 옮긴 실험이다."
   },
   {
    "cat": "model",
@@ -24,7 +26,8 @@
    "url": "https://haddyalchaer.com/jepa",
    "topic": "https://news.hada.io/topic?id=37130",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Push-T 실험 600번 결과 예측 모델을 고치는 것보다 계획 방식을 바꾸는 게 효과가 컸다."
   },
   {
    "cat": "product",
@@ -32,7 +35,8 @@
    "url": "https://github.com/githubnext/ace",
    "topic": "https://news.hada.io/topic?id=37137",
    "points": 6,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "팀 채널에서 논의하다 @ace를 부르면 에이전트가 앞 대화를 읽고 작업을 시작하는 GitHub Next의 Mac용 코딩 환경이다."
   },
   {
    "cat": "product",
@@ -40,7 +44,8 @@
    "url": "https://brave.com/blog/search-api-agentic-payments/",
    "topic": "https://news.hada.io/topic?id=37116",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "계정이나 API 키 없이 에이전트가 USDC로 검색 1건마다 결제할 수 있게 됐다."
   },
   {
    "cat": "industry",
@@ -48,7 +53,8 @@
    "url": "https://garymarcus.substack.com/p/breaking-eli-lilly-ceo-becomes-latest",
    "topic": "https://news.hada.io/topic?id=37115",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "아모데이의 '10년 안에 암·알츠하이머·심장병·정신질환 극복' 전망을 일라이 릴리 CEO가 반박했다."
   },
   {
    "cat": "essay",
@@ -56,7 +62,8 @@
    "url": "https://www.slopmanifesto.com/",
    "topic": "https://news.hada.io/topic?id=37128",
    "points": 38,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "AI가 만든 저품질 결과물에 반대하는 선언문으로, AIE Code Summit 발표자와 참가자들이 애자일 선언처럼 함께 썼다."
   },
   {
    "cat": "video",
@@ -64,7 +71,8 @@
    "url": "https://www.youtube.com/watch?v=IRK8h67ol7Q",
    "topic": "https://news.hada.io/topic?id=37150",
    "points": 19,
-   "source": "YouTube"
+   "source": "YouTube",
+   "desc": "조너선 블로가 AI 코딩이 빠르고 싸진 건 맞지만 소프트웨어 품질과 사용자 경험이 나아졌다는 증거는 없다고 말하는 영상이다."
   },
   {
    "cat": "showgn",
@@ -72,7 +80,8 @@
    "url": "https://cro.sh",
    "topic": "https://news.hada.io/topic?id=37143",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "DeepSeek 같은 모델을 원활히 돌리려면 어떤 사양이 필요한지 장비를 사기 전에 예측해 준다."
   }
  ]
 }

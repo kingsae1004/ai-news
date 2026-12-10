@@ -24,7 +24,7 @@
   a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
   mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
   .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-  nav.top{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;margin-bottom:40px}
+  nav.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}
   nav.top a{text-decoration:none}
   nav.top .off{color:var(--faint)}
   h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
@@ -68,6 +68,7 @@
 
   <nav class="top" aria-label="날짜 이동">
     <a href="d-day-22.html">11월 18일 소식 보기</a>
+    <a href="index.html">31일 목록</a>
     <a href="d-day-20.html">11월 20일 소식 보기</a>
   </nav>
 
@@ -82,6 +83,7 @@
     <div class="src">GeekNews<br>8점</div>
     <div class="body">
       <h3><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/" target="_blank" rel="noopener">Gemini 4 Neon - 복잡한 코딩과 분석에 추론 성능과 효율을 갖춘 AI 모델</a></h3>
+      <p>복잡한 코딩과 분석을 빠르고 싸게 처리하는 모델로, 가장 어려운 장기 작업용 Carbon 아래 단계다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37432" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -90,6 +92,7 @@
     <div class="src">GeekNews<br>3점</div>
     <div class="body">
       <h3><a href="https://micjm.com/blog/gemini-4-neon-looks-like-a-top-model/" target="_blank" rel="noopener">Gemini 4 Neon, Opus 5.5의 경쟁자가 될 것으로 보임</a></h3>
+      <p>Neon이 Carbon 수준 성능에 속도까지 빠르면 코딩 에이전트 대결 평가에서 Opus 5.5에 근접할 수 있다는 전망이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37456" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -98,6 +101,7 @@
     <div class="src">GeekNews<br>3점</div>
     <div class="body">
       <h3><a href="https://microsoft.ai/news/microsoft-ignite-2026/" target="_blank" rel="noopener">Microsoft AI, 가격 대비 성능을 앞세운 새 모델 7종 공개</a></h3>
+      <p>보안·코딩·이미지·음성·의사결정 분야 모델 7종을 내놓으며 가격 대비 성능을 내세웠다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37419" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -106,6 +110,7 @@
     <div class="src">GeekNews<br>9점</div>
     <div class="body">
       <h3><a href="https://www.radixark.com/blog/daisyrose-27b" target="_blank" rel="noopener">DaisyRose-27B - 장시간 에이전트 작업에 강화학습을 적용한 Qwen3.8-27B 기반 모델</a></h3>
+      <p>RadixArk가 작업 1,200개로 H200 144대에서 18일간 강화학습해 장시간 에이전트 작업용으로 만든 모델이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37459" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -116,6 +121,7 @@
     <div class="src">GeekNews<br>16점</div>
     <div class="body">
       <h3><a href="https://github.com/reticlehq/reticle" target="_blank" rel="noopener">Reticle - AI 코딩 에이전트가 웹/데스크톱 앱을 직접 조작해 검증하는 도구</a></h3>
+      <p>코딩 에이전트가 기능을 고친 뒤 실제 앱에서 클릭과 입력으로 로그인·결제를 돌려 보고 API 호출까지 확인한다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37440" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -124,6 +130,7 @@
     <div class="src">GeekNews<br>4점</div>
     <div class="body">
       <h3><a href="https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/" target="_blank" rel="noopener">Google Gemini의 개인 비서 기능 ‘Tasks’, 이제 무료로 제공</a></h3>
+      <p>미국·일본·한국 등 6개국에서 Gemini 4 Hydrogen 기반 개인 비서 기능을 무료로 풀기 시작했다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37433" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -132,6 +139,7 @@
     <div class="src">GeekNews<br>4점</div>
     <div class="body">
       <h3><a href="https://openai.com/index/advancing-chip-design-with-our-models/" target="_blank" rel="noopener">OpenAI 모델을 활용한 칩 설계 개선</a></h3>
+      <p>OpenAI가 자체 추론 칩 Jalapeño와 AMD 칩 회로 설계에 자사 모델을 써서 전력·성능·면적을 개선했다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37441" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -142,6 +150,7 @@
     <div class="src">GeekNews<br>34점</div>
     <div class="body">
       <h3><a href="https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering" target="_blank" rel="noopener">LLM을 활용한 리버스 엔지니어링</a></h3>
+      <p>20년간 손으로 하던 하드웨어·소프트웨어 역공학을 에이전트와 전용 스킬에 맡기고 사람은 방향만 잡아 시간을 줄인 경험이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37466" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -150,6 +159,7 @@
     <div class="src">GeekNews<br>14점</div>
     <div class="body">
       <h3><a href="https://newsletter.posthog.com/p/decision-models" target="_blank" rel="noopener">모든 작업에 LLM이 필요한 것은 아니다</a></h3>
+      <p>PostHog는 예/아니오나 정해진 선택지와 확률만 돌려주는 작은 의사결정 모델로 개인정보 탐지, 모델 선택, 검색 재정렬을 처리한다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37415" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>

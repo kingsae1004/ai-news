@@ -8,7 +8,8 @@
    "url": "https://openai.com/index/perplexity-and-intelligence/",
    "topic": "https://news.hada.io/topic?id=37649",
    "points": 4,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "OpenAI가 내부 퍼플렉시티 측정값을 공개하고 이를 회사 간 진전 비교와 공동 안전 기준으로 쓰자고 제안했다."
   },
   {
    "cat": "product",
@@ -16,15 +17,17 @@
    "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
    "topic": "https://news.hada.io/topic?id=37670",
    "points": 25,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "Unsloth Desktop으로 GPU 메모리에 맞는 모델을 받아 구독 없이 Windows PC에서 개인 AI 채팅을 돌리고 가족과 나눠 쓰는 법이다."
   },
   {
    "cat": "product",
-   "title": "HUMAN.md",
+   "title": "HUMAN.md - AI 시대 창작자가 지킬 태도를 정리한 선언문",
    "url": "https://www.human-md.ai/",
    "topic": "https://news.hada.io/topic?id=37683",
    "points": 27,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "사람의 가치는 안목뿐 아니라 일부러 규칙을 깨는 것과 뜻밖의 경험에서 얻는 영감에 있다고 말한다."
   },
   {
    "cat": "product",
@@ -32,7 +35,8 @@
    "url": "https://console.dev/analysis/the-agentic-era-of-postgres-databases",
    "topic": "https://news.hada.io/topic?id=37687",
    "points": 18,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "사람이 DB 몇 개를 오래 관리하던 방식에서, 에이전트가 필요할 때마다 DB를 대량으로 만들고 버리는 방식으로 바뀌고 있다."
   },
   {
    "cat": "product",
@@ -40,7 +44,8 @@
    "url": "https://diffs.com/words",
    "topic": "https://news.hada.io/topic?id=37676",
    "points": 14,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "OpenAI가 인수할 Pierre Computer Company의 렌더러로, AI 답변이 생성되는 동안 Markdown을 바로 그려 준다."
   },
   {
    "cat": "essay",
@@ -48,7 +53,8 @@
    "url": "https://a90.com/experiments/same-advice/",
    "topic": "https://news.hada.io/topic?id=37639",
    "points": 21,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "AI 65개에 127,918번 물어보니 일상 조언이 특정 답으로 쏠렸고 책 추천의 73%가 같은 책이었다."
   },
   {
    "cat": "essay",
@@ -56,7 +62,8 @@
    "url": "https://tomtunguz.com/we-are-all-junior-talent-now/",
    "topic": "https://news.hada.io/topic?id=37680",
    "points": 14,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "AI의 가치는 같은 일을 빨리 하는 데보다 회사가 할 수 있는 일 자체를 다시 짜는 데 있다는 주장이다."
   },
   {
    "cat": "essay",
@@ -64,7 +71,8 @@
    "url": "https://www.noemamag.com/the-mythology-of-conscious-ai/",
    "topic": "https://news.hada.io/topic?id=37641",
    "points": 7,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "목표를 이루는 능력과 주관적 경험은 다른 것이어서 AI가 똑똑해져도 의식이 생기지는 않는다고 주장한다."
   },
   {
    "cat": "showgn",
@@ -72,7 +80,8 @@
    "url": "https://news.hada.io/topic?id=37674",
    "topic": "https://news.hada.io/topic?id=37674",
    "points": 5,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "토스 지출 내역 가져오기, 당근 판매글 올리기처럼 앱에서만 되는 일을 에이전트가 실제 아이폰을 조작해 처리한다."
   }
  ]
 }

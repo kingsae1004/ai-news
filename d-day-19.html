@@ -24,7 +24,7 @@
   a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
   mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
   .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-  nav.top{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;margin-bottom:40px}
+  nav.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}
   nav.top a{text-decoration:none}
   nav.top .off{color:var(--faint)}
   h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
@@ -68,6 +68,7 @@
 
   <nav class="top" aria-label="날짜 이동">
     <a href="d-day-20.html">11월 20일 소식 보기</a>
+    <a href="index.html">31일 목록</a>
     <a href="d-day-18.html">11월 22일 소식 보기</a>
   </nav>
 
@@ -82,6 +83,7 @@
     <div class="src">GeekNews<br>6점</div>
     <div class="body">
       <h3><a href="https://alpo.ge/remark.pdf" target="_blank" rel="noopener">Anthropic 수학자, Claude와 리만 가설 및 일반화 리만 가설을 증명했다고 발표 [pdf]</a></h3>
+      <p>Anthropic 수학자 Levent Alpöge가 Claude와 함께 리만 가설과 일반화 리만 가설의 증명을 찾았다고 발표했다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37529" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -90,6 +92,7 @@
     <div class="src">GeekNews<br>6점</div>
     <div class="body">
       <h3><a href="https://thinkingmachines.ai/news/inkling-2-mini/" target="_blank" rel="noopener">Inkling 2 Mini - 노트북에서 실행하는 반복형 트랜스포머 모델</a></h3>
+      <p>Thinking Machines Lab이 총 264억 파라미터 모델을 공개했고, 약 20GB 메모리로 노트북에서 돌릴 수 있다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37545" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -100,6 +103,7 @@
     <div class="src">GeekNews<br>20점</div>
     <div class="body">
       <h3><a href="https://claude.com/ko/resources/articles/building-always-on-agents" target="_blank" rel="noopener">항상 작동하는 에이전트 구축하기</a></h3>
+      <p>세션이 끝나도 맥락을 기억하고, 대부분 대기하다 이벤트가 생기면 잠깐 일하는 상시 에이전트를 만드는 법이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37550" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -108,6 +112,7 @@
     <div class="src">GeekNews<br>5점</div>
     <div class="body">
       <h3><a href="https://www.masteringemacs.org/article/announcing-dreamcoder" target="_blank" rel="noopener">DreamCoder: Mastering Emacs 저자가 만든 코딩 하네스와 IDE</a></h3>
+      <p>Mastering Emacs 저자가 15개월 만든 AI 코딩 도구로, 여러 대화창·코드 리뷰·터미널을 브라우저 안에 나란히 둔다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37564" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -116,6 +121,7 @@
     <div class="src">GeekNews<br>5점</div>
     <div class="body">
       <h3><a href="https://ankitg.me/blog/vibecoding-inference-chip/" target="_blank" rel="noopener">추론 칩을 바이브 코딩하기</a></h3>
+      <p>FPGA 경험 없는 개발자가 코딩 에이전트로 AWS FPGA에 LLM 추론을 구현해 기준 출력과 비트 단위로 일치시켰다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37581" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -126,6 +132,7 @@
     <div class="src">GeekNews<br>20점</div>
     <div class="body">
       <h3><a href="https://manidoraisamy.com/developer-to-architect.html" target="_blank" rel="noopener">우리는 개발자들에게 알리지도 않고 아키텍트로 승진시켰다</a></h3>
+      <p>요구사항만 주고 구조를 정하지 않으면 성능과 데이터 설계까지 AI가 결정하게 된다며 Google Forms 애드온 사례를 든다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37548" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -134,6 +141,7 @@
     <div class="src">GeekNews<br>8점</div>
     <div class="body">
       <h3><a href="https://institute.deepmind.com/essays/what-comes-after-agi/" target="_blank" rel="noopener">AGI 다음에는 무엇이 올까?</a></h3>
+      <p>DeepMind가 인간 수준 AGI는 상한이 아니라며, 전문가 집단보다 적은 자원으로 더 나은 성과를 내는 초지능을 논한다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37558" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -141,7 +149,8 @@
   <article class="item">
     <div class="src">GeekNews<br>3점</div>
     <div class="body">
-      <h3><a href="https://scottaaronson.blog/?p=10344" target="_blank" rel="noopener">‘확률적 앵무새’가 리만 가설을 증명한 모양이다</a></h3>
+      <h3><a href="https://scottaaronson.blog/?p=10344" target="_blank" rel="noopener">스콧 애런슨, Claude의 리만 가설 증명 발표에 대한 첫 반응</a></h3>
+      <p>&#x27;확률적 앵무새&#x27;라 불리던 LLM이 리만 가설을 증명한 것으로 보인다는 소식에 대한 이론 컴퓨터과학자의 글이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37554" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -152,6 +161,7 @@
     <div class="src">YouTube<br>12점</div>
     <div class="body">
       <h3><a href="https://www.youtube.com/watch?v=IPh9YsWvDQk" target="_blank" rel="noopener">Codex로 일하는 새로운 방식</a></h3>
+      <p>Codex가 CLI·데스크톱 앱·ChatGPT·Slack·Agents API로 넓어져 클라우드 장기 작업과 업무 도구까지 잇는 방식을 소개한 OpenAI 영상이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37556" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>

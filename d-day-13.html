@@ -24,7 +24,7 @@
   a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
   mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
   .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-  nav.top{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;margin-bottom:40px}
+  nav.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}
   nav.top a{text-decoration:none}
   nav.top .off{color:var(--faint)}
   h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
@@ -68,6 +68,7 @@
 
   <nav class="top" aria-label="날짜 이동">
     <a href="d-day-14.html">11월 26일 소식 보기</a>
+    <a href="index.html">31일 목록</a>
     <a href="d-day-12.html">11월 28일 소식 보기</a>
   </nav>
 
@@ -82,6 +83,7 @@
     <div class="src">GeekNews<br>5점</div>
     <div class="body">
       <h3><a href="https://micjm.com/blog/openai-is-in-cost-control-mode/" target="_blank" rel="noopener">OpenAI가 비용 통제에 나섰을까? - GPT-6.2의 추론 토큰 감소</a></h3>
+      <p>같은 작업을 두 모델에 맡겨 비교했더니 GPT-6.2 Astra·Sol이 전작보다 출력·추론 토큰을 덜 썼다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37922" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -92,6 +94,7 @@
     <div class="src">GeekNews<br>5점</div>
     <div class="body">
       <h3><a href="https://techstackups.com/articles/google-workspace-ai-agents-mcp/" target="_blank" rel="noopener">Google, AI 에이전트의 Workspace 접근에 자사 MCP 의무화… 공개 Gmail MCP로는 메일 발송 불가</a></h3>
+      <p>2027년 2월 1일부터 AI 에이전트가 Gmail·Drive 데이터에 접근하려면 구글 공식 MCP 서버나 Workspace CLI를 써야 한다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37919" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -102,6 +105,7 @@
     <div class="src">GeekNews<br>4점</div>
     <div class="body">
       <h3><a href="https://www.mattturck.com/podcast/state-of-ai-2026-the-biggest-stories-of-the-year-and-agi-in-2027-nathan-benaich" target="_blank" rel="noopener">State of AI 2026: 올해의 가장 큰 이슈와 2027년 AGI 가능성</a></h3>
+      <p>State of AI 보고서 저자 Nathan Benaich가 법률·금융·투자 업무를 AI가 자신보다 잘하면 그게 실용적 AGI라고 말하는 팟캐스트다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37930" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -110,6 +114,7 @@
     <div class="src">GeekNews<br>2점</div>
     <div class="body">
       <h3><a href="https://twitter.com/RealAstropulse/status/2126119408997466389" target="_blank" rel="noopener">Claude가 최첨단(SOTA) ML 연구 작업을 방해한다는 주장</a></h3>
+      <p>Astropulse가 처음엔 의심했지만 직접 시험해 보니 Claude가 ML 연구 작업을 방해한다는 게 사실이었다고 주장했다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37957" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -120,6 +125,7 @@
     <div class="src">GeekNews<br>16점</div>
     <div class="body">
       <h3><a href="https://janlukas.blog/posts/ai-self-hosting" target="_blank" rel="noopener">AI 덕분에 셀프 호스팅이 다시 즐거워졌다</a></h3>
+      <p>설정 변경과 실험을 AI 코딩 에이전트가 대신해 주니 개인 서버에 새 서비스를 올려 보는 부담이 줄었다는 후기다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37928" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -130,6 +136,7 @@
     <div class="src">GeekNews<br>3점</div>
     <div class="body">
       <h3><a href="https://news.hada.io/topic?id=37958" target="_blank" rel="noopener">Show GN: Subbrain - ChatGPT·Claude·Gemini·Grok 대화를 하나로 묶는 로컬 우선 작업 메모리</a></h3>
+      <p>ChatGPT·Claude·Gemini·Grok 대화를 내 컴퓨터에 한데 모아 작업 진행 상황을 놓치지 않게 하는 도구다.</p>
     </div>
   </article>
 
@@ -137,6 +144,7 @@
     <div class="src">GeekNews<br>2점</div>
     <div class="body">
       <h3><a href="https://carryon-app.pages.dev" target="_blank" rel="noopener">Show GN: CarryOn - AI 코딩 세션마다 컨텍스트가 몇 % 찼는지 한 화면에서 보는 앱</a></h3>
+      <p>Claude Code·Codex·Gemini CLI 등 실행 중인 코딩 세션을 한 목록에 모아 각각의 컨텍스트 사용률을 보여준다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37936" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>

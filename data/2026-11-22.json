@@ -8,7 +8,8 @@
    "url": "https://simple-bench.com/",
    "topic": "https://news.hada.io/topic?id=37602",
    "points": 4,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "일상 추론 벤치마크에서 Astra는 77.3%(17위), Sol은 69.9%(30위)에 그쳤다."
   },
   {
    "cat": "product",
@@ -16,7 +17,8 @@
    "url": "https://github.com/vercel-labs/ui",
    "topic": "https://news.hada.io/topic?id=37600",
    "points": 10,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "팝업 열기, 항목 선택 같은 UI 기본 동작을 조합해 에이전트가 맞춤 컴포넌트를 만들 수 있게 한 Vercel 라이브러리다."
   },
   {
    "cat": "product",
@@ -24,7 +26,8 @@
    "url": "https://tedfactory.com/notes/essays/claude-code-manager-session/",
    "topic": "https://news.hada.io/topic?id=37609",
    "points": 4,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "여러 Claude Code 세션의 답을 일일이 읽는 대신, 요약해 보고하는 매니저 세션을 하나 두는 방법이다."
   },
   {
    "cat": "product",
@@ -32,7 +35,8 @@
    "url": "http://ricapar.net/ClawDOS/",
    "topic": "https://news.hada.io/topic?id=37604",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "4.77MHz 8088 CPU, RAM 640KB의 IBM PC XT에서 Claude와 대화하며 파일 편집과 프로그램 작성을 하는 에이전트다."
   },
   {
    "cat": "industry",
@@ -40,7 +44,8 @@
    "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
    "topic": "https://news.hada.io/topic?id=37625",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "보안 연구진이 일부 추론 제공업체에서 데이터 유출이나 정책 위반 정황을 찾아 OpenRouter가 함께 조사 중이다."
   },
   {
    "cat": "essay",
@@ -48,7 +53,8 @@
    "url": "https://okky.kr/articles/1566284",
    "topic": "https://news.hada.io/topic?id=37637",
    "points": 18,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "AI 때문에 컴퓨터공학 전공이 무의미하다는 주장에 맞서 CS·SE식 사고가 여전히 필요한 이유를 다룬 OKKY 글이다."
   },
   {
    "cat": "showgn",
@@ -56,7 +62,8 @@
    "url": "https://news.hada.io/topic?id=37633",
    "topic": "https://news.hada.io/topic?id=37633",
    "points": 6,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "여러 서브에이전트가 각각 뭘 하고 어디서 멈췄는지 터미널로는 알기 어려워, 픽셀 사무실 화면으로 보여 준다."
   },
   {
    "cat": "showgn",
@@ -64,7 +71,8 @@
    "url": "https://news.hada.io/topic?id=37632",
    "topic": "https://news.hada.io/topic?id=37632",
    "points": 2,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "관심 분야 소식을 AI로 요약해 출퇴근길 하루 두 번 음성으로 읽어 주는 앱으로 iOS·Android·웹에서 쓸 수 있다."
   }
  ]
 }

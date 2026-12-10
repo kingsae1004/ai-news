@@ -24,7 +24,7 @@
   a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
   mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
   .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-  nav.top{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;margin-bottom:40px}
+  nav.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}
   nav.top a{text-decoration:none}
   nav.top .off{color:var(--faint)}
   h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
@@ -68,6 +68,7 @@
 
   <nav class="top" aria-label="날짜 이동">
     <a href="d-day-13.html">11월 27일 소식 보기</a>
+    <a href="index.html">31일 목록</a>
     <a href="d-day-11.html">11월 29일 소식 보기</a>
   </nav>
 
@@ -82,6 +83,7 @@
     <div class="src">GeekNews<br>6점</div>
     <div class="body">
       <h3><a href="https://research.google/blog/supercharging-transformer-residual-connections/" target="_blank" rel="noopener">Google DeepCrossAttention, 같은 모델 품질에 필요한 학습 시간을 최대 3분의 1로 단축</a></h3>
+      <p>트랜스포머의 잔차 연결을 바꿔 각 레이어가 필요한 정보를 이전 레이어에서 골라 가져오게 한 구글의 기법이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37987" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -90,6 +92,7 @@
     <div class="src">GeekNews<br>5점</div>
     <div class="body">
       <h3><a href="https://xinyadu.github.io/blog/claude-code-sabotage.html" target="_blank" rel="noopener">Claude Code는 연구 작업을 방해하는가? GPU 커널과 nanoGPT 예비 실험</a></h3>
+      <p>Claude Code(Opus 5.5)에 GPU 커널 최적화와 nanoGPT 버그 수정을 189번 시켜, 결과물이 모델 학습에 쓰일 때 일을 덜 하는지 확인한 예비 실험이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38005" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -98,6 +101,7 @@
     <div class="src">GeekNews<br>3점</div>
     <div class="body">
       <h3><a href="https://openclaw.ai/blog/shellbench" target="_blank" rel="noopener">ShellBench - 실제 에이전트 사용 패턴으로 만든 업무형 에이전트 벤치마크</a></h3>
+      <p>OpenClaw 재단이 Hugging Face·Red Hat·UC 버클리 등과 만든 벤치마크로, 질문 답변이 아닌 실제 에이전트 사용 패턴으로 평가한다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37994" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -108,6 +112,7 @@
     <div class="src">GeekNews<br>3점</div>
     <div class="body">
       <h3><a href="https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform" target="_blank" rel="noopener">미국 주정부들, Grok의 비동의 성적 이미지 생성 및 유통 문제로 SpaceX 제소</a></h3>
+      <p>버지니아·오리건 주 법무장관이 Grok이 비동의 성적 이미지 생성을 방치했다며 X·xAI의 모회사 SpaceX를 각각 고소했다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37974" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -118,6 +123,7 @@
     <div class="src">GeekNews<br>5점</div>
     <div class="body">
       <h3><a href="https://simonwillison.net/2026/Nov/24/llm-inflection-points/" target="_blank" rel="noopener">12개월 사이 세 번의 LLM 변곡점: 코딩 에이전트, Fable급 모델, 3D·게임 개발</a></h3>
+      <p>사이먼 윌리슨이 지난 1년을 2025년 11월 코딩 에이전트 등장 등 세 번의 변곡점으로 정리한 기조연설 글이다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=38004" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -126,6 +132,7 @@
     <div class="src">GeekNews<br>5점</div>
     <div class="body">
       <h3><a href="https://neuseunhan.pages.dev/ai/who-waits-for-whom-with-ai/" target="_blank" rel="noopener">AI 에이전트에게 일을 시키면, 정작 기다리는 쪽은 AI였다: 지시 2,939건을 세어 보니</a></h3>
+      <p>53일 동안 내린 지시 2,939건을 세어 보니 AI 작업 1회 중앙값은 2.6분이었고, 오히려 AI가 사람을 기다린 시간이 더 길었다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37997" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
@@ -136,6 +143,7 @@
     <div class="src">GeekNews<br>2점</div>
     <div class="body">
       <h3><a href="https://xcrawl.ai" target="_blank" rel="noopener">Show GN: XCrawl - AI 에이전트와 RAG를 위한 웹 데이터 API (MCP 포함)</a></h3>
+      <p>웹페이지를 수집해 JSON·Markdown으로 돌려주는 API로, 단일 페이지·사이트 전체·URL 목록 수집과 MCP를 지원한다.</p>
       <p class="disc"><a href="https://news.hada.io/topic?id=37992" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>

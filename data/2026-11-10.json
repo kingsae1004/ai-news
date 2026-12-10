@@ -8,7 +8,8 @@
    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
    "topic": "https://news.hada.io/topic?id=36896",
    "points": 12,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "고난도 코딩과 과학 연구용으로, 이전 버전보다 코딩·추론·이미지 이해가 좋아졌다."
   },
   {
    "cat": "model",
@@ -16,7 +17,8 @@
    "url": "https://artificialanalysis.ai/models/claude-fable-5-2",
    "topic": "https://news.hada.io/topic?id=36910",
    "points": 7,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "같은 가격대 모델 중앙값이 40점인데 Fable 5.2는 65점을 받았다."
   },
   {
    "cat": "model",
@@ -24,7 +26,8 @@
    "url": "https://blog.nota.ai/kr/insights/local-llm-ternary-quantization",
    "topic": "https://news.hada.io/topic?id=36924",
    "points": 6,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "NVIDIA Nemotron 30B를 1.58비트로 줄여 약 60GB를 10GB로 만들고 맥북에서 돌리며 성능을 되살린 기록이다."
   },
   {
    "cat": "model",
@@ -32,7 +35,8 @@
    "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
    "topic": "https://news.hada.io/topic?id=36944",
    "points": 3,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "DeepMind가 사람과 AI 에이전트를 함께 써서 Signal 프로토콜 실제 코드가 핵심 보안 속성을 지키는지 검증했다."
   },
   {
    "cat": "product",
@@ -40,7 +44,8 @@
    "url": "https://github.com/shinyobjectz/raea",
    "topic": "https://news.hada.io/topic?id=36917",
    "points": 13,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "만들고 싶은 걸 설명하면 에이전트가 React/TypeScript 코드를 쓰고 GPU로 영상과 모션 그래픽을 렌더링한다."
   },
   {
    "cat": "product",
@@ -48,7 +53,8 @@
    "url": "https://notesbylex.com/fable-5-2-one-shotted-my-nephews-dream-game",
    "topic": "https://news.hada.io/topic?id=36929",
    "points": 10,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "조카가 그린 캐릭터와 프로토타입을 주고 한 번 요청했더니 밤새 12스테이지짜리 횡스크롤 게임이 완성됐다."
   },
   {
    "cat": "industry",
@@ -56,7 +62,8 @@
    "url": "https://www.eetimes.com/deepx-tapes-out-second-gen-chip-projects-6-7x-performance-gain-with-lpddr5x-pim/",
    "topic": "https://news.hada.io/topic?id=36920",
    "points": 4,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "국내 엣지 AI 반도체 스타트업으로, 로봇·드론처럼 전력 제약이 큰 기기에서 생성형 AI를 돌리는 칩이다."
   },
   {
    "cat": "industry",
@@ -64,7 +71,8 @@
    "url": "https://finance.yahoo.com/technology/ai/articles/apple-cuts-internal-ai-usage-194500447.html",
    "topic": "https://news.hada.io/topic?id=36891",
    "points": 5,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "AI 사용을 늘리면서도 비용을 줄이려고 일부 엔지니어의 하루 AI 예산을 낮췄다."
   },
   {
    "cat": "industry",
@@ -72,7 +80,8 @@
    "url": "https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/",
    "topic": "https://news.hada.io/topic?id=36935",
    "points": 4,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "내부 티켓 분류 모델을 교체해 100만 건당 비용을 약 22,200달러에서 500달러로 98% 줄였다."
   },
   {
    "cat": "essay",
@@ -80,7 +89,8 @@
    "url": "https://twitter.com/shaharglazner/status/2119796029256032278",
    "topic": "https://news.hada.io/topic?id=36945",
    "points": 24,
-   "source": "GeekNews"
+   "source": "GeekNews",
+   "desc": "같은 AI 도구를 써도 엔지니어마다 결과물이 크게 갈린다는 X 스레드다."
   }
  ]
 }
