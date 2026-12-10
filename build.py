@@ -26,7 +26,7 @@ CATEGORIES = [
     ("product", "제품과 도구"),
     ("industry", "업계와 정책"),
     ("essay", "생각해 볼 글"),
-    ("video", "영상"),
+    ("video", "영상과 SNS"),
     ("showgn", "국내 개발자가 만든 것"),
 ]
 
