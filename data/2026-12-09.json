@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-09",
+ "lede": "구글이 **객체별 편집과 레이어 분리를 지원하는 Nano Banana 3**를 내놨고, OpenRouter는 3,130조 토큰 사용량으로 본 올해 AI 사용 현황을 공개했다. 로컬 LLM으로 개발하는 시대가 왔느냐는 글도 반응이 있었다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "Nano Banana 3 - 객체별 정밀 편집과 레이어 분리를 지원하는 이미지 모델",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "topic": "https://news.hada.io/topic?id=38617",
+   "points": 3,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "로컬 LLM으로 개발할 시대가 왔나?",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "topic": "https://news.hada.io/topic?id=38628",
+   "points": 6,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "OpenAI, Codex에서 앱 데모를 녹화하고 PR에 첨부하는 Capture 플러그인 공개",
+   "url": "https://help.openai.com/ko-kr/articles/20001731-capturing-screenshots-and-videos-in-codex",
+   "topic": "https://news.hada.io/topic?id=38633",
+   "points": 2,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "OpenRouter가 3,130조 토큰으로 본 2026년 AI 사용 현황",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "topic": "https://news.hada.io/topic?id=38624",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "암호학계의 절박한 호소: 암호 연구에서 LLM 사용을 제한하는 것은 해롭다",
+   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "topic": "https://news.hada.io/topic?id=38642",
+   "points": 3,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "디자이너를 대체하는 것은 AI가 아니라 AI를 쓰는 동료들이다",
+   "url": "https://andybudd.com/archives/2026/11/designers-aren-t-being-replaced-by-ai-they-re-being-replaced-by-colleagues-with-ai",
+   "topic": "https://news.hada.io/topic?id=38637",
+   "points": 7,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "AGI 이후 데이터 분석은 어떻게 될까?",
+   "url": "https://fsdatalab.github.io/blog/analytics-after-agi/",
+   "topic": "https://news.hada.io/topic?id=38639",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "AI가 자꾸 딴소리한다면? mattpocock/skills 27개로 바이브코딩을 엔지니어링으로 바꾸는 법",
+   "url": "https://www.hafuture.com/ko/blog/mattpocock-skills-vibe-coding-guide",
+   "topic": "https://news.hada.io/topic?id=38647",
+   "points": 2,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: Search Visibility - API 키 없이 쓰는 오픈소스 SEO·AI 검색(GEO) 진단 CLI / MCP / 크롬 확장",
+   "url": "https://news.hada.io/topic?id=38630",
+   "topic": "https://news.hada.io/topic?id=38630",
+   "points": 3,
+   "source": "GeekNews"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-07",
+ "lede": "일요일이라 굵직한 발표보다 읽을거리가 많았다. **Claude가 Apple Watch에서도 돌아가게 됐고**, Anthropic은 최첨단 모델의 개발 속도를 조절하기 위한 역량 측정 방법을 공개했다. 로컬 모델이 이제 충분히 쓸 만하다는 글도 눈에 띈다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "최첨단 AI 개발 속도를 조절하기 위한 모델 역량 측정",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "topic": "https://news.hada.io/topic?id=38474",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "로컬 모델은 이제 충분히 쓸 만함",
+   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+   "topic": "https://news.hada.io/topic?id=38472",
+   "points": 3,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "Claude, Apple Watch에서 이용 가능",
+   "url": "https://support.claude.com/ko/articles/18637277-apple-watch에서-claude-사용하기",
+   "topic": "https://news.hada.io/topic?id=38497",
+   "points": 6,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "AWS, AI 에이전트를 위한 로컬 자격 증명 데몬 공개",
+   "url": "https://github.com/aws/credential-daemon",
+   "topic": "https://news.hada.io/topic?id=38502",
+   "points": 3,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "AI에 전력투구하는 기업들은 어떻게 일하는가",
+   "url": "https://www.lukew.com/ff/2173/crazy-agent-scale-companies-all-in-on-ai",
+   "topic": "https://news.hada.io/topic?id=38506",
+   "points": 13,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "늘 일에서 벗어나지 못하는 삶: AI 시대에 20대 창업자로 산다는 것",
+   "url": "https://review.firstround.com/young-ai-founders/",
+   "topic": "https://news.hada.io/topic?id=38503",
+   "points": 12,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "그럼 이제 모든 소프트웨어가 무료라는 건가?",
+   "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+   "topic": "https://news.hada.io/topic?id=38546",
+   "points": 9,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "SQLite의 마지막 인간 작성 릴리스",
+   "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+   "topic": "https://news.hada.io/topic?id=38513",
+   "points": 7,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: On 문서 — 한글(HWP·HWPX) 문서를 읽고·만들고·결재 전 점검하는 웹 편집기와 MCP 서버",
+   "url": "https://news.hada.io/topic?id=38504",
+   "topic": "https://news.hada.io/topic?id=38504",
+   "points": 2,
+   "source": "GeekNews"
+  }
+ ]
+}

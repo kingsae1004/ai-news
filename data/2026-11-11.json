@@ -1,0 +1,70 @@
+{
+ "date": "2026-11-11",
+ "lede": "구글이 **복잡한 코딩과 연구용 Gemini 4 Carbon을 일반 공개**했다. Apple은 여러 Mac을 묶어 로컬 모델을 돌리는 'Harbor'를 준비 중이고, Expo와 Vercel은 각각 AI 에이전트 중심 런타임과 데스크톱 조작 CLI를 내놨다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "Google, 복잡한 코딩과 연구를 위한 Gemini 4 Carbon 일반 공개",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+   "topic": "https://news.hada.io/topic?id=36950",
+   "points": 8,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "Expo의 Exact - React 없이 웹·iOS·macOS·Linux 앱을 만드는 AI 에이전트 중심 런타임",
+   "url": "https://github.com/expo/exact",
+   "topic": "https://news.hada.io/topic?id=36991",
+   "points": 21,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "Vercel agent-desktop - AI 에이전트가 데스크톱 앱을 조작하는 CLI",
+   "url": "https://github.com/vercel-labs/agent-desktop",
+   "topic": "https://news.hada.io/topic?id=36967",
+   "points": 13,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "Apple, 여러 Mac을 묶어 로컬 AI 모델을 실행하는 ‘Harbor’ 준비 중",
+   "url": "https://9to5mac.com/2026/11/10/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy/",
+   "topic": "https://news.hada.io/topic?id=36982",
+   "points": 8,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "Claude Whiteboards, Claude Sheets, Claude Data - 팀 협업 보드, 스프레드시트, 데이터 분석 도구",
+   "url": "https://claude.com/resources/articles/sheets-whiteboards-data",
+   "topic": "https://news.hada.io/topic?id=36958",
+   "points": 3,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "기업용 AI 제품은 어떻게 가격을 매기는가",
+   "url": "https://baincapitalventures.com/insight/there-is-no-ai-pricing-playbook-here-are-the-patterns-winning-right-now/",
+   "topic": "https://news.hada.io/topic?id=36970",
+   "points": 3,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "AI 사용은 취약한 코드베이스를 만든다",
+   "url": "https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase/",
+   "topic": "https://news.hada.io/topic?id=36955",
+   "points": 19,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "Ask GN: 비개발자인데, AI 회의록 요약에서 제가 제안한 게 합의한 걸로 정리됩니다",
+   "url": "https://news.hada.io/topic?id=36986",
+   "topic": "https://news.hada.io/topic?id=36986",
+   "points": 6,
+   "source": "GeekNews"
+  }
+ ]
+}

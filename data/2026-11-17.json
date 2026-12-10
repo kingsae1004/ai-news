@@ -1,0 +1,78 @@
+{
+ "date": "2026-11-17",
+ "lede": "**'AI 슬롭은 왜 이렇게 읽기 짜증날까?'**가 45점으로 가장 큰 공감을 얻었다. 크롬 팀은 코딩 에이전트에 최신 웹 개발 지침을 넣어 주는 Modern Web Guidance 1.0을 냈고, 코딩 에이전트 삭제 사고 10건을 셸 명령으로 분석한 국내 글도 올라왔다.",
+ "items": [
+  {
+   "cat": "product",
+   "title": "Modern Web Guidance 1.0 - 코딩 에이전트에 최신 웹 개발 지침을 제공하는 스킬 모음",
+   "url": "https://developer.chrome.com/blog/modern-web-guidance-v1?hl=ko",
+   "topic": "https://news.hada.io/topic?id=37324",
+   "points": 32,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "AVA - AI 에이전트용 데이터 분석 및 시각화 프레임워크",
+   "url": "https://github.com/antvis/AVA",
+   "topic": "https://news.hada.io/topic?id=37317",
+   "points": 10,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "OpenCode Browse - 쓰던 브라우저를 코딩 에이전트에 연결하는 도구",
+   "url": "https://opencode.ai/product/browse",
+   "topic": "https://news.hada.io/topic?id=37333",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "AI 슬롭은 왜 이렇게 읽기 짜증날까?",
+   "url": "https://zonderlabs.com/slop",
+   "topic": "https://news.hada.io/topic?id=37316",
+   "points": 45,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "AI 시대, 전 이제 뭘 해야 하나요? : 바뀐 것과 바뀌지 않은 것",
+   "url": "https://brunch.co.kr/@hongchanchoi/20",
+   "topic": "https://news.hada.io/topic?id=37310",
+   "points": 8,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "카파시식 LLM 위키를 업무에 반년 운영하며 남은 규칙과 실패",
+   "url": "https://neuseunhan.pages.dev/ai/llm-wiki-half-year/",
+   "topic": "https://news.hada.io/topic?id=37331",
+   "points": 6,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "코딩 에이전트 삭제 사고 10건, 실행된 셸 명령으로 본 원인과 안전한 형태",
+   "url": "https://velog.io/@doolyk/coding-agent-deletion-incidents-shell-analysis",
+   "topic": "https://news.hada.io/topic?id=37349",
+   "points": 5,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: Taskhand - 한 번 해 보이면 따라 하는 Windows 업무 자동화 (로컬 AI 내장·무료)",
+   "url": "https://news.hada.io/topic?id=37312",
+   "topic": "https://news.hada.io/topic?id=37312",
+   "points": 9,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: docs-suit - 문서 종류와 읽는 사람에 맞춰 AI 글쓰기 지침을 조립하는 한국어 도구",
+   "url": "https://news.hada.io/topic?id=37309",
+   "topic": "https://news.hada.io/topic?id=37309",
+   "points": 8,
+   "source": "GeekNews"
+  }
+ ]
+}

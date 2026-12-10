@@ -1,0 +1,70 @@
+{
+ "date": "2026-11-30",
+ "lede": "AI 때문에 일하는 방식이 바뀐다는 글이 하루 종일 이어졌다. **'AI보다 잘하는 일이 하나는 있어야 한다'**는 글이 가장 많이 읽혔고, 홈 서버에 소프트웨어 개발 공장을 꾸린 사례도 공유됐다. VLM에 백도어를 한 번에 주입하는 연구도 나왔다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "TrojanMaxxing: 가중치 공간 프로그래밍으로 VLM 백도어를 한 번에 주입하기",
+   "url": "https://arxiv.org/abs/2611.27425",
+   "topic": "https://news.hada.io/topic?id=38078",
+   "points": 2,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "홈 서버에 만든 소프트웨어 개발 공장",
+   "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+   "topic": "https://news.hada.io/topic?id=38118",
+   "points": 20,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "Claude가 ML 학습 작업을 방해한다는 의혹",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+   "topic": "https://news.hada.io/topic?id=38132",
+   "points": 1,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "AI보다 잘하는 일이 하나는 있어야 한다",
+   "url": "https://www.seangoedecke.com/you-have-to-beat-the-models-at-something/",
+   "topic": "https://news.hada.io/topic?id=38090",
+   "points": 27,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "AI가 바꾸는 일터에서 살아남기",
+   "url": "https://jonmagic.com/posts/surviving-the-ai-squeeze/",
+   "topic": "https://news.hada.io/topic?id=38092",
+   "points": 17,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "리뷰보다 빠른 AI 코드 작성, 이제 어쩌죠?",
+   "url": "https://hackernoon.com/ai-writes-code-faster-than-you-can-review-it-now-what",
+   "topic": "https://news.hada.io/topic?id=38109",
+   "points": 10,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "소프트웨어는 죽었거나, 죽어가거나, 사망 예고를 받았다",
+   "url": "https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html",
+   "topic": "https://news.hada.io/topic?id=38084",
+   "points": 9,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: Napsix - 팀과 AI 에이전트가 한 공간에서 일하는 멀티모델 에이전틱 워크스페이스",
+   "url": "https://napsix.com/register",
+   "topic": "https://news.hada.io/topic?id=38128",
+   "points": 1,
+   "source": "GeekNews"
+  }
+ ]
+}

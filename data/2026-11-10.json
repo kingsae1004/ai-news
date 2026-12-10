@@ -1,0 +1,86 @@
+{
+ "date": "2026-11-10",
+ "lede": "**Anthropic이 코딩과 과학 연구 역량을 높인 Claude Fable 5.2와 Mythos 5.2를 공개**했다. Artificial Analysis 지능 지수에서는 역대 최고인 65점이 나왔다. 국내 DeepX는 5W 미만으로 1,000억 파라미터 추론을 노리는 2세대 칩 DX-M2를 테이프아웃했다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "Claude Fable 5.2와 Mythos 5.2 - 복잡한 코딩과 과학 연구 역량을 강화한 AI 모델",
+   "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+   "topic": "https://news.hada.io/topic?id=36896",
+   "points": 12,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "Claude Fable 5.2, Artificial Analysis 지능 지수에서 역대 최고인 65점 기록",
+   "url": "https://artificialanalysis.ai/models/claude-fable-5-2",
+   "topic": "https://news.hada.io/topic?id=36910",
+   "points": 7,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "1.58비트 터너리 양자화로 30B LLM을 맥북에서 돌리기: 0점에서 89.4%까지 복원한 기록",
+   "url": "https://blog.nota.ai/kr/insights/local-llm-ternary-quantization",
+   "topic": "https://news.hada.io/topic?id=36924",
+   "points": 6,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "AlphaProof Code - Signal 암호화 구현을 기계어 수준에서 형식 검증",
+   "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+   "topic": "https://news.hada.io/topic?id=36944",
+   "points": 3,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "raea - AI가 코드로 만든 영상/3D/게임을 GPU에서 렌더링하는 엔진",
+   "url": "https://github.com/shinyobjectz/raea",
+   "topic": "https://news.hada.io/topic?id=36917",
+   "points": 13,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "Fable 5.2, 조카가 꿈꾸던 게임을 한 번의 요청으로 구현",
+   "url": "https://notesbylex.com/fable-5-2-one-shotted-my-nephews-dream-game",
+   "topic": "https://news.hada.io/topic?id=36929",
+   "points": 10,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "DeepX, 2세대 AI 칩 DX-M2 테이프아웃 완료 - 5W 미만에서 최대 1,000억 파라미터 모델 추론 목표",
+   "url": "https://www.eetimes.com/deepx-tapes-out-second-gen-chip-projects-6-7x-performance-gain-with-lpddr5x-pim/",
+   "topic": "https://news.hada.io/topic?id=36920",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "Apple, 엔지니어의 하루 AI 지출 한도를 300달러에서 200달러로 낮춰",
+   "url": "https://finance.yahoo.com/technology/ai/articles/apple-cuts-internal-ai-usage-194500447.html",
+   "topic": "https://news.hada.io/topic?id=36891",
+   "points": 5,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "Amazon, Sonnet 4.6을 Strands Decider로 대체해 수백만 달러 절감",
+   "url": "https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/",
+   "topic": "https://news.hada.io/topic?id=36935",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "2026년, 엔지니어로 살아간다는 것",
+   "url": "https://twitter.com/shaharglazner/status/2119796029256032278",
+   "topic": "https://news.hada.io/topic?id=36945",
+   "points": 24,
+   "source": "GeekNews"
+  }
+ ]
+}

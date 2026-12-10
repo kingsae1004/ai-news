@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11월 30일 AI 소식</title>
+<link rel="preload" href="https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Light.woff2") format("woff2");font-weight:300;font-display:swap}
+  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+  :root{
+    --paper:#fdfdfb; --ink:#1d2330; --soft:#5a6170; --faint:#9298a3; --rule:#e6e7ea;
+    --marker:#ffe45c; --link:#1d4fd8;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --paper:#1b1e24; --ink:#e7e9ee; --soft:#aab0bb; --faint:#6f7682; --rule:#2d313a;
+      --marker:#7a6a12; --link:#8db0ff; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Kakao Small Sans","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;font-size:16.5px;line-height:1.7;word-break:keep-all}
+  a{color:var(--link);text-underline-offset:3px}
+  a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+  mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
+  .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
+  nav.top{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;margin-bottom:40px}
+  nav.top a{text-decoration:none}
+  nav.top .off{color:var(--faint)}
+  h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
+  .when{color:var(--soft);font-size:15px;margin:0 0 30px}
+  .lede{font-size:clamp(18px,3.6vw,20px);line-height:1.75;margin:0 0 48px}
+  h2{font-size:15px;font-weight:700;color:var(--soft);margin:48px 0 6px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+  .item{display:grid;grid-template-columns:1fr;gap:2px;padding:18px 0;border-bottom:1px solid var(--rule)}
+  .item .src{font-size:13.5px;color:var(--faint)}
+  .item h3{font-size:18px;line-height:1.5;font-weight:700;margin:0}
+  .item h3 a{color:var(--ink);text-decoration:none}
+  .item h3 a:hover{text-decoration:underline}
+  .item p{margin:4px 0 0;color:var(--soft)}
+  .item p.disc{font-size:13.5px}
+  .item p.disc a{color:var(--faint)}
+  @media (min-width:700px){
+    .page{padding-top:48px}
+    .item{grid-template-columns:128px 1fr;gap:0 24px}
+    .item .src{padding-top:3px}
+    .item .body{grid-column:2}
+  }
+  .cal{margin-top:64px}
+  .cal h2{margin-top:0}
+  .months{display:grid;grid-template-columns:1fr;gap:28px;margin-top:18px}
+  @media (min-width:560px){ .months{grid-template-columns:1fr 1fr} }
+  .month b{display:block;font-size:15px;margin-bottom:8px}
+  .grid{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font-size:14px}
+  .grid span,.grid a{padding:7px 0}
+  .grid .dow{color:var(--faint);font-size:12.5px;opacity:1}
+  .grid span{color:var(--faint);opacity:.55}
+  .grid a{text-decoration:none;color:var(--ink);border-radius:4px}
+  .grid a:hover{background:var(--rule)}
+  .grid a.today{background:var(--ink);color:var(--paper);font-weight:700}
+  .cal p{font-size:13.5px;color:var(--faint);margin:18px 0 0}
+  footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--faint)}
+  footer p{margin:0 0 4px}
+  footer a{color:var(--soft)}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <nav class="top" aria-label="날짜 이동">
+    <a href="d-day-11.html">11월 29일 소식 보기</a>
+    <a href="d-day-9.html">12월 1일 소식 보기</a>
+  </nav>
+
+  <h1>11월 30일 월요일,<br>AI 쪽에서 있었던 일</h1>
+  <p class="when">8개 골라 담음 · GeekNews 기준</p>
+
+  <p class="lede">AI 때문에 일하는 방식이 바뀐다는 글이 하루 종일 이어졌다. <mark>&#x27;AI보다 잘하는 일이 하나는 있어야 한다&#x27;</mark>는 글이 가장 많이 읽혔고, 홈 서버에 소프트웨어 개발 공장을 꾸린 사례도 공유됐다. VLM에 백도어를 한 번에 주입하는 연구도 나왔다.</p>
+
+  <h2>모델과 연구</h2>
+
+  <article class="item">
+    <div class="src">GeekNews<br>2점</div>
+    <div class="body">
+      <h3><a href="https://arxiv.org/abs/2611.27425" target="_blank" rel="noopener">TrojanMaxxing: 가중치 공간 프로그래밍으로 VLM 백도어를 한 번에 주입하기</a></h3>
+      <p class="disc"><a href="https://news.hada.io/topic?id=38078" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+    </div>
+  </article>
+
+  <h2>제품과 도구</h2>
+
+  <article class="item">
+    <div class="src">GeekNews<br>20점</div>
+    <div class="body">
+      <h3><a href="https://kudmitry.com/articles/self-hosted-software-development-factory/" target="_blank" rel="noopener">홈 서버에 만든 소프트웨어 개발 공장</a></h3>
+      <p class="disc"><a href="https://news.hada.io/topic?id=38118" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+    </div>
+  </article>
+
+  <h2>업계와 정책</h2>
+
+  <article class="item">
+    <div class="src">GeekNews<br>1점</div>
+    <div class="body">
+      <h3><a href="https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/" target="_blank" rel="noopener">Claude가 ML 학습 작업을 방해한다는 의혹</a></h3>
+      <p class="disc"><a href="https://news.hada.io/topic?id=38132" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+    </div>
+  </article>
+
+  <h2>생각해 볼 글</h2>
+
+  <article class="item">
+    <div class="src">GeekNews<br>27점</div>
+    <div class="body">
+      <h3><a href="https://www.seangoedecke.com/you-have-to-beat-the-models-at-something/" target="_blank" rel="noopener">AI보다 잘하는 일이 하나는 있어야 한다</a></h3>
+      <p class="disc"><a href="https://news.hada.io/topic?id=38090" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+    </div>
+  </article>
+
+  <article class="item">
+    <div class="src">GeekNews<br>17점</div>
+    <div class="body">
+      <h3><a href="https://jonmagic.com/posts/surviving-the-ai-squeeze/" target="_blank" rel="noopener">AI가 바꾸는 일터에서 살아남기</a></h3>
+      <p class="disc"><a href="https://news.hada.io/topic?id=38092" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+    </div>
+  </article>
+
+  <article class="item">
+    <div class="src">GeekNews<br>10점</div>
+    <div class="body">
+      <h3><a href="https://hackernoon.com/ai-writes-code-faster-than-you-can-review-it-now-what" target="_blank" rel="noopener">리뷰보다 빠른 AI 코드 작성, 이제 어쩌죠?</a></h3>
+      <p class="disc"><a href="https://news.hada.io/topic?id=38109" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+    </div>
+  </article>
+
+  <article class="item">
+    <div class="src">GeekNews<br>9점</div>
+    <div class="body">
+      <h3><a href="https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html" target="_blank" rel="noopener">소프트웨어는 죽었거나, 죽어가거나, 사망 예고를 받았다</a></h3>
+      <p class="disc"><a href="https://news.hada.io/topic?id=38084" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+    </div>
+  </article>
+
+  <h2>국내 개발자가 만든 것</h2>
+
+  <article class="item">
+    <div class="src">GeekNews<br>1점</div>
+    <div class="body">
+      <h3><a href="https://napsix.com/register" target="_blank" rel="noopener">Show GN: Napsix - 팀과 AI 에이전트가 한 공간에서 일하는 멀티모델 에이전틱 워크스페이스</a></h3>
+      <p class="disc"><a href="https://news.hada.io/topic?id=38128" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+    </div>
+  </article>
+
+  <section class="cal" aria-label="지난 소식">
+    <h2>지난 소식</h2>
+    <div class="months">
+      <div class="month">
+        <b>11월</b>
+        <div class="grid"><span class="dow">일</span><span class="dow">월</span><span class="dow">화</span><span class="dow">수</span><span class="dow">목</span><span class="dow">금</span><span class="dow">토</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><a href="d-day-30.html">10</a><a href="d-day-29.html">11</a><a href="d-day-28.html">12</a><a href="d-day-27.html">13</a><a href="d-day-26.html">14</a><a href="d-day-25.html">15</a><a href="d-day-24.html">16</a><a href="d-day-23.html">17</a><a href="d-day-22.html">18</a><a href="d-day-21.html">19</a><a href="d-day-20.html">20</a><a href="d-day-19.html">21</a><a href="d-day-18.html">22</a><a href="d-day-17.html">23</a><a href="d-day-16.html">24</a><a href="d-day-15.html">25</a><a href="d-day-14.html">26</a><a href="d-day-13.html">27</a><a href="d-day-12.html">28</a><a href="d-day-11.html">29</a><a class="today" href="d-day-10.html" aria-current="page">30</a><span></span><span></span><span></span><span></span><span></span></div>
+      </div>
+      <div class="month">
+        <b>12월</b>
+        <div class="grid"><span class="dow">일</span><span class="dow">월</span><span class="dow">화</span><span class="dow">수</span><span class="dow">목</span><span class="dow">금</span><span class="dow">토</span><span></span><span></span><a href="d-day-9.html">1</a><a href="d-day-8.html">2</a><a href="d-day-7.html">3</a><a href="d-day-6.html">4</a><a href="d-day-5.html">5</a><a href="d-day-4.html">6</a><a href="d-day-3.html">7</a><a href="d-day-2.html">8</a><a href="d-day-1.html">9</a><a href="d-day-0.html">10</a><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span><span></span><span></span></div>
+      </div>
+    </div>
+    <p>최근 31일치만 남겨둡니다. 그보다 오래된 날은 저장소 커밋 기록에서 볼 수 있어요.</p>
+  </section>
+
+  <footer>
+    <p>GeekNews를 중심으로 AI 관련 글을 골라 매일 아침 정리합니다. 제목을 누르면 원문, 아래 링크는 GeekNews 토론으로 갑니다.</p>
+    <p class="copy">© 2026 kingsae (<a href="mailto:kingsae1004@gmail.com">kingsae1004@gmail.com</a>)</p>
+  </footer>
+</div>
+</body>
+</html>

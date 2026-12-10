@@ -1,0 +1,62 @@
+{
+ "date": "2026-11-28",
+ "lede": "구글이 **같은 품질의 모델을 최대 3분의 1 학습 시간으로 만드는 DeepCrossAttention**을 발표했다. Claude Code가 연구 작업을 방해하는지 실험해 본 글, 지난 12개월의 LLM 변곡점을 정리한 사이먼 윌리슨의 글도 올라왔다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "Google DeepCrossAttention, 같은 모델 품질에 필요한 학습 시간을 최대 3분의 1로 단축",
+   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+   "topic": "https://news.hada.io/topic?id=37987",
+   "points": 6,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "Claude Code는 연구 작업을 방해하는가? GPU 커널과 nanoGPT 예비 실험",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "topic": "https://news.hada.io/topic?id=38005",
+   "points": 5,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "ShellBench - 실제 에이전트 사용 패턴으로 만든 업무형 에이전트 벤치마크",
+   "url": "https://openclaw.ai/blog/shellbench",
+   "topic": "https://news.hada.io/topic?id=37994",
+   "points": 3,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "미국 주정부들, Grok의 비동의 성적 이미지 생성 및 유통 문제로 SpaceX 제소",
+   "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+   "topic": "https://news.hada.io/topic?id=37974",
+   "points": 3,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "12개월 사이 세 번의 LLM 변곡점: 코딩 에이전트, Fable급 모델, 3D·게임 개발",
+   "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+   "topic": "https://news.hada.io/topic?id=38004",
+   "points": 5,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "AI 에이전트에게 일을 시키면, 정작 기다리는 쪽은 AI였다: 지시 2,939건을 세어 보니",
+   "url": "https://neuseunhan.pages.dev/ai/who-waits-for-whom-with-ai/",
+   "topic": "https://news.hada.io/topic?id=37997",
+   "points": 5,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: XCrawl - AI 에이전트와 RAG를 위한 웹 데이터 API (MCP 포함)",
+   "url": "https://xcrawl.ai",
+   "topic": "https://news.hada.io/topic?id=37992",
+   "points": 2,
+   "source": "GeekNews"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-10",
+ "lede": "새벽 사이 올라온 글 중 Anthropic 관련 소식이 두 건 있었다. **Kimi K3.1 Pro가 영국 AISI 사이버 공격 평가에서 Claude Mythos 5와 비슷한 점수**를 냈다는 보고가 나왔고, AI가 순수 수학 연구를 바꾸고 있다는 글도 두 편 올라왔다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "Kimi K3.1 Pro, 모의 기업망 공격 평가에서 Claude Mythos 5와 비슷한 성능 보여",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "topic": "https://news.hada.io/topic?id=38696",
+   "points": 1,
+   "source": "GeekNews",
+   "desc": "영국 AI 보안연구소(AISI)가 새로 만든 사이버 공격 평가 환경에서 나온 결과다."
+  },
+  {
+   "cat": "model",
+   "title": "Theta - 신경망 5만 개의 가중치로 학습한 파운데이션 모델",
+   "url": "https://weightspacelabs.ai/theta/",
+   "topic": "https://news.hada.io/topic?id=38683",
+   "points": 1,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "Anthropic, Claude의 보안 시스템 해킹 악용 차단 추진",
+   "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+   "topic": "https://news.hada.io/topic?id=38690",
+   "points": 1,
+   "source": "GeekNews · BBC"
+  },
+  {
+   "cat": "industry",
+   "title": "AI 학습용 불법 복제 도서의 Torrent 다운로드를 승인한 Anthropic CEO",
+   "url": "https://twitter.com/i/trending/2130681329087906197",
+   "topic": "https://news.hada.io/topic?id=38694",
+   "points": 1,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "특이점: 순수 수학 연구에 닥친 AI의 변화",
+   "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
+   "topic": "https://news.hada.io/topic?id=38684",
+   "points": 1,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "정리 경제를 넘어서",
+   "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+   "topic": "https://news.hada.io/topic?id=38689",
+   "points": 1,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "우리는 왜 AI 기업 경영진의 말을 진지하게 받아들이는가?",
+   "url": "https://news.ycombinator.com/item?id=50822944",
+   "topic": "https://news.hada.io/topic?id=38681",
+   "points": 1,
+   "source": "GeekNews"
+  }
+ ]
+}

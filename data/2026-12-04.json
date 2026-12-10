@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-04",
+ "lede": "오픈 웨이트 모델이 쏟아진 날이다. **Qwen4가 온디바이스 버전과 100만 토큰 컨텍스트의 35B MoE를 함께 내놨고**, MiniMax M4도 100만 토큰 멀티모달로 나왔다. DeepSeek-V4.1-Flash 748B를 RTX 4090 한 장으로 돌린 실험도 있었다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "Qwen4-35B-A3B - 100만 토큰 컨텍스트를 지원하는 멀티모달 MoE 모델",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "topic": "https://news.hada.io/topic?id=38350",
+   "points": 6,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "url": "https://huggingface.co/blog/qwen4",
+   "topic": "https://news.hada.io/topic?id=38356",
+   "points": 2,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "MiniMax M4 발표 - 100만 토큰을 지원하는 멀티모달 MoE 모델",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "topic": "https://news.hada.io/topic?id=38318",
+   "points": 3,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "DeepSeek-V4.1-Flash 748B를 RTX 4090 한 장과 RAM 약 470GiB로 실행",
+   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+   "topic": "https://news.hada.io/topic?id=38342",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "오픈 웨이트 모델은 얼마나 뒤처져 있을까?",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "topic": "https://news.hada.io/topic?id=38323",
+   "points": 13,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "Personal Finance in Claude - 은행과 카드 계좌를 연결해 개인 재무를 묻는 기능",
+   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "topic": "https://news.hada.io/topic?id=38372",
+   "points": 2,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "Declare - 사람과 AI 에이전트를 위한 선언형 UI 언어",
+   "url": "https://github.com/davidtemkin/declarelang",
+   "topic": "https://news.hada.io/topic?id=38335",
+   "points": 5,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "AI 시대에 대비해 지금 할 수 있는 일",
+   "url": "https://anil.recoil.org/notes/ai-prepping",
+   "topic": "https://news.hada.io/topic?id=38357",
+   "points": 14,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "AI 도입은 조직 설계의 문제다",
+   "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+   "topic": "https://news.hada.io/topic?id=38312",
+   "points": 12,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: 쇼츠 속 그 목소리를 쓸 수 있는 타입캐스트 공식 ChatGPT 플러그인",
+   "url": "https://news.hada.io/topic?id=38346",
+   "topic": "https://news.hada.io/topic?id=38346",
+   "points": 2,
+   "source": "GeekNews"
+  }
+ ]
+}

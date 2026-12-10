@@ -1,0 +1,78 @@
+{
+ "date": "2026-11-12",
+ "lede": "**Anthropic이 IPO 희망가 70~78달러를 공개**했고 11월 19일 나스닥 거래가 예상된다. 구글은 입력 하나로 질문 최대 1,000개를 평가하는 Gemini Decisions API를, Apple은 RAG용 빠른 검색 연구를 냈다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "추론은 어떤 목적함수를 풀고 있는가?",
+   "url": "https://alexwang.ai/posts/reasoning-as-pathfinding/",
+   "topic": "https://news.hada.io/topic?id=37055",
+   "points": 12,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "더 나은, 더 효율적인 RAG를 위한 빠른 검색",
+   "url": "https://machinelearning.apple.com/research/faster-retrieval",
+   "topic": "https://news.hada.io/topic?id=37031",
+   "points": 10,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "Gemini Decisions API - 입력 하나에 최대 1,000개 질문을 평가하는 멀티모달 API",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+   "topic": "https://news.hada.io/topic?id=37011",
+   "points": 13,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "OpenMAIC - 주제나 문서를 AI 교사와 토론하는 수업으로 만드는 오픈소스 플랫폼",
+   "url": "https://github.com/THU-MAIC/OpenMAIC",
+   "topic": "https://news.hada.io/topic?id=37017",
+   "points": 10,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "Atuin Threads: 모든 머신의 에이전트 세션을 한곳에",
+   "url": "https://blog.atuin.sh/threads-agent-sessions/",
+   "topic": "https://news.hada.io/topic?id=37009",
+   "points": 9,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "Anthropic, IPO 희망가 70~78달러 공개… 11월 19일 나스닥 거래 예상",
+   "url": "https://ipo.anthropic.com/us/",
+   "topic": "https://news.hada.io/topic?id=37054",
+   "points": 5,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "AI와 일할 때 가장 자주 던지는 질문: 지금 관성에 끌려가고 있는가?",
+   "url": "https://medium.com/@ibare/inertia-not-hallucination-working-with-ai-agents-247475c4986d",
+   "topic": "https://news.hada.io/topic?id=37030",
+   "points": 7,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "100% AI 사용 의무화 1년 후, 아무도 이해하지 못하는 우리의 코드",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1xq2n3t/a_year_after_the_100_ai_mandate_nobody/",
+   "topic": "https://news.hada.io/topic?id=37006",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: 쌤컷 - 설치 없이 브라우저에서 돌아가는 무료 영상 편집기 (MCP로 Claude·ChatGPT가 편집 가능)",
+   "url": "https://ssamtool.com",
+   "topic": "https://news.hada.io/topic?id=37022",
+   "points": 6,
+   "source": "GeekNews"
+  }
+ ]
+}

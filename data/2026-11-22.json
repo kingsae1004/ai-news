@@ -1,0 +1,70 @@
+{
+ "date": "2026-11-22",
+ "lede": "Vercel이 **AI 에이전트가 UI 기본 동작을 조합해 컴포넌트를 만드는 UI SDK**를 공개했다. GPT-6.2 Astra와 Sol이 SimpleBench에서 부진했다는 결과, 추론 제공업체들의 데이터 처리 사고를 다룬 OpenRouter 공지도 올라왔다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "Astra 6.2와 Sol 6.2, SimpleBench에서 부진",
+   "url": "https://simple-bench.com/",
+   "topic": "https://news.hada.io/topic?id=37602",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "UI SDK - AI 에이전트가 UI의 기본 동작을 조합해 컴포넌트를 만드는 라이브러리",
+   "url": "https://github.com/vercel-labs/ui",
+   "topic": "https://news.hada.io/topic?id=37600",
+   "points": 10,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "결재 서류를 쌓아 두던 부장에서 보고받는 사장으로 – Claude Code 매니저 세션 만들기",
+   "url": "https://tedfactory.com/notes/essays/claude-code-manager-session/",
+   "topic": "https://news.hada.io/topic?id=37609",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "ClawDOS - DOS용 AI 코딩 에이전트",
+   "url": "http://ricapar.net/ClawDOS/",
+   "topic": "https://news.hada.io/topic?id=37604",
+   "points": 2,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "추론 제공업체의 데이터 처리 사고",
+   "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
+   "topic": "https://news.hada.io/topic?id=37625",
+   "points": 2,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "AI 시대, 컴퓨터공학과 소프트웨어공학적 사고의 가치",
+   "url": "https://okky.kr/articles/1566284",
+   "topic": "https://news.hada.io/topic?id=37637",
+   "points": 18,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: Agent Office - Claude Code 서브에이전트가 일하는 모습을 픽셀 사무실로 보여주는 뷰어",
+   "url": "https://news.hada.io/topic?id=37633",
+   "topic": "https://news.hada.io/topic?id=37633",
+   "points": 6,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: 맹고 - 관심 분야 소식만 골라 AI로 요약하고 출근길에 읽어 주는 앱",
+   "url": "https://news.hada.io/topic?id=37632",
+   "topic": "https://news.hada.io/topic?id=37632",
+   "points": 2,
+   "source": "GeekNews"
+  }
+ ]
+}

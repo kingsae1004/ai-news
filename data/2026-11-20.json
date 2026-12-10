@@ -1,0 +1,62 @@
+{
+ "date": "2026-11-20",
+ "lede": "**AI가 왜 로컬로 향하는지** 다룬 Pete Warden 인터뷰와 함께, HWP·PDF 같은 국내 문서를 LLM용 Markdown으로 바꾸는 도구가 두 개나 올라왔다. Claude가 블랙홀 물리학의 미해결 문제 두 가지를 풀었다는 Anthropic 발표도 있었다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "Claude, 블랙홀 물리학의 미해결 문제 두 가지 해결",
+   "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+   "topic": "https://news.hada.io/topic?id=37487",
+   "points": 2,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "AI는 왜 로컬로 향하는가",
+   "url": "https://thedataexchange.media/pete-warden-moonshine/",
+   "topic": "https://news.hada.io/topic?id=37491",
+   "points": 7,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "너희 AI 안전장치 따위 엿 먹어라",
+   "url": "https://ounapuu.ee/posts/2026/11/19/unsafeguards/",
+   "topic": "https://news.hada.io/topic?id=37484",
+   "points": 3,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: OpenDocKit - HWP부터 PDF·엑셀까지, 실제로 올라오는 문서를 LLM용 Markdown으로 바꾸는 파이썬 라이브러리",
+   "url": "https://news.hada.io/topic?id=37495",
+   "topic": "https://news.hada.io/topic?id=37495",
+   "points": 7,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: Namoo - 부모님의 이야기를 AI 인터뷰로 기록해 이북과 오디오북으로 만들어 주는 앱",
+   "url": "https://namoo.ai",
+   "topic": "https://news.hada.io/topic?id=37506",
+   "points": 3,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: rdocs2md – Rust로 만든 경량 문서→Markdown 변환 CLI/MCP (HWP/PDF/Office 지원)",
+   "url": "https://news.hada.io/topic?id=37522",
+   "topic": "https://news.hada.io/topic?id=37522",
+   "points": 2,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: Clipnote - 내 PC 안에서만 영상을 요약하는 크롬 확장 (Qwen3 4B, WebGPU)",
+   "url": "https://news.hada.io/topic?id=37486",
+   "topic": "https://news.hada.io/topic?id=37486",
+   "points": 2,
+   "source": "GeekNews"
+  }
+ ]
+}

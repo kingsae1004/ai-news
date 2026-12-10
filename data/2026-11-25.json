@@ -1,0 +1,62 @@
+{
+ "date": "2026-11-25",
+ "lede": "**5.9GB 크기에 에이전트 코딩을 강화한 로컬 모델 Ternary Bonsai 2.5 27B**가 나왔다. Menlo Ventures는 2026년 기업용 AI 현황 보고서를 냈고, 맥스 테그마크의 Anthropic 비판 발언도 논란이 됐다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "Ternary Bonsai 2.5 27B - 5.9GB 크기를 유지하며 에이전트 코딩을 강화한 로컬 AI 모델",
+   "url": "https://prismml.com/news/bonsai-2-5-27b",
+   "topic": "https://news.hada.io/topic?id=37796",
+   "points": 10,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "2026년 기업용 AI 현황",
+   "url": "https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/",
+   "topic": "https://news.hada.io/topic?id=37806",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "맥스 테그마크 \"Anthropic 직원들, '세계 장악'을 공개적으로 이야기한다\"",
+   "url": "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/",
+   "topic": "https://news.hada.io/topic?id=37792",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "나는 요즘 부엌에서 와인을 마시고 있다",
+   "url": "https://scottaaronson.blog/?p=10362",
+   "topic": "https://news.hada.io/topic?id=37826",
+   "points": 5,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: 아크릴 – 브라우저와 내 컴퓨터에서 일하는 사무용 AI 에이전트",
+   "url": "https://acrylichq.com",
+   "topic": "https://news.hada.io/topic?id=37833",
+   "points": 2,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: ERWeb - 로컬 LLM과 채팅으로 요구사항부터 테스트까지 앱을 만드는 Windows 모델링 도구 (베타)",
+   "url": "https://erweb.io",
+   "topic": "https://news.hada.io/topic?id=37830",
+   "points": 2,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: Thrupage - AI 에이전트가 사람 몫의 일을 카드로 남기는 할 일 앱",
+   "url": "https://app.thrupage.com",
+   "topic": "https://news.hada.io/topic?id=37828",
+   "points": 2,
+   "source": "GeekNews"
+  }
+ ]
+}

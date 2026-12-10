@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-01",
+ "lede": "전 Codex 개발자가 **2027년에 AI 엔지니어가 되는 가장 빠른 길**을 설명한 영상이 51점으로 한 주 최고 반응을 얻었다. 에이전트 하네스를 그림으로 풀어낸 가이드도 많이 읽혔고, 다리오 아모데이는 개발 속도 조절론 2부를 냈다.",
+ "items": [
+  {
+   "cat": "product",
+   "title": "에이전트 하네스 비쥬얼 가이드",
+   "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+   "topic": "https://news.hada.io/topic?id=38162",
+   "points": 39,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "DoorDash, 정확도 손실 없이 LLM 검색 비용 98% 절감",
+   "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+   "topic": "https://news.hada.io/topic?id=38152",
+   "points": 5,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "The Last Boring Slide - 스스로 고쳐 쓰는 AI 발표 자료",
+   "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+   "topic": "https://news.hada.io/topic?id=38172",
+   "points": 7,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "다리오 아모데이: 우리는 최첨단 AI 개발의 속도를 조절해야 한다, 2부",
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "topic": "https://news.hada.io/topic?id=38146",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "논문 작성은 더 이상 능력의 신호가 아니다",
+   "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+   "topic": "https://news.hada.io/topic?id=38183",
+   "points": 12,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "AI는 이제 나보다 똑똑하다",
+   "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+   "topic": "https://news.hada.io/topic?id=38148",
+   "points": 9,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "video",
+   "title": "2027년 AI 엔지니어가 되는 가장 빠른 방법 - 전 Codex 개발자의 조언",
+   "url": "https://www.youtube.com/watch?v=QSWCHXccCC4",
+   "topic": "https://news.hada.io/topic?id=38169",
+   "points": 51,
+   "source": "YouTube"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: KoTag Guard - 위인명과 고객명을 구분해 마스킹하는 로컬 한국어 LLM 프록시",
+   "url": "https://news.hada.io/topic?id=38185",
+   "topic": "https://news.hada.io/topic?id=38185",
+   "points": 2,
+   "source": "GeekNews"
+  }
+ ]
+}

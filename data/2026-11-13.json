@@ -1,0 +1,70 @@
+{
+ "date": "2026-11-13",
+ "lede": "구글이 **일상 코딩과 에이전트 작업용으로 빠른 Gemini 4 Hydrogen**을 내놓고, Antigravity가 Carbon과 Hydrogen을 알아서 바꿔 쓰게 했다. 개인 컴퓨터에서 도는 1,450억 매개변수 모델 Edge0, Apple의 Foundation Models 프레임워크도 같은 날 나왔다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "Gemini 4 Hydrogen - 일상적인 코딩과 에이전트 작업을 위한 빠른 실행 모델",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+   "topic": "https://news.hada.io/topic?id=37068",
+   "points": 14,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "Edge0-145B - 개인 컴퓨터에서 실행하는 1,450억 매개변수 AI 모델",
+   "url": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer",
+   "topic": "https://news.hada.io/topic?id=37100",
+   "points": 7,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "Google Antigravity에 Orchestrator 추가, 코딩 중 Carbon과 Hydrogen 자동 전환",
+   "url": "https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/",
+   "topic": "https://news.hada.io/topic?id=37077",
+   "points": 8,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "Foundation Models framework - 온디바이스와 클라우드 LLM을 통합하는 Swift API",
+   "url": "https://developer.apple.com/foundation-models-framework/",
+   "topic": "https://news.hada.io/topic?id=37098",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "nac - 긴 작업에서 원래 목표를 잃지 않게 하는 에이전트 하네스",
+   "url": "https://github.com/arcee-ai/nac",
+   "topic": "https://news.hada.io/topic?id=37085",
+   "points": 7,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "비개발자가 AI에게 일을 맡기며 여기서 물어본 세 가지, 받은 답을 정리했습니다",
+   "url": "https://brunch.co.kr/@17a5cc92f24e4d6/454",
+   "topic": "https://news.hada.io/topic?id=37105",
+   "points": 3,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "자애로운 수출 통제 기계",
+   "url": "https://mercuriusdream.com/loving-controls/",
+   "topic": "https://news.hada.io/topic?id=37088",
+   "points": 3,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: ModelsThatRun - RTX 4090에서 잰 오픈 모델 속도, VRAM, 정확도, 라이선스",
+   "url": "https://news.hada.io/topic?id=37099",
+   "topic": "https://news.hada.io/topic?id=37099",
+   "points": 6,
+   "source": "GeekNews"
+  }
+ ]
+}

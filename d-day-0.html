@@ -23,38 +23,28 @@
   a{color:var(--link);text-underline-offset:3px}
   a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
   mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
-
   .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-
-  .note{font-size:13px;color:var(--faint);margin:0 0 28px}
-
-  nav.top{display:flex;justify-content:space-between;font-size:14.5px;margin-bottom:40px}
+  nav.top{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;margin-bottom:40px}
   nav.top a{text-decoration:none}
   nav.top .off{color:var(--faint)}
-
   h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
   .when{color:var(--soft);font-size:15px;margin:0 0 30px}
-
   .lede{font-size:clamp(18px,3.6vw,20px);line-height:1.75;margin:0 0 48px}
-
   h2{font-size:15px;font-weight:700;color:var(--soft);margin:48px 0 6px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
-
   .item{display:grid;grid-template-columns:1fr;gap:2px;padding:18px 0;border-bottom:1px solid var(--rule)}
   .item .src{font-size:13.5px;color:var(--faint)}
   .item h3{font-size:18px;line-height:1.5;font-weight:700;margin:0}
   .item h3 a{color:var(--ink);text-decoration:none}
   .item h3 a:hover{text-decoration:underline}
   .item p{margin:4px 0 0;color:var(--soft)}
-  .item .mine{margin-top:8px;color:var(--ink)}
-
+  .item p.disc{font-size:13.5px}
+  .item p.disc a{color:var(--faint)}
   @media (min-width:700px){
     .page{padding-top:48px}
     .item{grid-template-columns:128px 1fr;gap:0 24px}
     .item .src{padding-top:3px}
     .item .body{grid-column:2}
   }
-
-  /* 달력 */
   .cal{margin-top:64px}
   .cal h2{margin-top:0}
   .months{display:grid;grid-template-columns:1fr;gap:28px;margin-top:18px}
@@ -62,20 +52,19 @@
   .month b{display:block;font-size:15px;margin-bottom:8px}
   .grid{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font-size:14px}
   .grid span,.grid a{padding:7px 0}
-  .grid .dow{color:var(--faint);font-size:12.5px}
+  .grid .dow{color:var(--faint);font-size:12.5px;opacity:1}
   .grid span{color:var(--faint);opacity:.55}
   .grid a{text-decoration:none;color:var(--ink);border-radius:4px}
   .grid a:hover{background:var(--rule)}
   .grid a.today{background:var(--ink);color:var(--paper);font-weight:700}
   .cal p{font-size:13.5px;color:var(--faint);margin:18px 0 0}
-
-  footer{margin-top:56px;font-size:13.5px;color:var(--faint)}
+  footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--faint)}
+  footer p{margin:0 0 4px}
+  footer a{color:var(--soft)}
 </style>
 </head>
 <body>
 <div class="page">
-
-  <p class="note">템플릿 예시입니다. 아래 기사 내용은 자리를 채우려고 넣은 가짜 문장이에요.</p>
 
   <nav class="top" aria-label="날짜 이동">
     <a href="d-day-1.html">12월 9일 소식 보기</a>
@@ -83,68 +72,70 @@
   </nav>
 
   <h1>12월 10일 목요일,<br>AI 쪽에서 있었던 일</h1>
-  <p class="when">오전 7시에 정리 · 9개 골라 담음</p>
+  <p class="when">7개 골라 담음 · GeekNews 기준</p>
 
-  <p class="lede">
-    오늘은 영상 쪽 소식이 많았다. 큰 회사 두 곳이 긴 영상을 장면 단위로 이해하는 모델을 내놨고,
-    <mark>1B 이하 크기로 ARM 기기에서 돌아가는 모델</mark>도 하나 공개됐다.
-    국내에서는 통신사들의 AI 에이전트 경쟁 기사가 이어졌다.
-  </p>
+  <p class="lede">새벽 사이 올라온 글 중 Anthropic 관련 소식이 두 건 있었다. <mark>Kimi K3.1 Pro가 영국 AISI 사이버 공격 평가에서 Claude Mythos 5와 비슷한 점수</mark>를 냈다는 보고가 나왔고, AI가 순수 수학 연구를 바꾸고 있다는 글도 두 편 올라왔다.</p>
 
   <h2>모델과 연구</h2>
 
   <article class="item">
-    <div class="src">매체 이름<br>3시간 전</div>
+    <div class="src">GeekNews<br>1점</div>
     <div class="body">
-      <h3><a href="#">긴 영상을 장면별로 나눠 설명하는 멀티모달 모델 발표</a></h3>
-      <p>한 시간 넘는 영상을 넣으면 장면 경계와 등장 인물, 사물을 시간 코드와 함께 뽑아준다고 한다. 공개 벤치마크에서 기존 모델보다 높은 점수를 냈다.</p>
-      <p class="mine"><mark>장면 메타데이터 DB 구상에 바로 써볼 만하다.</mark></p>
+      <h3><a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" target="_blank" rel="noopener">Kimi K3.1 Pro, 모의 기업망 공격 평가에서 Claude Mythos 5와 비슷한 성능 보여</a></h3>
+      <p>영국 AI 보안연구소(AISI)가 새로 만든 사이버 공격 평가 환경에서 나온 결과다.</p>
+      <p class="disc"><a href="https://news.hada.io/topic?id=38696" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <article class="item">
-    <div class="src">GeekNews<br>5시간 전</div>
+    <div class="src">GeekNews<br>1점</div>
     <div class="body">
-      <h3><a href="#">ARM 보드에서 실시간으로 도는 1B 이하 언어 모델 공개</a></h3>
-      <p>양자화 버전 기준 메모리 600MB 안팎. 댓글에서는 한국어 품질은 아직 부족하다는 의견이 많았다.</p>
+      <h3><a href="https://weightspacelabs.ai/theta/" target="_blank" rel="noopener">Theta - 신경망 5만 개의 가중치로 학습한 파운데이션 모델</a></h3>
+      <p class="disc"><a href="https://news.hada.io/topic?id=38683" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <h2>제품과 서비스</h2>
+  <h2>업계와 정책</h2>
 
   <article class="item">
-    <div class="src">GeekNews<br>8시간 전</div>
+    <div class="src">GeekNews · BBC<br>1점</div>
     <div class="body">
-      <h3><a href="#">오픈소스 AI 영상 편집기 1.0 정식 출시</a></h3>
-      <p>자막 자동 생성, 컷 편집, 배경 제거를 한 화면에서 처리한다. MIT 라이선스.</p>
-    </div>
-  </article>
-
-  <h2>국내</h2>
-
-  <article class="item">
-    <div class="src">매체 이름<br>1시간 전</div>
-    <div class="body">
-      <h3><a href="#">통신 3사, 내년 AI 에이전트 서비스 확대 계획 밝혀</a></h3>
-      <p>IPTV 음성 검색과 고객센터 상담부터 적용한다는 내용이 공통으로 나왔다.</p>
-    </div>
-  </article>
-
-  <h2>영상과 SNS</h2>
-
-  <article class="item">
-    <div class="src">YouTube<br>12분 34초</div>
-    <div class="body">
-      <h3><a href="#">이번 주 AI 소식 정리 (채널 이름)</a></h3>
-      <p>새 모델 세 개를 직접 써보고 비교한 영상. 5분부터 보면 된다.</p>
+      <h3><a href="https://www.bbc.com/news/articles/cmg46px4gee7o" target="_blank" rel="noopener">Anthropic, Claude의 보안 시스템 해킹 악용 차단 추진</a></h3>
+      <p class="disc"><a href="https://news.hada.io/topic?id=38690" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <article class="item">
-    <div class="src">Instagram<br>@계정이름</div>
+    <div class="src">GeekNews<br>1점</div>
     <div class="body">
-      <h3><a href="#">AI로만 만든 30초 광고 제작 과정</a></h3>
-      <p>이미지 생성부터 편집까지 쓴 도구 목록을 캡션에 정리해 뒀다.</p>
+      <h3><a href="https://twitter.com/i/trending/2130681329087906197" target="_blank" rel="noopener">AI 학습용 불법 복제 도서의 Torrent 다운로드를 승인한 Anthropic CEO</a></h3>
+      <p class="disc"><a href="https://news.hada.io/topic?id=38694" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+    </div>
+  </article>
+
+  <h2>생각해 볼 글</h2>
+
+  <article class="item">
+    <div class="src">GeekNews<br>1점</div>
+    <div class="body">
+      <h3><a href="https://www.math.columbia.edu/~woit/wordpress/?p=16037" target="_blank" rel="noopener">특이점: 순수 수학 연구에 닥친 AI의 변화</a></h3>
+      <p class="disc"><a href="https://news.hada.io/topic?id=38684" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+    </div>
+  </article>
+
+  <article class="item">
+    <div class="src">GeekNews<br>1점</div>
+    <div class="body">
+      <h3><a href="https://davidbessis.substack.com/p/beyond-the-theorem-economy" target="_blank" rel="noopener">정리 경제를 넘어서</a></h3>
+      <p class="disc"><a href="https://news.hada.io/topic?id=38689" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+    </div>
+  </article>
+
+  <article class="item">
+    <div class="src">GeekNews<br>1점</div>
+    <div class="body">
+      <h3><a href="https://news.ycombinator.com/item?id=50822944" target="_blank" rel="noopener">우리는 왜 AI 기업 경영진의 말을 진지하게 받아들이는가?</a></h3>
+      <p class="disc"><a href="https://news.hada.io/topic?id=38681" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
@@ -153,31 +144,20 @@
     <div class="months">
       <div class="month">
         <b>11월</b>
-        <div class="grid">
-          <span class="dow">일</span><span class="dow">월</span><span class="dow">화</span><span class="dow">수</span><span class="dow">목</span><span class="dow">금</span><span class="dow">토</span>
-          <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span>
-          <span>8</span><span>9</span><a href="d-day-30.html">10</a><a href="d-day-29.html">11</a><a href="d-day-28.html">12</a><a href="d-day-27.html">13</a><a href="d-day-26.html">14</a>
-          <a href="d-day-25.html">15</a><a href="d-day-24.html">16</a><a href="d-day-23.html">17</a><a href="d-day-22.html">18</a><a href="d-day-21.html">19</a><a href="d-day-20.html">20</a><a href="d-day-19.html">21</a>
-          <a href="d-day-18.html">22</a><a href="d-day-17.html">23</a><a href="d-day-16.html">24</a><a href="d-day-15.html">25</a><a href="d-day-14.html">26</a><a href="d-day-13.html">27</a><a href="d-day-12.html">28</a>
-          <a href="d-day-11.html">29</a><a href="d-day-10.html">30</a>
-        </div>
+        <div class="grid"><span class="dow">일</span><span class="dow">월</span><span class="dow">화</span><span class="dow">수</span><span class="dow">목</span><span class="dow">금</span><span class="dow">토</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><a href="d-day-30.html">10</a><a href="d-day-29.html">11</a><a href="d-day-28.html">12</a><a href="d-day-27.html">13</a><a href="d-day-26.html">14</a><a href="d-day-25.html">15</a><a href="d-day-24.html">16</a><a href="d-day-23.html">17</a><a href="d-day-22.html">18</a><a href="d-day-21.html">19</a><a href="d-day-20.html">20</a><a href="d-day-19.html">21</a><a href="d-day-18.html">22</a><a href="d-day-17.html">23</a><a href="d-day-16.html">24</a><a href="d-day-15.html">25</a><a href="d-day-14.html">26</a><a href="d-day-13.html">27</a><a href="d-day-12.html">28</a><a href="d-day-11.html">29</a><a href="d-day-10.html">30</a><span></span><span></span><span></span><span></span><span></span></div>
       </div>
       <div class="month">
         <b>12월</b>
-        <div class="grid">
-          <span class="dow">일</span><span class="dow">월</span><span class="dow">화</span><span class="dow">수</span><span class="dow">목</span><span class="dow">금</span><span class="dow">토</span>
-          <span></span><span></span><a href="d-day-9.html">1</a><a href="d-day-8.html">2</a><a href="d-day-7.html">3</a><a href="d-day-6.html">4</a><a href="d-day-5.html">5</a>
-          <a href="d-day-4.html">6</a><a href="d-day-3.html">7</a><a href="d-day-2.html">8</a><a href="d-day-1.html">9</a><a class="today" href="d-day-0.html" aria-current="page">10</a><span>11</span><span>12</span>
-          <span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span>
-          <span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span>
-          <span>27</span><span>28</span><span>29</span><span>30</span><span>31</span>
-        </div>
+        <div class="grid"><span class="dow">일</span><span class="dow">월</span><span class="dow">화</span><span class="dow">수</span><span class="dow">목</span><span class="dow">금</span><span class="dow">토</span><span></span><span></span><a href="d-day-9.html">1</a><a href="d-day-8.html">2</a><a href="d-day-7.html">3</a><a href="d-day-6.html">4</a><a href="d-day-5.html">5</a><a href="d-day-4.html">6</a><a href="d-day-3.html">7</a><a href="d-day-2.html">8</a><a href="d-day-1.html">9</a><a class="today" href="d-day-0.html" aria-current="page">10</a><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span><span></span><span></span></div>
       </div>
     </div>
     <p>최근 31일치만 남겨둡니다. 그보다 오래된 날은 저장소 커밋 기록에서 볼 수 있어요.</p>
   </section>
 
-  <footer>GeekNews, YouTube, Instagram, 뉴스 기사에서 골라 매일 아침 정리합니다.</footer>
+  <footer>
+    <p>GeekNews를 중심으로 AI 관련 글을 골라 매일 아침 정리합니다. 제목을 누르면 원문, 아래 링크는 GeekNews 토론으로 갑니다.</p>
+    <p class="copy">© 2026 kingsae (<a href="mailto:kingsae1004@gmail.com">kingsae1004@gmail.com</a>)</p>
+  </footer>
 </div>
 </body>
 </html>

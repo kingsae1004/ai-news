@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-03",
+ "lede": "스티브 예기가 **1년 동안 다듬은 '소프트웨어 공장'이 이제야 순조롭게 돈다**고 썼고, 바로 그 AI 팩토리 방식을 쓰라린 교훈이 집어삼켰다는 반론도 올라왔다. 에이전트 하네스에 eBPF 같은 관찰 계층이 필요하다는 글도 있다.",
+ "items": [
+  {
+   "cat": "product",
+   "title": "에이전트 하네스에도 eBPF가 필요하다",
+   "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+   "topic": "https://news.hada.io/topic?id=38308",
+   "points": 10,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "Ephyra - AI 에이전트를 위한 속성 기반 테스트 라이브러리",
+   "url": "https://github.com/datadog-labs/ephyra",
+   "topic": "https://news.hada.io/topic?id=38271",
+   "points": 2,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "GameMaker, Godot의 AI 기여 지침 채택",
+   "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+   "topic": "https://news.hada.io/topic?id=38282",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "Anthropic과 OpenAI는 비밀리에 사용하는 내부 모델을 공개해야 한다",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "topic": "https://news.hada.io/topic?id=38265",
+   "points": 5,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "AI 킬 체인의 해부",
+   "url": "https://ai-killchain.airwars.org",
+   "topic": "https://news.hada.io/topic?id=38306",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "1년간 시행착오 끝에 내 소프트웨어 공장이 마침내 순조롭게 돌아간다",
+   "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+   "topic": "https://news.hada.io/topic?id=38300",
+   "points": 24,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "쓰라린 교훈이 당신의 AI 팩토리를 집어삼켰다",
+   "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+   "topic": "https://news.hada.io/topic?id=38258",
+   "points": 22,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "프리랜서 웹 개발의 종말",
+   "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+   "topic": "https://news.hada.io/topic?id=38272",
+   "points": 13,
+   "source": "GeekNews"
+  }
+ ]
+}

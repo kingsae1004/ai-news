@@ -1,0 +1,54 @@
+{
+ "date": "2026-11-16",
+ "lede": "**Qwen4-Max가 네이티브 비전과 100만 토큰 컨텍스트**를 갖추고 나왔다. a16z는 AI 시대 게임 개발자의 탄생을 다뤘고, 젠슨 황 이후 Nvidia의 앞날을 묻는 스티브 블랭크의 글도 올라왔다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "Qwen4-Max - 네이티브 비전과 100만 토큰 컨텍스트를 갖춘 장기 작업용 AI 모델",
+   "url": "https://qwen.ai/blog?id=qwen4-max",
+   "topic": "https://news.hada.io/topic?id=37262",
+   "points": 5,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "강화학습을 시각적으로 이해하기",
+   "url": "https://aatishb.com/myriad/how-brains-learn/",
+   "topic": "https://news.hada.io/topic?id=37214",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "젠슨 황 이후, Nvidia는 어디로 가나?",
+   "url": "https://steveblank.com/2026/11/15/whats-next-for-nvidia/",
+   "topic": "https://news.hada.io/topic?id=37266",
+   "points": 6,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "AI 시대, 새로운 게임 개발자는 어떻게 탄생할까",
+   "url": "https://www.a16z.news/p/gamings-next-origin-stories",
+   "topic": "https://news.hada.io/topic?id=37243",
+   "points": 18,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: Poly Duo - ChatGPT와 Claude가 각자 답하고 서로 확인하는 무료 iPhone·Android 앱",
+   "url": "https://news.hada.io/topic?id=37233",
+   "topic": "https://news.hada.io/topic?id=37233",
+   "points": 5,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: MaaC – 악보를 코드로 쓰고 AI가 편곡까지 하게 만든 음악 언어와 Rust CLI",
+   "url": "https://news.hada.io/topic?id=37285",
+   "topic": "https://news.hada.io/topic?id=37285",
+   "points": 3,
+   "source": "GeekNews"
+  }
+ ]
+}

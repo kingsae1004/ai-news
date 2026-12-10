@@ -1,0 +1,78 @@
+{
+ "date": "2026-11-19",
+ "lede": "구글이 **복잡한 코딩과 분석용 Gemini 4 Neon**을 내놓자 Opus 5.5의 경쟁자가 될 거라는 평이 바로 나왔다. Microsoft는 Ignite에서 새 모델 7종을 공개했고, Gemini의 개인 비서 기능 Tasks는 무료가 됐다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "Gemini 4 Neon - 복잡한 코딩과 분석에 추론 성능과 효율을 갖춘 AI 모델",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+   "topic": "https://news.hada.io/topic?id=37432",
+   "points": 8,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "Gemini 4 Neon, Opus 5.5의 경쟁자가 될 것으로 보임",
+   "url": "https://micjm.com/blog/gemini-4-neon-looks-like-a-top-model/",
+   "topic": "https://news.hada.io/topic?id=37456",
+   "points": 3,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "Microsoft AI, 가격 대비 성능을 앞세운 새 모델 7종 공개",
+   "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
+   "topic": "https://news.hada.io/topic?id=37419",
+   "points": 3,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "DaisyRose-27B - 장시간 에이전트 작업에 강화학습을 적용한 Qwen3.8-27B 기반 모델",
+   "url": "https://www.radixark.com/blog/daisyrose-27b",
+   "topic": "https://news.hada.io/topic?id=37459",
+   "points": 9,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "Reticle - AI 코딩 에이전트가 웹/데스크톱 앱을 직접 조작해 검증하는 도구",
+   "url": "https://github.com/reticlehq/reticle",
+   "topic": "https://news.hada.io/topic?id=37440",
+   "points": 16,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "Google Gemini의 개인 비서 기능 ‘Tasks’, 이제 무료로 제공",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+   "topic": "https://news.hada.io/topic?id=37433",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "OpenAI 모델을 활용한 칩 설계 개선",
+   "url": "https://openai.com/index/advancing-chip-design-with-our-models/",
+   "topic": "https://news.hada.io/topic?id=37441",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "LLM을 활용한 리버스 엔지니어링",
+   "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
+   "topic": "https://news.hada.io/topic?id=37466",
+   "points": 34,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "모든 작업에 LLM이 필요한 것은 아니다",
+   "url": "https://newsletter.posthog.com/p/decision-models",
+   "topic": "https://news.hada.io/topic?id=37415",
+   "points": 14,
+   "source": "GeekNews"
+  }
+ ]
+}

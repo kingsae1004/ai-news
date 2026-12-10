@@ -1,0 +1,78 @@
+{
+ "date": "2026-11-14",
+ "lede": "**'No AI Slop 선언문'**이 38점으로 가장 많은 지지를 받았다. ggml이 1.0을 찍고 FP8을 지원하기 시작했고, Anthropic은 Claude Fable 5.2로 에이전트 1,000개를 돌려 페르마의 마지막 정리를 형식화한 실험을 공개했다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "ggml v1.0.0 - 폐기 예정 API 제거, FP8 지원과 백엔드 성능 개선",
+   "url": "https://github.com/ggml-org/ggml/releases/tag/v1.0.0",
+   "topic": "https://news.hada.io/topic?id=37153",
+   "points": 7,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "Claude Fable 5.2로 에이전트 1,000개 팀 안전하게 돌리기 - 페르마의 마지막 정리 형식화 실험",
+   "url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/",
+   "topic": "https://news.hada.io/topic?id=37159",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "600번의 실험으로 알아낸 JEPA 월드 모델의 특성",
+   "url": "https://haddyalchaer.com/jepa",
+   "topic": "https://news.hada.io/topic?id=37130",
+   "points": 2,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "Ace - 내 Mac에서 팀원과 AI 에이전트가 함께 작업하는 코딩 환경",
+   "url": "https://github.com/githubnext/ace",
+   "topic": "https://news.hada.io/topic?id=37137",
+   "points": 6,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "Brave Search API, x402로 API 키 없이 검색 건별 결제 지원",
+   "url": "https://brave.com/blog/search-api-agentic-payments/",
+   "topic": "https://news.hada.io/topic?id=37116",
+   "points": 2,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "일라이 릴리 CEO, 다리오 아모데이의 ‘10년 내 주요 질환 극복’ 전망에 반박",
+   "url": "https://garymarcus.substack.com/p/breaking-eli-lilly-ceo-becomes-latest",
+   "topic": "https://news.hada.io/topic?id=37115",
+   "points": 2,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "No AI Slop 선언문",
+   "url": "https://www.slopmanifesto.com/",
+   "topic": "https://news.hada.io/topic?id=37128",
+   "points": 38,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "video",
+   "title": "AI가 코딩을 해결했다면, 왜 내 소프트웨어는 여전히 그대로일까?",
+   "url": "https://www.youtube.com/watch?v=IRK8h67ol7Q",
+   "topic": "https://news.hada.io/topic?id=37150",
+   "points": 19,
+   "source": "YouTube"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: 로컬 AI머신을 구입하기 전에 성능을 미리 예측할 수 있는 웹앱",
+   "url": "https://cro.sh",
+   "topic": "https://news.hada.io/topic?id=37143",
+   "points": 2,
+   "source": "GeekNews"
+  }
+ ]
+}

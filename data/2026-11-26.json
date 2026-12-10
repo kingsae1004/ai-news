@@ -1,0 +1,62 @@
+{
+ "date": "2026-11-26",
+ "lede": "**'1인 조직이 온다'**는 글이 43점으로 이날 가장 많은 공감을 얻었다. Anthropic의 일반화 리만 가설 Lean 증명은 7만 6,000줄로 압축됐고, 문서도 없는 9달러짜리 MP3 플레이어에 LLM 도움으로 Rockbox를 포팅한 기록도 화제였다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "Anthropic의 일반화 리만 가설 Lean 증명, 7만 6,000줄로 압축",
+   "url": "https://github.com/lsernau/grh-lean",
+   "topic": "https://news.hada.io/topic?id=37854",
+   "points": 3,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "LLM으로 문서 없는 9달러 AliExpress 'YP3' MP3 플레이어에 Rockbox 포팅하기",
+   "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html",
+   "topic": "https://news.hada.io/topic?id=37853",
+   "points": 7,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "1인 조직이 온다",
+   "url": "https://www.choosingvictory.com/p/the-rise-of-the-one-person-institution",
+   "topic": "https://news.hada.io/topic?id=37871",
+   "points": 43,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "똑똑하고 진심으로 책임지는 사람들은 도구를 쓴다",
+   "url": "https://www.iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools",
+   "topic": "https://news.hada.io/topic?id=37851",
+   "points": 23,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "세상에, 세상에, 세상에, 세상에: 지금 벌어지는 일의 엄청난 규모",
+   "url": "https://scottaaronson.blog/?p=10379",
+   "topic": "https://news.hada.io/topic?id=37850",
+   "points": 13,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: Hearlog - 녹음을 내 Gemini 키로 받아쓰고 요약해 Markdown 파일로 남기는 앱",
+   "url": "https://hearlog.umicorp.kr",
+   "topic": "https://news.hada.io/topic?id=37844",
+   "points": 8,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: lodelai – 내 AI 에이전트가 동료의 에이전트에게 묻는 팀 메신저",
+   "url": "https://lodelai.com",
+   "topic": "https://news.hada.io/topic?id=37855",
+   "points": 3,
+   "source": "GeekNews"
+  }
+ ]
+}

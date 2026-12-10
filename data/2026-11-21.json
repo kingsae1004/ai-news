@@ -1,0 +1,78 @@
+{
+ "date": "2026-11-21",
+ "lede": "**Anthropic 소속 수학자가 Claude와 함께 리만 가설과 일반화 리만 가설을 증명했다고 발표**하면서 하루 종일 관련 글이 이어졌다. Thinking Machines는 노트북에서 도는 Inkling 2 Mini를, DeepMind는 AGI 다음을 묻는 에세이를 냈다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "Anthropic 수학자, Claude와 리만 가설 및 일반화 리만 가설을 증명했다고 발표 [pdf]",
+   "url": "https://alpo.ge/remark.pdf",
+   "topic": "https://news.hada.io/topic?id=37529",
+   "points": 6,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "Inkling 2 Mini - 노트북에서 실행하는 반복형 트랜스포머 모델",
+   "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+   "topic": "https://news.hada.io/topic?id=37545",
+   "points": 6,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "항상 작동하는 에이전트 구축하기",
+   "url": "https://claude.com/ko/resources/articles/building-always-on-agents",
+   "topic": "https://news.hada.io/topic?id=37550",
+   "points": 20,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "DreamCoder: Mastering Emacs 저자가 만든 코딩 하네스와 IDE",
+   "url": "https://www.masteringemacs.org/article/announcing-dreamcoder",
+   "topic": "https://news.hada.io/topic?id=37564",
+   "points": 5,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "추론 칩을 바이브 코딩하기",
+   "url": "https://ankitg.me/blog/vibecoding-inference-chip/",
+   "topic": "https://news.hada.io/topic?id=37581",
+   "points": 5,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "우리는 개발자들에게 알리지도 않고 아키텍트로 승진시켰다",
+   "url": "https://manidoraisamy.com/developer-to-architect.html",
+   "topic": "https://news.hada.io/topic?id=37548",
+   "points": 20,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "AGI 다음에는 무엇이 올까?",
+   "url": "https://institute.deepmind.com/essays/what-comes-after-agi/",
+   "topic": "https://news.hada.io/topic?id=37558",
+   "points": 8,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "‘확률적 앵무새’가 리만 가설을 증명한 모양이다",
+   "url": "https://scottaaronson.blog/?p=10344",
+   "topic": "https://news.hada.io/topic?id=37554",
+   "points": 3,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "video",
+   "title": "Codex로 일하는 새로운 방식",
+   "url": "https://www.youtube.com/watch?v=IPh9YsWvDQk",
+   "topic": "https://news.hada.io/topic?id=37556",
+   "points": 12,
+   "source": "YouTube"
+  }
+ ]
+}

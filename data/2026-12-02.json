@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-02",
+ "lede": "**AI가 만든 티 나는 코드 패턴을 모은 '슬롭 코드 패턴 총정리'**가 이날 가장 많은 표를 받았다. Amazon은 오픈 웨이트 모델 Ergo를 공개했고, Mistral은 Voxtral Transcribe 3의 내부 구조를 설명했다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "Amazon Ergo: 빠르고 비용 효율적인 오픈 웨이트 모델",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "topic": "https://news.hada.io/topic?id=38205",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "Voxtral Transcribe 3: 내부 구조 살펴보기",
+   "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+   "topic": "https://news.hada.io/topic?id=38230",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "Claude 5분 프롬프트 캐시 vs GPT 30분 캐시: 잠시 멈추는 데 드는 비용",
+   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "topic": "https://news.hada.io/topic?id=38206",
+   "points": 8,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "코드 기반 AI 일러스트레이션은 이미지 모델이 만든 이미지보다 더 유용함",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "topic": "https://news.hada.io/topic?id=38246",
+   "points": 2,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "암호화의 종말? 'AI가 RSA를 깼다'는 소문은 어떻게 퍼졌나",
+   "url": "https://www.argmin.net/p/cryptopocalypse",
+   "topic": "https://news.hada.io/topic?id=38200",
+   "points": 6,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "Squashfs: 다수의 AI 관련 문제와 AI 스타일 문제 수정",
+   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+   "topic": "https://news.hada.io/topic?id=38253",
+   "points": 1,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "슬롭 코드 패턴 총정리",
+   "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
+   "topic": "https://news.hada.io/topic?id=38212",
+   "points": 39,
+   "source": "GeekNews"
+  }
+ ]
+}

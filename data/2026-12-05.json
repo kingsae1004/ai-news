@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-05",
+ "lede": "Black Forest Labs가 **3초 만에 이미지를 만들고 정밀 편집도 되는 FLUX 3.1**을 공개했다. 한편 OpenAI 매출이 목표에 못 미칠 수 있다는 우려로 기술주가 흔들렸고, OpenAI 수학팀은 매끄러운 4차원 푸앵카레 추측의 반증을 내놨다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "FLUX 3.1 Image - 3초 이미지 생성과 정밀 편집을 지원하는 모델",
+   "url": "https://bfl.ai/blog/flux-3-1",
+   "topic": "https://news.hada.io/topic?id=38391",
+   "points": 6,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "OpenAI: 매끄러운 4차원 푸앵카레 추측의 반증 [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "topic": "https://news.hada.io/topic?id=38414",
+   "points": 1,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "OpenAI 행렬 곱셈 논문에 컴퓨터 과학의 또 다른 난제 해법이 숨어 있었다",
+   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "topic": "https://news.hada.io/topic?id=38416",
+   "points": 1,
+   "source": "GeekNews · New Scientist"
+  },
+  {
+   "cat": "product",
+   "title": "허니토큰으로 AI 에이전트를 작업 범위 안에 가두기",
+   "url": "https://www.anthropic.com/research/honeytokens",
+   "topic": "https://news.hada.io/topic?id=38417",
+   "points": 1,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "OpenAI 매출 목표 미달 우려에 기술주 매도세 확산",
+   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+   "topic": "https://news.hada.io/topic?id=38384",
+   "points": 2,
+   "source": "GeekNews · Guardian"
+  },
+  {
+   "cat": "industry",
+   "title": "AI 제품이 X에서 입소문을 타는 데 드는 비용, 10만 달러",
+   "url": "https://tornikeo.com/your-attention-costs-100k/",
+   "topic": "https://news.hada.io/topic?id=38419",
+   "points": 5,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "코딩과 바이브 코딩 사이의 스펙트럼",
+   "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+   "topic": "https://news.hada.io/topic?id=38410",
+   "points": 18,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: 로컬 Qwen4 한국어 답의 한자 섞임, logit_bias 로 60건 중 0건까지 줄인 측정",
+   "url": "https://news.hada.io/topic?id=38415",
+   "topic": "https://news.hada.io/topic?id=38415",
+   "points": 2,
+   "source": "GeekNews"
+  }
+ ]
+}

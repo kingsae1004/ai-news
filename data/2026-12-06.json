@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-06",
+ "lede": "받아쓰기 모델 경쟁이 이어졌다. **Microsoft의 MAI Transcribe 2.5는 1시간 분량 음성을 6초 안에 받아쓴다**고 하고, 같은 날 Microsoft는 에이전트 하네스 FreeHand도 공개했다. Mistral은 대규모 코드베이스용 코딩 에이전트 Vibe를 내놨다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "MAI Transcribe 2.5 - 1시간 분량의 음성을 6초 미만에 받아쓰는 모델",
+   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "topic": "https://news.hada.io/topic?id=38455",
+   "points": 14,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "model",
+   "title": "Make Me a Million-Bench: AI가 현실에서 회사를 만드는 벤치마크",
+   "url": "https://andonlabs.com/evals/mmm-bench",
+   "topic": "https://news.hada.io/topic?id=38423",
+   "points": 2,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "FreeHand - 셸과 메모리를 제공하고 작업 판단을 모델에 맡기는 에이전트 하네스",
+   "url": "https://microsoft.github.io/FreeHand/",
+   "topic": "https://news.hada.io/topic?id=38425",
+   "points": 11,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
+   "url": "https://mistral.ai/products/vibe/",
+   "topic": "https://news.hada.io/topic?id=38433",
+   "points": 5,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "기업을 위한 코딩 에이전트 보안 가이드",
+   "url": "https://claude.com/ko/resources/articles/enterprise-guide-to-securing-coding-agents",
+   "topic": "https://news.hada.io/topic?id=38441",
+   "points": 9,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "topic": "https://news.hada.io/topic?id=38430",
+   "points": 5,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "에이전트 메모리의 쓰라린 교훈",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "topic": "https://news.hada.io/topic?id=38448",
+   "points": 20,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "Anthropic은 자신의 이상에 부응하지 못하고 있다",
+   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "topic": "https://news.hada.io/topic?id=38436",
+   "points": 5,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: Spark - RX 9070 XT용 로컬 LLM 추론 엔진",
+   "url": "https://news.hada.io/topic?id=38465",
+   "topic": "https://news.hada.io/topic?id=38465",
+   "points": 1,
+   "source": "GeekNews"
+  }
+ ]
+}

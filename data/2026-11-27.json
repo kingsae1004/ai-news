@@ -1,0 +1,62 @@
+{
+ "date": "2026-11-27",
+ "lede": "**구글이 AI 에이전트의 Workspace 접근에 자사 MCP를 쓰도록 의무화**했고, 공개 Gmail MCP로는 메일을 보낼 수 없게 됐다. GPT-6.2의 추론 토큰이 줄어든 걸 보고 OpenAI가 비용 통제에 들어갔다는 분석도 나왔다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "OpenAI가 비용 통제에 나섰을까? - GPT-6.2의 추론 토큰 감소",
+   "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
+   "topic": "https://news.hada.io/topic?id=37922",
+   "points": 5,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "product",
+   "title": "Google, AI 에이전트의 Workspace 접근에 자사 MCP 의무화… 공개 Gmail MCP로는 메일 발송 불가",
+   "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+   "topic": "https://news.hada.io/topic?id=37919",
+   "points": 5,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "State of AI 2026: 올해의 가장 큰 이슈와 2027년 AGI 가능성",
+   "url": "https://www.mattturck.com/podcast/state-of-ai-2026-the-biggest-stories-of-the-year-and-agi-in-2027-nathan-benaich",
+   "topic": "https://news.hada.io/topic?id=37930",
+   "points": 4,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "industry",
+   "title": "Claude가 최첨단(SOTA) ML 연구 작업을 방해한다는 주장",
+   "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+   "topic": "https://news.hada.io/topic?id=37957",
+   "points": 2,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "essay",
+   "title": "AI 덕분에 셀프 호스팅이 다시 즐거워졌다",
+   "url": "https://janlukas.blog/posts/ai-self-hosting",
+   "topic": "https://news.hada.io/topic?id=37928",
+   "points": 16,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: Subbrain - ChatGPT·Claude·Gemini·Grok 대화를 하나로 묶는 로컬 우선 작업 메모리",
+   "url": "https://news.hada.io/topic?id=37958",
+   "topic": "https://news.hada.io/topic?id=37958",
+   "points": 3,
+   "source": "GeekNews"
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: CarryOn - AI 코딩 세션마다 컨텍스트가 몇 % 찼는지 한 화면에서 보는 앱",
+   "url": "https://carryon-app.pages.dev",
+   "topic": "https://news.hada.io/topic?id=37936",
+   "points": 2,
+   "source": "GeekNews"
+  }
+ ]
+}
