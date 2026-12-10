@@ -4,68 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>11월 21일 AI 소식</title>
-<link rel="preload" href="https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Light.woff2") format("woff2");font-weight:300;font-display:swap}
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
-  :root{
-    --paper:#fdfdfb; --ink:#1d2330; --soft:#5a6170; --faint:#9298a3; --rule:#e6e7ea;
-    --marker:#ffe45c; --link:#1d4fd8;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{ --paper:#1b1e24; --ink:#e7e9ee; --soft:#aab0bb; --faint:#6f7682; --rule:#2d313a;
-      --marker:#7a6a12; --link:#8db0ff; }
-  }
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--paper);color:var(--ink);
-    font-family:"Kakao Small Sans","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;font-size:16.5px;line-height:1.7;word-break:keep-all}
-  a{color:var(--link);text-underline-offset:3px}
-  a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
-  mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
-  .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-  nav.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}
-  nav.top a{text-decoration:none}
-  nav.top .off{color:var(--faint)}
-  h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
-  .when{color:var(--soft);font-size:15px;margin:0 0 30px}
-  .lede{font-size:clamp(18px,3.6vw,20px);line-height:1.75;margin:0 0 48px}
-  h2{font-size:15px;font-weight:700;color:var(--soft);margin:48px 0 6px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
-  .item{display:grid;grid-template-columns:1fr;gap:2px;padding:18px 0;border-bottom:1px solid var(--rule)}
-  .item .src{font-size:13.5px;color:var(--faint)}
-  .item h3{font-size:18px;line-height:1.5;font-weight:700;margin:0}
-  .item h3 a{color:var(--ink);text-decoration:none}
-  .item h3 a:hover{text-decoration:underline}
-  .item p{margin:4px 0 0;color:var(--soft)}
-  .item p.disc{font-size:13.5px}
-  .item p.disc a{color:var(--faint)}
-  @media (min-width:700px){
-    .page{padding-top:48px}
-    .item{grid-template-columns:128px 1fr;gap:0 24px}
-    .item .src{padding-top:3px}
-    .item .body{grid-column:2}
-  }
-  .cal{margin-top:64px}
-  .cal h2{margin-top:0}
-  .months{display:grid;grid-template-columns:1fr;gap:28px;margin-top:18px}
-  @media (min-width:560px){ .months{grid-template-columns:1fr 1fr} }
-  .month b{display:block;font-size:15px;margin-bottom:8px}
-  .grid{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font-size:14px}
-  .grid span,.grid a{padding:7px 0}
-  .grid .dow{color:var(--faint);font-size:12.5px;opacity:1}
-  .grid span{color:var(--faint);opacity:.55}
-  .grid a{text-decoration:none;color:var(--ink);border-radius:4px}
-  .grid a:hover{background:var(--rule)}
-  .grid a.today{background:var(--ink);color:var(--paper);font-weight:700}
-  .cal p{font-size:13.5px;color:var(--faint);margin:18px 0 0}
-  footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--faint)}
-  footer p{margin:0 0 4px}
-  footer a{color:var(--soft)}
-</style>
+<link rel="preload" href="fonts/KakaoSmallSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <div class="page">
-
   <nav class="top" aria-label="날짜 이동">
     <a href="d-day-20.html">11월 20일 소식 보기</a>
     <a href="index.html">31일 목록</a>
@@ -73,96 +16,96 @@
   </nav>
 
   <h1>11월 21일 토요일,<br>AI 쪽에서 있었던 일</h1>
-  <p class="when">9개 골라 담음 · GeekNews 기준</p>
+  <p class="when">9개 골라 담음</p>
 
   <p class="lede"><mark>Anthropic 소속 수학자가 Claude와 함께 리만 가설과 일반화 리만 가설을 증명했다고 발표</mark>하면서 하루 종일 관련 글이 이어졌다. Thinking Machines는 노트북에서 도는 Inkling 2 Mini를, DeepMind는 AGI 다음을 묻는 에세이를 냈다.</p>
 
   <h2>모델과 연구</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>6점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>6점</div>
     <div class="body">
       <h3><a href="https://alpo.ge/remark.pdf" target="_blank" rel="noopener">Anthropic 수학자, Claude와 리만 가설 및 일반화 리만 가설을 증명했다고 발표 [pdf]</a></h3>
       <p>Anthropic 수학자 Levent Alpöge가 Claude와 함께 리만 가설과 일반화 리만 가설의 증명을 찾았다고 발표했다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37529" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37529" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>6점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>6점</div>
     <div class="body">
       <h3><a href="https://thinkingmachines.ai/news/inkling-2-mini/" target="_blank" rel="noopener">Inkling 2 Mini - 노트북에서 실행하는 반복형 트랜스포머 모델</a></h3>
       <p>Thinking Machines Lab이 총 264억 파라미터 모델을 공개했고, 약 20GB 메모리로 노트북에서 돌릴 수 있다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37545" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37545" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>제품과 도구</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>20점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>20점</div>
     <div class="body">
       <h3><a href="https://claude.com/ko/resources/articles/building-always-on-agents" target="_blank" rel="noopener">항상 작동하는 에이전트 구축하기</a></h3>
       <p>세션이 끝나도 맥락을 기억하고, 대부분 대기하다 이벤트가 생기면 잠깐 일하는 상시 에이전트를 만드는 법이다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37550" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37550" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>5점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>5점</div>
     <div class="body">
       <h3><a href="https://www.masteringemacs.org/article/announcing-dreamcoder" target="_blank" rel="noopener">DreamCoder: Mastering Emacs 저자가 만든 코딩 하네스와 IDE</a></h3>
       <p>Mastering Emacs 저자가 15개월 만든 AI 코딩 도구로, 여러 대화창·코드 리뷰·터미널을 브라우저 안에 나란히 둔다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37564" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37564" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>5점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>5점</div>
     <div class="body">
       <h3><a href="https://ankitg.me/blog/vibecoding-inference-chip/" target="_blank" rel="noopener">추론 칩을 바이브 코딩하기</a></h3>
       <p>FPGA 경험 없는 개발자가 코딩 에이전트로 AWS FPGA에 LLM 추론을 구현해 기준 출력과 비트 단위로 일치시켰다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37581" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37581" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>생각해 볼 글</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>20점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>20점</div>
     <div class="body">
       <h3><a href="https://manidoraisamy.com/developer-to-architect.html" target="_blank" rel="noopener">우리는 개발자들에게 알리지도 않고 아키텍트로 승진시켰다</a></h3>
       <p>요구사항만 주고 구조를 정하지 않으면 성능과 데이터 설계까지 AI가 결정하게 된다며 Google Forms 애드온 사례를 든다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37548" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37548" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>8점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>8점</div>
     <div class="body">
       <h3><a href="https://institute.deepmind.com/essays/what-comes-after-agi/" target="_blank" rel="noopener">AGI 다음에는 무엇이 올까?</a></h3>
       <p>DeepMind가 인간 수준 AGI는 상한이 아니라며, 전문가 집단보다 적은 자원으로 더 나은 성과를 내는 초지능을 논한다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37558" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37558" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>3점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>3점</div>
     <div class="body">
       <h3><a href="https://scottaaronson.blog/?p=10344" target="_blank" rel="noopener">스콧 애런슨, Claude의 리만 가설 증명 발표에 대한 첫 반응</a></h3>
       <p>&#x27;확률적 앵무새&#x27;라 불리던 LLM이 리만 가설을 증명한 것으로 보인다는 소식에 대한 이론 컴퓨터과학자의 글이다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37554" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37554" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>영상과 SNS</h2>
 
-  <article class="item">
-    <div class="src">YouTube<br>12점</div>
+  <article class="row item">
+    <div class="side">YouTube<br>12점</div>
     <div class="body">
       <h3><a href="https://www.youtube.com/watch?v=IPh9YsWvDQk" target="_blank" rel="noopener">Codex로 일하는 새로운 방식</a></h3>
       <p>Codex가 CLI·데스크톱 앱·ChatGPT·Slack·Agents API로 넓어져 클라우드 장기 작업과 업무 도구까지 잇는 방식을 소개한 OpenAI 영상이다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37556" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37556" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
@@ -182,7 +125,7 @@
   </section>
 
   <footer>
-    <p>GeekNews를 중심으로 AI 관련 글을 골라 매일 아침 정리합니다. 제목을 누르면 원문, 아래 링크는 GeekNews 토론으로 갑니다.</p>
+    <p>GeekNews, YouTube, Instagram에서 AI 관련 글을 골라 매일 아침 정리합니다. 제목을 누르면 원문, 아래 링크는 GeekNews 토론으로 갑니다.</p>
     <p class="copy">© 2026 kingsae (<a href="mailto:kingsae1004@gmail.com">kingsae1004@gmail.com</a>)</p>
   </footer>
 </div>

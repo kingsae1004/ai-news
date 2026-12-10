@@ -4,68 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>12월 10일 AI 소식</title>
-<link rel="preload" href="https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Light.woff2") format("woff2");font-weight:300;font-display:swap}
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
-  :root{
-    --paper:#fdfdfb; --ink:#1d2330; --soft:#5a6170; --faint:#9298a3; --rule:#e6e7ea;
-    --marker:#ffe45c; --link:#1d4fd8;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{ --paper:#1b1e24; --ink:#e7e9ee; --soft:#aab0bb; --faint:#6f7682; --rule:#2d313a;
-      --marker:#7a6a12; --link:#8db0ff; }
-  }
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--paper);color:var(--ink);
-    font-family:"Kakao Small Sans","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;font-size:16.5px;line-height:1.7;word-break:keep-all}
-  a{color:var(--link);text-underline-offset:3px}
-  a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
-  mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
-  .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-  nav.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}
-  nav.top a{text-decoration:none}
-  nav.top .off{color:var(--faint)}
-  h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
-  .when{color:var(--soft);font-size:15px;margin:0 0 30px}
-  .lede{font-size:clamp(18px,3.6vw,20px);line-height:1.75;margin:0 0 48px}
-  h2{font-size:15px;font-weight:700;color:var(--soft);margin:48px 0 6px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
-  .item{display:grid;grid-template-columns:1fr;gap:2px;padding:18px 0;border-bottom:1px solid var(--rule)}
-  .item .src{font-size:13.5px;color:var(--faint)}
-  .item h3{font-size:18px;line-height:1.5;font-weight:700;margin:0}
-  .item h3 a{color:var(--ink);text-decoration:none}
-  .item h3 a:hover{text-decoration:underline}
-  .item p{margin:4px 0 0;color:var(--soft)}
-  .item p.disc{font-size:13.5px}
-  .item p.disc a{color:var(--faint)}
-  @media (min-width:700px){
-    .page{padding-top:48px}
-    .item{grid-template-columns:128px 1fr;gap:0 24px}
-    .item .src{padding-top:3px}
-    .item .body{grid-column:2}
-  }
-  .cal{margin-top:64px}
-  .cal h2{margin-top:0}
-  .months{display:grid;grid-template-columns:1fr;gap:28px;margin-top:18px}
-  @media (min-width:560px){ .months{grid-template-columns:1fr 1fr} }
-  .month b{display:block;font-size:15px;margin-bottom:8px}
-  .grid{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font-size:14px}
-  .grid span,.grid a{padding:7px 0}
-  .grid .dow{color:var(--faint);font-size:12.5px;opacity:1}
-  .grid span{color:var(--faint);opacity:.55}
-  .grid a{text-decoration:none;color:var(--ink);border-radius:4px}
-  .grid a:hover{background:var(--rule)}
-  .grid a.today{background:var(--ink);color:var(--paper);font-weight:700}
-  .cal p{font-size:13.5px;color:var(--faint);margin:18px 0 0}
-  footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--faint)}
-  footer p{margin:0 0 4px}
-  footer a{color:var(--soft)}
-</style>
+<link rel="preload" href="fonts/KakaoSmallSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <div class="page">
-
   <nav class="top" aria-label="날짜 이동">
     <a href="d-day-1.html">12월 9일 소식 보기</a>
     <a href="index.html">31일 목록</a>
@@ -73,99 +16,99 @@
   </nav>
 
   <h1>12월 10일 목요일,<br>AI 쪽에서 있었던 일</h1>
-  <p class="when">10개 골라 담음 · GeekNews 기준</p>
+  <p class="when">10개 골라 담음</p>
 
   <p class="lede">새벽 사이 올라온 글 중 Anthropic 관련 소식이 두 건 있었다. <mark>Kimi K3.1 Pro가 영국 AISI 사이버 공격 평가에서 Claude Mythos 5와 비슷한 점수</mark>를 냈다는 보고가 나왔고, AI가 순수 수학 연구를 바꾸고 있다는 글도 두 편 올라왔다.</p>
 
   <h2>모델과 연구</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>1점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>1점</div>
     <div class="body">
       <h3><a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" target="_blank" rel="noopener">Kimi K3.1 Pro, 모의 기업망 공격 평가에서 Claude Mythos 5와 비슷한 성능 보여</a></h3>
       <p>영국 AI 보안연구소가 모의 기업망 3곳을 공격하게 해 봤더니, 공개 가중치 모델 Kimi K3.1 Pro가 6월 기준 최상위 비공개 모델인 Claude Mythos 5와 비슷한 수준을 보였다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38696" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38696" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>1점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>1점</div>
     <div class="body">
       <h3><a href="https://weightspacelabs.ai/theta/" target="_blank" rel="noopener">Theta - AI 모델의 가중치를 압축했다가 다시 실행 가능한 모델로 되살리는 모델</a></h3>
       <p>Hugging Face에서 모은 모델 5만 개의 가중치를 학습 데이터로 썼다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38683" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38683" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>업계와 정책</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>BBC<br>1점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>BBC<br>1점</div>
     <div class="body">
       <h3><a href="https://www.bbc.com/news/articles/cmg46px4gee7o" target="_blank" rel="noopener">Anthropic, Claude가 암호 체계 공격 기법 개발에 쓰이지 않도록 안전장치 강화</a></h3>
       <p>Claude Fable 등에 디지털 인프라 암호를 공격하는 방법을 만드는 요청을 막는 정책과 장치를 적용한다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38690" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38690" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>1점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>1점</div>
     <div class="body">
       <h3><a href="https://twitter.com/i/trending/2130681329087906197" target="_blank" rel="noopener">AI 학습용 불법 복제 도서의 Torrent 다운로드를 승인한 Anthropic CEO</a></h3>
       <p>X 트렌드에 올라온 주장을 GeekNews에 공유한 글이다. 근거 자료는 원문에서 직접 확인이 필요하다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38694" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38694" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>생각해 볼 글</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>1점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>1점</div>
     <div class="body">
       <h3><a href="https://www.math.columbia.edu/~woit/wordpress/?p=16037" target="_blank" rel="noopener">AI가 리만 가설·푸앵카레 추측 증명을 잇따라 내놓는 상황을 다룬 수학자의 글</a></h3>
       <p>컬럼비아대 Peter Woit가 정수론과 순수 수학 난제에 대한 AI발 증명·반증 주장이 쏟아지는 현상을 정리했다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38684" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38684" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>1점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>1점</div>
     <div class="body">
       <h3><a href="https://davidbessis.substack.com/p/beyond-the-theorem-economy" target="_blank" rel="noopener">AI가 정리를 대신 증명하면 수학자의 명성과 일자리 체계는 어떻게 되나</a></h3>
       <p>증명 실적으로 평판과 자리를 나눠 온 수학계 구조가 흔들린다고 보고, 수학을 형식적 추론 이상의 활동으로 보자고 제안한다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38689" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38689" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>1점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>1점</div>
     <div class="body">
       <h3><a href="https://news.ycombinator.com/item?id=50822944" target="_blank" rel="noopener">Ask HN: AI 기업 경영진의 말을 왜 그대로 믿나요?</a></h3>
       <p>AI 과열과 경영진 발언을 비판 없이 받아들이는 분위기, LLM 의식 논쟁까지 과하다고 묻는 Hacker News 토론이다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38681" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38681" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>영상과 SNS</h2>
 
-  <article class="item">
-    <div class="src">YouTube</div>
+  <article class="row item">
+    <div class="side">YouTube</div>
     <div class="body">
       <h3><a href="https://www.youtube.com/watch?v=LPCawV26gDM" target="_blank" rel="noopener">AI News Briefing - December 9, 2026</a></h3>
       <p>12월 9일 하루치 AI 소식을 짧게 묶은 영어 브리핑. Microsoft 브래드 스미스의 AI 통제 경고와 안전장치 5단계 제안으로 시작한다.</p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">Instagram<br>@openai</div>
+  <article class="row item">
+    <div class="side">Instagram<br>@openai</div>
     <div class="body">
       <h3><a href="https://www.instagram.com/openai/reel/DgtLpt9ytEL/" target="_blank" rel="noopener">장난감 우주선 사진 한 장을 대화만으로 레이싱 게임으로 만든 과정</a></h3>
       <p>OpenAI가 Astra와 대화하며 기체, 경쟁 레이서, 부스트 레인까지 갖춘 게임을 만드는 릴스를 올렸다.</p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">Instagram<br>@claudeai</div>
+  <article class="row item">
+    <div class="side">Instagram<br>@claudeai</div>
     <div class="body">
       <h3><a href="https://www.instagram.com/claudeai/reel/DgvbNiihy91/" target="_blank" rel="noopener">소상공인용 Claude 스킬 네 가지 소개</a></h3>
       <p>월급날 전 현금 흐름 점검, 영상 하나로 뉴스레터와 캐러셀 만들기 등 Claude for Small Business 스킬을 연말 할 일 정리용으로 소개했다.</p>
@@ -188,7 +131,7 @@
   </section>
 
   <footer>
-    <p>GeekNews를 중심으로 AI 관련 글을 골라 매일 아침 정리합니다. 제목을 누르면 원문, 아래 링크는 GeekNews 토론으로 갑니다.</p>
+    <p>GeekNews, YouTube, Instagram에서 AI 관련 글을 골라 매일 아침 정리합니다. 제목을 누르면 원문, 아래 링크는 GeekNews 토론으로 갑니다.</p>
     <p class="copy">© 2026 kingsae (<a href="mailto:kingsae1004@gmail.com">kingsae1004@gmail.com</a>)</p>
   </footer>
 </div>

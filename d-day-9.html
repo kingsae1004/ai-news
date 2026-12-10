@@ -4,68 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>12월 1일 AI 소식</title>
-<link rel="preload" href="https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Light.woff2") format("woff2");font-weight:300;font-display:swap}
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
-  :root{
-    --paper:#fdfdfb; --ink:#1d2330; --soft:#5a6170; --faint:#9298a3; --rule:#e6e7ea;
-    --marker:#ffe45c; --link:#1d4fd8;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{ --paper:#1b1e24; --ink:#e7e9ee; --soft:#aab0bb; --faint:#6f7682; --rule:#2d313a;
-      --marker:#7a6a12; --link:#8db0ff; }
-  }
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--paper);color:var(--ink);
-    font-family:"Kakao Small Sans","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;font-size:16.5px;line-height:1.7;word-break:keep-all}
-  a{color:var(--link);text-underline-offset:3px}
-  a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
-  mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
-  .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-  nav.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}
-  nav.top a{text-decoration:none}
-  nav.top .off{color:var(--faint)}
-  h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
-  .when{color:var(--soft);font-size:15px;margin:0 0 30px}
-  .lede{font-size:clamp(18px,3.6vw,20px);line-height:1.75;margin:0 0 48px}
-  h2{font-size:15px;font-weight:700;color:var(--soft);margin:48px 0 6px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
-  .item{display:grid;grid-template-columns:1fr;gap:2px;padding:18px 0;border-bottom:1px solid var(--rule)}
-  .item .src{font-size:13.5px;color:var(--faint)}
-  .item h3{font-size:18px;line-height:1.5;font-weight:700;margin:0}
-  .item h3 a{color:var(--ink);text-decoration:none}
-  .item h3 a:hover{text-decoration:underline}
-  .item p{margin:4px 0 0;color:var(--soft)}
-  .item p.disc{font-size:13.5px}
-  .item p.disc a{color:var(--faint)}
-  @media (min-width:700px){
-    .page{padding-top:48px}
-    .item{grid-template-columns:128px 1fr;gap:0 24px}
-    .item .src{padding-top:3px}
-    .item .body{grid-column:2}
-  }
-  .cal{margin-top:64px}
-  .cal h2{margin-top:0}
-  .months{display:grid;grid-template-columns:1fr;gap:28px;margin-top:18px}
-  @media (min-width:560px){ .months{grid-template-columns:1fr 1fr} }
-  .month b{display:block;font-size:15px;margin-bottom:8px}
-  .grid{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font-size:14px}
-  .grid span,.grid a{padding:7px 0}
-  .grid .dow{color:var(--faint);font-size:12.5px;opacity:1}
-  .grid span{color:var(--faint);opacity:.55}
-  .grid a{text-decoration:none;color:var(--ink);border-radius:4px}
-  .grid a:hover{background:var(--rule)}
-  .grid a.today{background:var(--ink);color:var(--paper);font-weight:700}
-  .cal p{font-size:13.5px;color:var(--faint);margin:18px 0 0}
-  footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--faint)}
-  footer p{margin:0 0 4px}
-  footer a{color:var(--soft)}
-</style>
+<link rel="preload" href="fonts/KakaoSmallSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <div class="page">
-
   <nav class="top" aria-label="날짜 이동">
     <a href="d-day-10.html">11월 30일 소식 보기</a>
     <a href="index.html">31일 목록</a>
@@ -73,85 +16,85 @@
   </nav>
 
   <h1>12월 1일 화요일,<br>AI 쪽에서 있었던 일</h1>
-  <p class="when">8개 골라 담음 · GeekNews 기준</p>
+  <p class="when">8개 골라 담음</p>
 
   <p class="lede">전 Codex 개발자가 <mark>2027년에 AI 엔지니어가 되는 가장 빠른 길</mark>을 설명한 영상이 51점으로 한 주 최고 반응을 얻었다. 에이전트 하네스를 그림으로 풀어낸 가이드도 많이 읽혔고, 다리오 아모데이는 개발 속도 조절론 2부를 냈다.</p>
 
   <h2>제품과 도구</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>39점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>39점</div>
     <div class="body">
       <h3><a href="https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses" target="_blank" rel="noopener">에이전트 하네스 비쥬얼 가이드</a></h3>
       <p>모델이 요청한 도구를 실행하고 결과를 돌려주며 기록을 남기는 &#x27;하네스&#x27;를 그림으로 설명하고, 같은 모델도 하네스에 따라 결과가 달라진다고 보여 준다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38162" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38162" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>5점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>5점</div>
     <div class="body">
       <h3><a href="https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/" target="_blank" rel="noopener">DoorDash, 정확도 손실 없이 LLM 검색 비용 98% 절감</a></h3>
       <p>추론과 검색을 분리하는 구조로 바꿔 비용을 98% 줄였고, 검색 의도 파악 정확도는 같거나 조금 높았다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38152" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38152" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>7점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>7점</div>
     <div class="body">
       <h3><a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah" target="_blank" rel="noopener">The Last Boring Slide - 스스로 고쳐 쓰는 AI 발표 자료</a></h3>
       <p>평범한 슬라이드를 화면 속 커서가 스스로 고쳐 나가는 인터랙티브 3D 발표 자료다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38172" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38172" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>업계와 정책</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>4점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>4점</div>
     <div class="body">
       <h3><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank" rel="noopener">다리오 아모데이: 우리는 최첨단 AI 개발의 속도를 조절해야 한다, 2부</a></h3>
       <p>Anthropic이 가중치 보호와 안전성 강화를 위해 차기 모델 사전학습을 11월에서 1월로 최소 6주 미뤘다고 밝혔다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38146" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38146" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>생각해 볼 글</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>12점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>12점</div>
     <div class="body">
       <h3><a href="https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/" target="_blank" rel="noopener">논문 작성은 더 이상 능력의 신호가 아니다</a></h3>
       <p>AI 에이전트로 그럴듯한 논문을 쉽게 쓸 수 있게 되면서 논문 실적이 더는 역량을 보여 주지 못한다는 Daniel Lemire의 주장이다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38183" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38183" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>9점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>9점</div>
     <div class="body">
       <h3><a href="https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html" target="_blank" rel="noopener">AI는 이제 나보다 똑똑하다</a></h3>
       <p>tinygrad 개발자 George Hotz가 짧은 코드는 Astra 6.2가, GPU 커널은 Gemini Neon이 자신보다 낫다고 평가했다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38148" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38148" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>영상과 SNS</h2>
 
-  <article class="item">
-    <div class="src">YouTube<br>51점</div>
+  <article class="row item">
+    <div class="side">YouTube<br>51점</div>
     <div class="body">
       <h3><a href="https://www.youtube.com/watch?v=QSWCHXccCC4" target="_blank" rel="noopener">2027년 AI 엔지니어가 되는 가장 빠른 방법 - 전 Codex 개발자의 조언</a></h3>
       <p>응용 AI 엔지니어 채용에서는 실제 사용자 문제를 풀고 규모에 맞춰 설계하는 능력, 기존 개발 경험을 본다는 조언이다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38169" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38169" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>국내 개발자가 만든 것</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>2점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>2점</div>
     <div class="body">
       <h3><a href="https://news.hada.io/topic?id=38185" target="_blank" rel="noopener">Show GN: KoTag Guard - 위인명과 고객명을 구분해 마스킹하는 로컬 한국어 LLM 프록시</a></h3>
       <p>면접관이 이력서를 LLM에 넣을 때 개인정보가 새지 않도록 위인 이름과 고객 이름을 구분해 가리는 로컬 프록시다.</p>
@@ -174,7 +117,7 @@
   </section>
 
   <footer>
-    <p>GeekNews를 중심으로 AI 관련 글을 골라 매일 아침 정리합니다. 제목을 누르면 원문, 아래 링크는 GeekNews 토론으로 갑니다.</p>
+    <p>GeekNews, YouTube, Instagram에서 AI 관련 글을 골라 매일 아침 정리합니다. 제목을 누르면 원문, 아래 링크는 GeekNews 토론으로 갑니다.</p>
     <p class="copy">© 2026 kingsae (<a href="mailto:kingsae1004@gmail.com">kingsae1004@gmail.com</a>)</p>
   </footer>
 </div>

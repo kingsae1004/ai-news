@@ -4,68 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>11월 12일 AI 소식</title>
-<link rel="preload" href="https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Light.woff2") format("woff2");font-weight:300;font-display:swap}
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
-  :root{
-    --paper:#fdfdfb; --ink:#1d2330; --soft:#5a6170; --faint:#9298a3; --rule:#e6e7ea;
-    --marker:#ffe45c; --link:#1d4fd8;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{ --paper:#1b1e24; --ink:#e7e9ee; --soft:#aab0bb; --faint:#6f7682; --rule:#2d313a;
-      --marker:#7a6a12; --link:#8db0ff; }
-  }
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--paper);color:var(--ink);
-    font-family:"Kakao Small Sans","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;font-size:16.5px;line-height:1.7;word-break:keep-all}
-  a{color:var(--link);text-underline-offset:3px}
-  a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
-  mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
-  .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-  nav.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}
-  nav.top a{text-decoration:none}
-  nav.top .off{color:var(--faint)}
-  h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
-  .when{color:var(--soft);font-size:15px;margin:0 0 30px}
-  .lede{font-size:clamp(18px,3.6vw,20px);line-height:1.75;margin:0 0 48px}
-  h2{font-size:15px;font-weight:700;color:var(--soft);margin:48px 0 6px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
-  .item{display:grid;grid-template-columns:1fr;gap:2px;padding:18px 0;border-bottom:1px solid var(--rule)}
-  .item .src{font-size:13.5px;color:var(--faint)}
-  .item h3{font-size:18px;line-height:1.5;font-weight:700;margin:0}
-  .item h3 a{color:var(--ink);text-decoration:none}
-  .item h3 a:hover{text-decoration:underline}
-  .item p{margin:4px 0 0;color:var(--soft)}
-  .item p.disc{font-size:13.5px}
-  .item p.disc a{color:var(--faint)}
-  @media (min-width:700px){
-    .page{padding-top:48px}
-    .item{grid-template-columns:128px 1fr;gap:0 24px}
-    .item .src{padding-top:3px}
-    .item .body{grid-column:2}
-  }
-  .cal{margin-top:64px}
-  .cal h2{margin-top:0}
-  .months{display:grid;grid-template-columns:1fr;gap:28px;margin-top:18px}
-  @media (min-width:560px){ .months{grid-template-columns:1fr 1fr} }
-  .month b{display:block;font-size:15px;margin-bottom:8px}
-  .grid{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font-size:14px}
-  .grid span,.grid a{padding:7px 0}
-  .grid .dow{color:var(--faint);font-size:12.5px;opacity:1}
-  .grid span{color:var(--faint);opacity:.55}
-  .grid a{text-decoration:none;color:var(--ink);border-radius:4px}
-  .grid a:hover{background:var(--rule)}
-  .grid a.today{background:var(--ink);color:var(--paper);font-weight:700}
-  .cal p{font-size:13.5px;color:var(--faint);margin:18px 0 0}
-  footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--faint)}
-  footer p{margin:0 0 4px}
-  footer a{color:var(--soft)}
-</style>
+<link rel="preload" href="fonts/KakaoSmallSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <div class="page">
-
   <nav class="top" aria-label="날짜 이동">
     <a href="d-day-29.html">11월 11일 소식 보기</a>
     <a href="index.html">31일 목록</a>
@@ -73,98 +16,98 @@
   </nav>
 
   <h1>11월 12일 목요일,<br>AI 쪽에서 있었던 일</h1>
-  <p class="when">9개 골라 담음 · GeekNews 기준</p>
+  <p class="when">9개 골라 담음</p>
 
   <p class="lede"><mark>Anthropic이 IPO 희망가 70~78달러를 공개</mark>했고 11월 19일 나스닥 거래가 예상된다. 구글은 입력 하나로 질문 최대 1,000개를 평가하는 Gemini Decisions API를, Apple은 RAG용 빠른 검색 연구를 냈다.</p>
 
   <h2>모델과 연구</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>12점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>12점</div>
     <div class="body">
       <h3><a href="https://alexwang.ai/posts/reasoning-as-pathfinding/" target="_blank" rel="noopener">추론은 어떤 목적함수를 풀고 있는가?</a></h3>
       <p>추론을 토큰 공간의 길 찾기로 보고, 강화학습이 정답으로 가는 경로의 확률을 어떻게 올리는지 설명한다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37055" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37055" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>10점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>10점</div>
     <div class="body">
       <h3><a href="https://machinelearning.apple.com/research/faster-retrieval" target="_blank" rel="noopener">더 나은, 더 효율적인 RAG를 위한 빠른 검색</a></h3>
       <p>작은 신경망을 미리 학습시켜 벡터 검색(MIPS)의 속도와 정확도를 함께 높이는 Apple 연구다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37031" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37031" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>제품과 도구</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>13점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>13점</div>
     <div class="body">
       <h3><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/" target="_blank" rel="noopener">Gemini Decisions API - 입력 하나에 최대 1,000개 질문을 평가하는 멀티모달 API</a></h3>
       <p>텍스트·이미지·오디오·영상·PDF를 한 입력으로 묶어 예/아니오 같은 질문 최대 1,000개를 한 번에 판단한다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37011" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37011" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>10점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>10점</div>
     <div class="body">
       <h3><a href="https://github.com/THU-MAIC/OpenMAIC" target="_blank" rel="noopener">OpenMAIC - 주제나 문서를 AI 교사와 토론하는 수업으로 만드는 오픈소스 플랫폼</a></h3>
       <p>주제나 자료를 넣으면 슬라이드, 퀴즈, 시뮬레이션이 들어간 수업을 자동으로 만드는 칭화대 오픈소스다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37017" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37017" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>9점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>9점</div>
     <div class="body">
       <h3><a href="https://blog.atuin.sh/threads-agent-sessions/" target="_blank" rel="noopener">Atuin Threads: 모든 머신의 에이전트 세션을 한곳에</a></h3>
       <p>셸 기록 도구 Atuin이 18.24부터 여러 머신의 코딩 에이전트 세션도 검색하고 이어서 실행할 수 있게 했다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37009" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37009" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>업계와 정책</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>5점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>5점</div>
     <div class="body">
       <h3><a href="https://ipo.anthropic.com/us/" target="_blank" rel="noopener">Anthropic, IPO 희망가 70~78달러 공개… 11월 19일 나스닥 거래 예상</a></h3>
       <p>Class A 보통주 8억 2,500만 주를 주당 70~78달러에 공모하며, 일부는 기존 주주 매각분이다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37054" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37054" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>생각해 볼 글</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>7점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>7점</div>
     <div class="body">
       <h3><a href="https://medium.com/@ibare/inertia-not-hallucination-working-with-ai-agents-247475c4986d" target="_blank" rel="noopener">AI 에이전트와 일할 때 환각보다 무서운 건 &#x27;관성&#x27;</a></h3>
       <p>단계마다 그럴듯해 보여도 처음 전제를 의심하지 않고 밀고 나가는 문제가 더 자주 생긴다는 1년 경험담이다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37030" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37030" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>4점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>4점</div>
     <div class="body">
       <h3><a href="https://www.reddit.com/r/ClaudeCode/comments/1xq2n3t/a_year_after_the_100_ai_mandate_nobody/" target="_blank" rel="noopener">100% AI 사용 의무화 1년 후, 아무도 이해하지 못하는 우리의 코드</a></h3>
       <p>회사가 1년 전 AI 100% 사용을 의무화한 뒤 아무도 코드를 이해하지 못하게 됐다는 Reddit 글이다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37006" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37006" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>국내 개발자가 만든 것</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>6점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>6점</div>
     <div class="body">
       <h3><a href="https://ssamtool.com" target="_blank" rel="noopener">Show GN: 쌤컷 - 설치 없이 브라우저에서 돌아가는 무료 영상 편집기 (MCP로 Claude·ChatGPT가 편집 가능)</a></h3>
       <p>크롬에서 바로 쓰는 무료 영상 편집기로 설치·광고·워터마크가 없고, MCP로 Claude나 ChatGPT가 편집을 대신할 수 있다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37022" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37022" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
@@ -184,7 +127,7 @@
   </section>
 
   <footer>
-    <p>GeekNews를 중심으로 AI 관련 글을 골라 매일 아침 정리합니다. 제목을 누르면 원문, 아래 링크는 GeekNews 토론으로 갑니다.</p>
+    <p>GeekNews, YouTube, Instagram에서 AI 관련 글을 골라 매일 아침 정리합니다. 제목을 누르면 원문, 아래 링크는 GeekNews 토론으로 갑니다.</p>
     <p class="copy">© 2026 kingsae (<a href="mailto:kingsae1004@gmail.com">kingsae1004@gmail.com</a>)</p>
   </footer>
 </div>

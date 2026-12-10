@@ -4,68 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>11월 15일 AI 소식</title>
-<link rel="preload" href="https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Light.woff2") format("woff2");font-weight:300;font-display:swap}
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
-  :root{
-    --paper:#fdfdfb; --ink:#1d2330; --soft:#5a6170; --faint:#9298a3; --rule:#e6e7ea;
-    --marker:#ffe45c; --link:#1d4fd8;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{ --paper:#1b1e24; --ink:#e7e9ee; --soft:#aab0bb; --faint:#6f7682; --rule:#2d313a;
-      --marker:#7a6a12; --link:#8db0ff; }
-  }
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--paper);color:var(--ink);
-    font-family:"Kakao Small Sans","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;font-size:16.5px;line-height:1.7;word-break:keep-all}
-  a{color:var(--link);text-underline-offset:3px}
-  a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
-  mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
-  .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-  nav.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}
-  nav.top a{text-decoration:none}
-  nav.top .off{color:var(--faint)}
-  h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
-  .when{color:var(--soft);font-size:15px;margin:0 0 30px}
-  .lede{font-size:clamp(18px,3.6vw,20px);line-height:1.75;margin:0 0 48px}
-  h2{font-size:15px;font-weight:700;color:var(--soft);margin:48px 0 6px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
-  .item{display:grid;grid-template-columns:1fr;gap:2px;padding:18px 0;border-bottom:1px solid var(--rule)}
-  .item .src{font-size:13.5px;color:var(--faint)}
-  .item h3{font-size:18px;line-height:1.5;font-weight:700;margin:0}
-  .item h3 a{color:var(--ink);text-decoration:none}
-  .item h3 a:hover{text-decoration:underline}
-  .item p{margin:4px 0 0;color:var(--soft)}
-  .item p.disc{font-size:13.5px}
-  .item p.disc a{color:var(--faint)}
-  @media (min-width:700px){
-    .page{padding-top:48px}
-    .item{grid-template-columns:128px 1fr;gap:0 24px}
-    .item .src{padding-top:3px}
-    .item .body{grid-column:2}
-  }
-  .cal{margin-top:64px}
-  .cal h2{margin-top:0}
-  .months{display:grid;grid-template-columns:1fr;gap:28px;margin-top:18px}
-  @media (min-width:560px){ .months{grid-template-columns:1fr 1fr} }
-  .month b{display:block;font-size:15px;margin-bottom:8px}
-  .grid{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font-size:14px}
-  .grid span,.grid a{padding:7px 0}
-  .grid .dow{color:var(--faint);font-size:12.5px;opacity:1}
-  .grid span{color:var(--faint);opacity:.55}
-  .grid a{text-decoration:none;color:var(--ink);border-radius:4px}
-  .grid a:hover{background:var(--rule)}
-  .grid a.today{background:var(--ink);color:var(--paper);font-weight:700}
-  .cal p{font-size:13.5px;color:var(--faint);margin:18px 0 0}
-  footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--faint)}
-  footer p{margin:0 0 4px}
-  footer a{color:var(--soft)}
-</style>
+<link rel="preload" href="fonts/KakaoSmallSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <div class="page">
-
   <nav class="top" aria-label="날짜 이동">
     <a href="d-day-26.html">11월 14일 소식 보기</a>
     <a href="index.html">31일 목록</a>
@@ -73,65 +16,65 @@
   </nav>
 
   <h1>11월 15일 일요일,<br>AI 쪽에서 있었던 일</h1>
-  <p class="when">6개 골라 담음 · GeekNews 기준</p>
+  <p class="when">6개 골라 담음</p>
 
   <p class="lede"><mark>OpenAI가 범용 모델이 로봇을 직접 제어하게 되면서 로보틱스 팀을 해체</mark>했다는 보도가 나왔다. ChatGPT에는 비즈니스 기능이 들어왔고, AI 코딩 에이전트가 말하는 &#x27;테스트 모두 통과&#x27;를 믿기 전에 확인할 9가지를 정리한 국내 글도 있다.</p>
 
   <h2>제품과 도구</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>7점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>7점</div>
     <div class="body">
       <h3><a href="https://openai.com/ko-KR/index/introducing-businesses-chatgpt/" target="_blank" rel="noopener">ChatGPT 내 비즈니스 기능 소개</a></h3>
       <p>기업이 ChatGPT 안에 비즈니스 계정을 등록하고 고객과 소통할 수 있는 기능을 베타로 열었다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37183" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37183" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>4점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>4점</div>
     <div class="body">
       <h3><a href="https://sugarmount21.com/ax/topic/quality/" target="_blank" rel="noopener">AI 코딩 에이전트의 &quot;테스트 모두 통과&quot;를 믿기 전에 확인하는 9가지 (실측 사례 모음)</a></h3>
       <p>Android 앱 개발을 Claude Code에 맡겼더니 &#x27;테스트 통과&#x27;라고 해 놓고 요구사항은 못 지킨 사례들을 모아 확인 항목 9가지로 정리했다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37202" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37202" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>업계와 정책</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>Fortune<br>3점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>Fortune<br>3점</div>
     <div class="body">
       <h3><a href="https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/" target="_blank" rel="noopener">OpenAI, 범용 모델이 로봇을 제어하기 시작하면서 로보틱스 팀 해체</a></h3>
       <p>독립 로보틱스 팀을 없애고 인력을 연구 조직으로 옮겼다. 로봇을 접는 게 아니라 범용 모델로 개발을 가속하려는 것이라고 설명했다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37180" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37180" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>생각해 볼 글</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>5점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>5점</div>
     <div class="body">
       <h3><a href="https://blog.lexxo.co.kr/posts/pickle-ai-first-look/" target="_blank" rel="noopener">피클 AI 비서를 하루 써 보고, 공개된 금고 코드까지 읽어 봤습니다</a></h3>
       <p>앱스토어 상위권 AI 에이전트 &#x27;피클&#x27;에 예약, 홈택스 조회, 스마트스토어 상품 등록을 하루 동안 맡겨 보고 공개된 코드도 읽어 본 후기다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37188" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37188" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>국내 개발자가 만든 것</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>2점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>2점</div>
     <div class="body">
       <h3><a href="https://agent-standup.com" target="_blank" rel="noopener">Show GN: Agent Standup - 내 Claude Code·Codex 세션을 한국어 화상회의로 보여주는 도구</a></h3>
       <p>여러 에이전트가 끝났는지, 막혔는지, 내 답을 기다리는지 한눈에 보도록 세션을 화상회의 화면처럼 보여 준다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37203" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37203" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>1점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>1점</div>
     <div class="body">
       <h3><a href="https://news.hada.io/topic?id=37198" target="_blank" rel="noopener">Show GN: agent-otel-kit - Claude Code·Codex·Gemini CLI 사용량, 비용, 도구 호출을 한 대시보드로</a></h3>
       <p>Claude Code·Codex·Gemini CLI의 사용량과 비용, 도구 호출을 기간별로 나란히 보여 주는 오픈소스 대시보드다.</p>
@@ -154,7 +97,7 @@
   </section>
 
   <footer>
-    <p>GeekNews를 중심으로 AI 관련 글을 골라 매일 아침 정리합니다. 제목을 누르면 원문, 아래 링크는 GeekNews 토론으로 갑니다.</p>
+    <p>GeekNews, YouTube, Instagram에서 AI 관련 글을 골라 매일 아침 정리합니다. 제목을 누르면 원문, 아래 링크는 GeekNews 토론으로 갑니다.</p>
     <p class="copy">© 2026 kingsae (<a href="mailto:kingsae1004@gmail.com">kingsae1004@gmail.com</a>)</p>
   </footer>
 </div>

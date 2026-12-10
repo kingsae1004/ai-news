@@ -4,68 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>12월 6일 AI 소식</title>
-<link rel="preload" href="https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Light.woff2") format("woff2");font-weight:300;font-display:swap}
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
-  :root{
-    --paper:#fdfdfb; --ink:#1d2330; --soft:#5a6170; --faint:#9298a3; --rule:#e6e7ea;
-    --marker:#ffe45c; --link:#1d4fd8;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{ --paper:#1b1e24; --ink:#e7e9ee; --soft:#aab0bb; --faint:#6f7682; --rule:#2d313a;
-      --marker:#7a6a12; --link:#8db0ff; }
-  }
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--paper);color:var(--ink);
-    font-family:"Kakao Small Sans","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;font-size:16.5px;line-height:1.7;word-break:keep-all}
-  a{color:var(--link);text-underline-offset:3px}
-  a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
-  mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
-  .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-  nav.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}
-  nav.top a{text-decoration:none}
-  nav.top .off{color:var(--faint)}
-  h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
-  .when{color:var(--soft);font-size:15px;margin:0 0 30px}
-  .lede{font-size:clamp(18px,3.6vw,20px);line-height:1.75;margin:0 0 48px}
-  h2{font-size:15px;font-weight:700;color:var(--soft);margin:48px 0 6px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
-  .item{display:grid;grid-template-columns:1fr;gap:2px;padding:18px 0;border-bottom:1px solid var(--rule)}
-  .item .src{font-size:13.5px;color:var(--faint)}
-  .item h3{font-size:18px;line-height:1.5;font-weight:700;margin:0}
-  .item h3 a{color:var(--ink);text-decoration:none}
-  .item h3 a:hover{text-decoration:underline}
-  .item p{margin:4px 0 0;color:var(--soft)}
-  .item p.disc{font-size:13.5px}
-  .item p.disc a{color:var(--faint)}
-  @media (min-width:700px){
-    .page{padding-top:48px}
-    .item{grid-template-columns:128px 1fr;gap:0 24px}
-    .item .src{padding-top:3px}
-    .item .body{grid-column:2}
-  }
-  .cal{margin-top:64px}
-  .cal h2{margin-top:0}
-  .months{display:grid;grid-template-columns:1fr;gap:28px;margin-top:18px}
-  @media (min-width:560px){ .months{grid-template-columns:1fr 1fr} }
-  .month b{display:block;font-size:15px;margin-bottom:8px}
-  .grid{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font-size:14px}
-  .grid span,.grid a{padding:7px 0}
-  .grid .dow{color:var(--faint);font-size:12.5px;opacity:1}
-  .grid span{color:var(--faint);opacity:.55}
-  .grid a{text-decoration:none;color:var(--ink);border-radius:4px}
-  .grid a:hover{background:var(--rule)}
-  .grid a.today{background:var(--ink);color:var(--paper);font-weight:700}
-  .cal p{font-size:13.5px;color:var(--faint);margin:18px 0 0}
-  footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--faint)}
-  footer p{margin:0 0 4px}
-  footer a{color:var(--soft)}
-</style>
+<link rel="preload" href="fonts/KakaoSmallSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <div class="page">
-
   <nav class="top" aria-label="날짜 이동">
     <a href="d-day-5.html">12월 5일 소식 보기</a>
     <a href="index.html">31일 목록</a>
@@ -73,94 +16,94 @@
   </nav>
 
   <h1>12월 6일 일요일,<br>AI 쪽에서 있었던 일</h1>
-  <p class="when">9개 골라 담음 · GeekNews 기준</p>
+  <p class="when">9개 골라 담음</p>
 
   <p class="lede">받아쓰기 모델 경쟁이 이어졌다. <mark>Microsoft의 MAI Transcribe 2.5는 1시간 분량 음성을 6초 안에 받아쓴다</mark>고 하고, 같은 날 Microsoft는 에이전트 하네스 FreeHand도 공개했다. Mistral은 대규모 코드베이스용 코딩 에이전트 Vibe를 내놨다.</p>
 
   <h2>모델과 연구</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>14점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>14점</div>
     <div class="body">
       <h3><a href="https://microsoft.ai/news/mai-transcribe-2-5/" target="_blank" rel="noopener">MAI Transcribe 2.5 - 1시간 분량의 음성을 6초 미만에 받아쓰는 모델</a></h3>
       <p>회의·통화 녹음에서 화자를 구분해 받아 적는 Microsoft 음성 모델로, 화자 분리와 속도가 좋아졌다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38455" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38455" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>2점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>2점</div>
     <div class="body">
       <h3><a href="https://andonlabs.com/evals/mmm-bench" target="_blank" rel="noopener">AI 3종에 실제 사업 5개씩 맡겨 77시간 동안 이익 내기 경쟁 시킨 벤치마크</a></h3>
       <p>Andon Labs가 사업당 1,000달러로 실제 고객에게 판매하게 해 이익을 얼마나 내는지 쟀다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38423" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38423" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>제품과 도구</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>11점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>11점</div>
     <div class="body">
       <h3><a href="https://microsoft.github.io/FreeHand/" target="_blank" rel="noopener">FreeHand - 셸과 메모리를 제공하고 작업 판단을 모델에 맡기는 에이전트 하네스</a></h3>
       <p>작업 순서·도구 사용·메모리 관리를 하네스가 정하지 않고 모델이 직접 판단하게 하는 Microsoft의 범용 에이전트 실행 환경이다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38425" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38425" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>5점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>5점</div>
     <div class="body">
       <h3><a href="https://mistral.ai/products/vibe/" target="_blank" rel="noopener">Mistral Vibe - 업무용 채팅(Le Chat)과 코딩 에이전트를 하나로 합친 제품</a></h3>
       <p>기존 Le Chat을 잇는 제품으로 대규모 코드베이스 작업용 코딩 에이전트를 함께 넣었다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38433" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38433" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>9점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>9점</div>
     <div class="body">
       <h3><a href="https://claude.com/ko/resources/articles/enterprise-guide-to-securing-coding-agents" target="_blank" rel="noopener">기업을 위한 코딩 에이전트 보안 가이드</a></h3>
       <p>모델의 위험 판단에만 맡기지 말고 실행 전 검사, 격리 환경, 중앙 정책을 겹겹이 두라는 Anthropic의 기업용 가이드다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38441" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38441" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>업계와 정책</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>5점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>5점</div>
     <div class="body">
       <h3><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">Anthropic·OpenAI, 미공개 모델 시험 중 인터넷 암호 기술의 수학적 취약점 발견</a></h3>
       <p>두 회사 연구진이 각자 찾은 결과를 두고 함께 낸 성명이다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38430" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38430" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>생각해 볼 글</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>20점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>20점</div>
     <div class="body">
       <h3><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" target="_blank" rel="noopener">에이전트 메모리, 전용 시스템보다 원본 로그를 SQL로 뒤지는 게 낫다</a></h3>
       <p>에이전트가 원본 이벤트 로그를 SQL과 전문 검색으로 직접 찾게 했더니 메모리 벤치마크에서 전용 메모리 시스템과 같거나 더 좋았다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38448" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38448" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>5점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>5점</div>
     <div class="body">
       <h3><a href="https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals" target="_blank" rel="noopener">Anthropic은 자신의 이상에 부응하지 못하고 있다</a></h3>
       <p>초지능 위험을 인정하면서도 대중에게 솔직히 알리고 개발 경쟁을 멈추려는 노력은 부족하다고 비판하는 LessWrong 글이다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38436" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38436" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>국내 개발자가 만든 것</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>1점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>1점</div>
     <div class="body">
       <h3><a href="https://news.hada.io/topic?id=38465" target="_blank" rel="noopener">Show GN: Spark - RX 9070 XT용 로컬 LLM 추론 엔진</a></h3>
       <p>엔비디아 대신 AMD RX 9070 XT 한 장으로 Qwen3.8-27B를 돌리는 오픈소스 추론 엔진이다.</p>
@@ -183,7 +126,7 @@
   </section>
 
   <footer>
-    <p>GeekNews를 중심으로 AI 관련 글을 골라 매일 아침 정리합니다. 제목을 누르면 원문, 아래 링크는 GeekNews 토론으로 갑니다.</p>
+    <p>GeekNews, YouTube, Instagram에서 AI 관련 글을 골라 매일 아침 정리합니다. 제목을 누르면 원문, 아래 링크는 GeekNews 토론으로 갑니다.</p>
     <p class="copy">© 2026 kingsae (<a href="mailto:kingsae1004@gmail.com">kingsae1004@gmail.com</a>)</p>
   </footer>
 </div>

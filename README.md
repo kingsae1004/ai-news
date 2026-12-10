@@ -35,7 +35,8 @@ GeekNews를 중심으로 그날 올라온 AI 글을 모으고, 한 문단짜리 
 
 ```
 .
-├── build.py          # data/ → d-day-*.html 생성기
+├── build.py          # data/ → index.html, d-day-*.html 생성기 (공통 컴포넌트 포함)
+├── assets/site.css   # 모든 페이지가 같이 쓰는 스타일
 ├── data/             # 날짜별 소식 데이터 (YYYY-MM-DD.json)
 ├── fonts/            # 카카오 작은글씨 웹폰트 (woff2)
 ├── tools/            # 처음 31일치 데이터를 만든 스크립트
@@ -89,11 +90,26 @@ GeekNews를 중심으로 그날 올라온 AI 글을 모으고, 한 문단짜리 
 
 매일 아침 이 과정을 예약 작업으로 자동 실행할 예정입니다.
 
+## 스타일과 공통 컴포넌트
+
+- 모든 페이지는 `assets/site.css` 하나를 같이 씁니다. 색, 글꼴, 목록, 달력, 바닥글 스타일이 여기 다 있습니다.
+- 반복되는 화면 조각은 `build.py` 안의 함수 하나씩으로 만듭니다.
+
+| 함수 | 만드는 것 |
+| --- | --- |
+| `head()` | `<head>`, 폰트 미리 읽기, CSS 연결 |
+| `top_nav()` | 맨 위 이동 링크 |
+| `masthead()` | 큰 제목, 날짜 줄, 요약 문단 |
+| `row()` | 목록 한 줄(왼쪽 메타 + 오른쪽 본문). 기사(`item_row`)와 날짜 목록(`day_row`)이 같이 씀 |
+| `calendar_section()` | 31일 달력 |
+| `footer()` | 바닥글과 저작권 표기 |
+
+디자인을 바꿀 때는 `assets/site.css`나 위 함수만 고친 뒤 `python3 build.py`를 다시 실행하면 32개 페이지에 한 번에 반영됩니다.
+
 ## 폰트
 
-본문은 카카오 작은글씨(Kakao Small Sans)를 씁니다.
-`fonts/`에 넣어 둔 woff2 파일을 jsDelivr(`cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/`)로 불러오므로,
-31개 페이지가 같은 폰트 파일을 공유하고 한 번 받은 뒤에는 브라우저 캐시를 씁니다.
+본문은 카카오 작은글씨(Kakao Small Sans)를 씁니다. `fonts/`의 woff2 파일을 CSS에서 상대 경로(`../fonts/`)로 읽으므로,
+저장소를 비공개로 바꿔도 GitHub Pages가 함께 내보내는 한 그대로 동작합니다.
 폰트를 못 불러오면 Apple SD Gothic Neo나 맑은 고딕으로 표시됩니다.
 
 ## 출처

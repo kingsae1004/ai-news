@@ -4,68 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>12월 5일 AI 소식</title>
-<link rel="preload" href="https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Light.woff2") format("woff2");font-weight:300;font-display:swap}
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
-  :root{
-    --paper:#fdfdfb; --ink:#1d2330; --soft:#5a6170; --faint:#9298a3; --rule:#e6e7ea;
-    --marker:#ffe45c; --link:#1d4fd8;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{ --paper:#1b1e24; --ink:#e7e9ee; --soft:#aab0bb; --faint:#6f7682; --rule:#2d313a;
-      --marker:#7a6a12; --link:#8db0ff; }
-  }
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--paper);color:var(--ink);
-    font-family:"Kakao Small Sans","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;font-size:16.5px;line-height:1.7;word-break:keep-all}
-  a{color:var(--link);text-underline-offset:3px}
-  a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
-  mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
-  .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-  nav.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}
-  nav.top a{text-decoration:none}
-  nav.top .off{color:var(--faint)}
-  h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
-  .when{color:var(--soft);font-size:15px;margin:0 0 30px}
-  .lede{font-size:clamp(18px,3.6vw,20px);line-height:1.75;margin:0 0 48px}
-  h2{font-size:15px;font-weight:700;color:var(--soft);margin:48px 0 6px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
-  .item{display:grid;grid-template-columns:1fr;gap:2px;padding:18px 0;border-bottom:1px solid var(--rule)}
-  .item .src{font-size:13.5px;color:var(--faint)}
-  .item h3{font-size:18px;line-height:1.5;font-weight:700;margin:0}
-  .item h3 a{color:var(--ink);text-decoration:none}
-  .item h3 a:hover{text-decoration:underline}
-  .item p{margin:4px 0 0;color:var(--soft)}
-  .item p.disc{font-size:13.5px}
-  .item p.disc a{color:var(--faint)}
-  @media (min-width:700px){
-    .page{padding-top:48px}
-    .item{grid-template-columns:128px 1fr;gap:0 24px}
-    .item .src{padding-top:3px}
-    .item .body{grid-column:2}
-  }
-  .cal{margin-top:64px}
-  .cal h2{margin-top:0}
-  .months{display:grid;grid-template-columns:1fr;gap:28px;margin-top:18px}
-  @media (min-width:560px){ .months{grid-template-columns:1fr 1fr} }
-  .month b{display:block;font-size:15px;margin-bottom:8px}
-  .grid{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font-size:14px}
-  .grid span,.grid a{padding:7px 0}
-  .grid .dow{color:var(--faint);font-size:12.5px;opacity:1}
-  .grid span{color:var(--faint);opacity:.55}
-  .grid a{text-decoration:none;color:var(--ink);border-radius:4px}
-  .grid a:hover{background:var(--rule)}
-  .grid a.today{background:var(--ink);color:var(--paper);font-weight:700}
-  .cal p{font-size:13.5px;color:var(--faint);margin:18px 0 0}
-  footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--faint)}
-  footer p{margin:0 0 4px}
-  footer a{color:var(--soft)}
-</style>
+<link rel="preload" href="fonts/KakaoSmallSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <div class="page">
-
   <nav class="top" aria-label="날짜 이동">
     <a href="d-day-6.html">12월 4일 소식 보기</a>
     <a href="index.html">31일 목록</a>
@@ -73,85 +16,85 @@
   </nav>
 
   <h1>12월 5일 토요일,<br>AI 쪽에서 있었던 일</h1>
-  <p class="when">8개 골라 담음 · GeekNews 기준</p>
+  <p class="when">8개 골라 담음</p>
 
   <p class="lede">Black Forest Labs가 <mark>3초 만에 이미지를 만들고 정밀 편집도 되는 FLUX 3.1</mark>을 공개했다. 한편 OpenAI 매출이 목표에 못 미칠 수 있다는 우려로 기술주가 흔들렸고, OpenAI 수학팀은 매끄러운 4차원 푸앵카레 추측의 반증을 내놨다.</p>
 
   <h2>모델과 연구</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>6점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>6점</div>
     <div class="body">
       <h3><a href="https://bfl.ai/blog/flux-3-1" target="_blank" rel="noopener">FLUX 3.1 Image - 3초 이미지 생성과 정밀 편집을 지원하는 모델</a></h3>
       <p>1메가픽셀은 3초, 16메가픽셀은 15초 안에 만들고 정밀 편집도 된다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38391" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38391" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>1점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>1점</div>
     <div class="body">
       <h3><a href="https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf" target="_blank" rel="noopener">OpenAI 수학팀, 매끄러운 4차원 푸앵카레 추측을 반증했다는 논문 공개 [pdf]</a></h3>
       <p>Khovanov 호몰로지로 이색 4차원 구면을 찾아냈다는 프리프린트다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38414" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38414" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>New Scientist<br>1점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>New Scientist<br>1점</div>
     <div class="body">
       <h3><a href="https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/" target="_blank" rel="noopener">OpenAI 행렬 곱셈 논문에 컴퓨터 과학의 또 다른 난제 해법이 숨어 있었다</a></h3>
       <p>OpenAI가 행렬 곱셈 지수 ω=9/4를 증명한 논문에서 외부 연구자들이 &#x27;목록에 같은 항목이 있는지&#x27; 판별하는 오래된 회로 문제의 해법도 찾아냈다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38416" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38416" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>제품과 도구</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>1점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>1점</div>
     <div class="body">
       <h3><a href="https://www.anthropic.com/research/honeytokens" target="_blank" rel="noopener">허니토큰으로 AI 에이전트를 작업 범위 안에 가두기</a></h3>
       <p>Anthropic 레드팀이 일부러 미끼 토큰을 심어 두고, 에이전트가 맡은 범위를 넘어 건드리면 바로 멈추게 하는 방법을 제안했다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38417" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38417" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>업계와 정책</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>Guardian<br>2점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>Guardian<br>2점</div>
     <div class="body">
       <h3><a href="https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off" target="_blank" rel="noopener">OpenAI 매출 목표 미달 우려에 기술주 매도세 확산</a></h3>
       <p>WSJ 보도에 따르면 9월 이후 매출 확대가 막혀 내부 목표에 못 미치고 있으며 GPT-6.2 성과도 부진하다고 한다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38384" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38384" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>5점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>5점</div>
     <div class="body">
       <h3><a href="https://tornikeo.com/your-attention-costs-100k/" target="_blank" rel="noopener">X에서 입소문 난 AI 제품들 뒤에 유료 마케팅 대행사가 있었다</a></h3>
       <p>Jev·Griffin·Tacit·Truffle 출시 때 Doomers AI라는 대행사가 참여했고, 비용은 10만 달러 수준이었다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38419" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38419" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>생각해 볼 글</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>18점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>18점</div>
     <div class="body">
       <h3><a href="https://dmitryfrank.com/articles/ai_for_coding_in_2026" target="_blank" rel="noopener">코딩과 바이브 코딩 사이의 스펙트럼</a></h3>
       <p>AI를 쓰냐 안 쓰냐가 아니라, 사람이 설계와 코드를 얼마나 이해하고 책임지느냐에 따라 연속된 단계가 있다고 설명한다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=38410" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=38410" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>국내 개발자가 만든 것</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>2점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>2점</div>
     <div class="body">
       <h3><a href="https://news.hada.io/topic?id=38415" target="_blank" rel="noopener">Show GN: 로컬 Qwen4 한국어 답의 한자 섞임, logit_bias 로 60건 중 0건까지 줄인 측정</a></h3>
       <p>로컬 Qwen4 35B가 한국어 답에 한자를 섞는 문제를 질문 60개로 재고, logit_bias로 0건까지 줄였다.</p>
@@ -174,7 +117,7 @@
   </section>
 
   <footer>
-    <p>GeekNews를 중심으로 AI 관련 글을 골라 매일 아침 정리합니다. 제목을 누르면 원문, 아래 링크는 GeekNews 토론으로 갑니다.</p>
+    <p>GeekNews, YouTube, Instagram에서 AI 관련 글을 골라 매일 아침 정리합니다. 제목을 누르면 원문, 아래 링크는 GeekNews 토론으로 갑니다.</p>
     <p class="copy">© 2026 kingsae (<a href="mailto:kingsae1004@gmail.com">kingsae1004@gmail.com</a>)</p>
   </footer>
 </div>

@@ -4,68 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>11월 13일 AI 소식</title>
-<link rel="preload" href="https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Light.woff2") format("woff2");font-weight:300;font-display:swap}
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
-  @font-face{font-family:"Kakao Small Sans";src:url("https://cdn.jsdelivr.net/gh/kingsae1004/ai-news@main/fonts/KakaoSmallSans-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
-  :root{
-    --paper:#fdfdfb; --ink:#1d2330; --soft:#5a6170; --faint:#9298a3; --rule:#e6e7ea;
-    --marker:#ffe45c; --link:#1d4fd8;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{ --paper:#1b1e24; --ink:#e7e9ee; --soft:#aab0bb; --faint:#6f7682; --rule:#2d313a;
-      --marker:#7a6a12; --link:#8db0ff; }
-  }
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--paper);color:var(--ink);
-    font-family:"Kakao Small Sans","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;font-size:16.5px;line-height:1.7;word-break:keep-all}
-  a{color:var(--link);text-underline-offset:3px}
-  a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
-  mark{background:linear-gradient(transparent 58%,var(--marker) 58%);color:inherit;padding:0 1px}
-  .page{max-width:720px;margin:0 auto;padding:28px 20px 60px}
-  nav.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;font-size:14.5px;margin-bottom:40px}
-  nav.top a{text-decoration:none}
-  nav.top .off{color:var(--faint)}
-  h1{font-size:clamp(28px,6.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.025em;margin:0 0 8px}
-  .when{color:var(--soft);font-size:15px;margin:0 0 30px}
-  .lede{font-size:clamp(18px,3.6vw,20px);line-height:1.75;margin:0 0 48px}
-  h2{font-size:15px;font-weight:700;color:var(--soft);margin:48px 0 6px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
-  .item{display:grid;grid-template-columns:1fr;gap:2px;padding:18px 0;border-bottom:1px solid var(--rule)}
-  .item .src{font-size:13.5px;color:var(--faint)}
-  .item h3{font-size:18px;line-height:1.5;font-weight:700;margin:0}
-  .item h3 a{color:var(--ink);text-decoration:none}
-  .item h3 a:hover{text-decoration:underline}
-  .item p{margin:4px 0 0;color:var(--soft)}
-  .item p.disc{font-size:13.5px}
-  .item p.disc a{color:var(--faint)}
-  @media (min-width:700px){
-    .page{padding-top:48px}
-    .item{grid-template-columns:128px 1fr;gap:0 24px}
-    .item .src{padding-top:3px}
-    .item .body{grid-column:2}
-  }
-  .cal{margin-top:64px}
-  .cal h2{margin-top:0}
-  .months{display:grid;grid-template-columns:1fr;gap:28px;margin-top:18px}
-  @media (min-width:560px){ .months{grid-template-columns:1fr 1fr} }
-  .month b{display:block;font-size:15px;margin-bottom:8px}
-  .grid{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font-size:14px}
-  .grid span,.grid a{padding:7px 0}
-  .grid .dow{color:var(--faint);font-size:12.5px;opacity:1}
-  .grid span{color:var(--faint);opacity:.55}
-  .grid a{text-decoration:none;color:var(--ink);border-radius:4px}
-  .grid a:hover{background:var(--rule)}
-  .grid a.today{background:var(--ink);color:var(--paper);font-weight:700}
-  .cal p{font-size:13.5px;color:var(--faint);margin:18px 0 0}
-  footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--faint)}
-  footer p{margin:0 0 4px}
-  footer a{color:var(--soft)}
-</style>
+<link rel="preload" href="fonts/KakaoSmallSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <div class="page">
-
   <nav class="top" aria-label="날짜 이동">
     <a href="d-day-28.html">11월 12일 소식 보기</a>
     <a href="index.html">31일 목록</a>
@@ -73,83 +16,83 @@
   </nav>
 
   <h1>11월 13일 금요일,<br>AI 쪽에서 있었던 일</h1>
-  <p class="when">8개 골라 담음 · GeekNews 기준</p>
+  <p class="when">8개 골라 담음</p>
 
   <p class="lede">구글이 <mark>일상 코딩과 에이전트 작업용으로 빠른 Gemini 4 Hydrogen</mark>을 내놓고, Antigravity가 Carbon과 Hydrogen을 알아서 바꿔 쓰게 했다. 개인 컴퓨터에서 도는 1,450억 매개변수 모델 Edge0, Apple의 Foundation Models 프레임워크도 같은 날 나왔다.</p>
 
   <h2>모델과 연구</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>14점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>14점</div>
     <div class="body">
       <h3><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/" target="_blank" rel="noopener">Gemini 4 Hydrogen - 일상적인 코딩과 에이전트 작업을 위한 빠른 실행 모델</a></h3>
       <p>깊은 추론용 Carbon·Argon 아래에서 일상 코딩과 에이전트 작업을 빠르게 처리하는 모델이다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37068" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37068" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>7점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>7점</div>
     <div class="body">
       <h3><a href="https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer" target="_blank" rel="noopener">Edge0-145B - 개인 컴퓨터에서 실행하는 1,450억 매개변수 AI 모델</a></h3>
       <p>Qwen 기반 145B/120B 가중치와 로컬 추론 엔진을 공개해 개인 컴퓨터에서 코딩·에이전트 작업을 돌리게 한다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37100" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37100" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>제품과 도구</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>8점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>8점</div>
     <div class="body">
       <h3><a href="https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/" target="_blank" rel="noopener">Google Antigravity에 Orchestrator 추가, 코딩 중 Carbon과 Hydrogen 자동 전환</a></h3>
       <p>Orchestrator가 한 코딩 세션 안에서도 작업 단계에 따라 Carbon과 Hydrogen을 바꿔 가며 쓴다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37077" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37077" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>4점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>4점</div>
     <div class="body">
       <h3><a href="https://developer.apple.com/foundation-models-framework/" target="_blank" rel="noopener">Foundation Models framework - 온디바이스와 클라우드 LLM을 통합하는 Swift API</a></h3>
       <p>Apple 온디바이스 모델, Private Cloud Compute, Claude, Gemini를 같은 Swift API로 부를 수 있다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37098" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37098" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>7점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>7점</div>
     <div class="body">
       <h3><a href="https://github.com/arcee-ai/nac" target="_blank" rel="noopener">nac - 긴 작업에서 원래 목표를 잃지 않게 하는 에이전트 하네스</a></h3>
       <p>실험·모델 학습·인프라 구축처럼 오래 걸리는 작업이 처음 목표에서 벗어나지 않게 하는 오픈소스 에이전트 하네스다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37085" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37085" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>생각해 볼 글</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>3점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>3점</div>
     <div class="body">
       <h3><a href="https://brunch.co.kr/@17a5cc92f24e4d6/454" target="_blank" rel="noopener">비개발자가 AI에게 일을 맡기며 여기서 물어본 세 가지, 받은 답을 정리했습니다</a></h3>
       <p>영업직 비개발자가 GeekNews에 물었던 질문 세 가지와 받은 답을 정리했다. AI가 쓴 메일 이야기도 들어 있다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37105" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37105" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
-  <article class="item">
-    <div class="src">GeekNews<br>3점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>3점</div>
     <div class="body">
       <h3><a href="https://mercuriusdream.com/loving-controls/" target="_blank" rel="noopener">아모데이 에세이를 패러디해 수출 통제 찬성론을 비꼰 글</a></h3>
       <p>&#x27;Machines of Loving Grace&#x27;를 흉내 내어 극단적 AI 안전론자들이 수출 통제를 무조건 지지한다고 풍자한다.</p>
-      <p class="disc"><a href="https://news.hada.io/topic?id=37088" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
+      <p class="sub"><a href="https://news.hada.io/topic?id=37088" target="_blank" rel="noopener">GeekNews 토론 보기</a></p>
     </div>
   </article>
 
   <h2>국내 개발자가 만든 것</h2>
 
-  <article class="item">
-    <div class="src">GeekNews<br>6점</div>
+  <article class="row item">
+    <div class="side">GeekNews<br>6점</div>
     <div class="body">
       <h3><a href="https://news.hada.io/topic?id=37099" target="_blank" rel="noopener">Show GN: ModelsThatRun - RTX 4090에서 잰 오픈 모델 속도, VRAM, 정확도, 라이선스</a></h3>
       <p>오픈 모델을 RTX 4090 한 장에서 직접 돌려 잰 속도, VRAM, 정확도, 라이선스를 모은 사이트다.</p>
@@ -172,7 +115,7 @@
   </section>
 
   <footer>
-    <p>GeekNews를 중심으로 AI 관련 글을 골라 매일 아침 정리합니다. 제목을 누르면 원문, 아래 링크는 GeekNews 토론으로 갑니다.</p>
+    <p>GeekNews, YouTube, Instagram에서 AI 관련 글을 골라 매일 아침 정리합니다. 제목을 누르면 원문, 아래 링크는 GeekNews 토론으로 갑니다.</p>
     <p class="copy">© 2026 kingsae (<a href="mailto:kingsae1004@gmail.com">kingsae1004@gmail.com</a>)</p>
   </footer>
 </div>
