@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-11",
+ "lede": "전날 한국에 출시된 Meta의 개인 AI 에이전트 Muse가 GeekNews와 YouTube, Instagram에서 함께 화제가 됐다. Anthropic은 업무용 에이전트 **Claude Duet을 연구 프리뷰에서 정식 버전으로 전환해 150여 개국에 내놨고**, 출판사 글항아리는 AI 번역 책에 가짜 번역자를 내세운 일로 판매를 중단했다.",
+ "items": [
+  {
+   "cat": "model",
+   "title": "Jeveration - 비전 언어 모델을 한 번만 실행해 512×512 이미지 생성",
+   "url": "https://carol-lyh.github.io/Jeveration/",
+   "topic": "https://news.hada.io/topic?id=38679",
+   "points": 9,
+   "source": "GeekNews",
+   "desc": "Qwen3.5-4B를 고정한 채 이미지 코드 128개를 한 번에 예측하도록 학습시켜, H200 한 장에서 512×512 이미지를 77.8ms에 만든다. Janus-Pro-7B보다 약 122배 빠르지만 GenEval 점수는 0.74로 그보다 낮다."
+  },
+  {
+   "cat": "product",
+   "title": "Meta, 개인 AI 에이전트 'Muse' 한국 출시",
+   "url": "https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/",
+   "topic": "https://news.hada.io/topic?id=38710",
+   "points": 5,
+   "source": "GeekNews",
+   "desc": "Meta가 12월 10일 Muse를 한국에 내놨다. 사용자마다 전용 클라우드 가상 머신에서 이메일 작성, 양식 입력, 가격 비교 등을 처리하며 11번가·무신사·쏘카·요기요 등 9곳이 출시 파트너로 참여했다. 기본 기능은 무료다."
+  },
+  {
+   "cat": "product",
+   "title": "mirroir-mcp - AI 에이전트가 아이폰 미러링으로 실제 아이폰 앱을 조작하는 MCP 서버",
+   "url": "https://github.com/jfarcand/mirroir-mcp",
+   "topic": "https://news.hada.io/topic?id=38708",
+   "points": 3,
+   "source": "GeekNews",
+   "desc": "Claude Code·Codex·Cursor 같은 에이전트가 Mac의 아이폰 미러링 화면을 OCR로 읽고 탭·입력까지 한다. 아이폰에 앱 설치나 개발자 모드가 필요 없고, 기본은 읽기 전용이다(Apache-2.0)."
+  },
+  {
+   "cat": "industry",
+   "title": "글항아리 출판사, AI로 번역한 책에 가상의 번역자 이름을 붙여 냈다가 판매 중단·전액 환불",
+   "url": "https://x.com/bookpot1/status/2130554718439235585",
+   "topic": "https://news.hada.io/topic?id=38706",
+   "points": 3,
+   "source": "GeekNews",
+   "desc": "10월에 낸 『분열하는 미국』을 AI로 초벌 번역하고 존재하지 않는 번역자와 허위 경력을 표기했다. 출판사는 판매를 멈추고 전액 환불과 재번역을 약속했으며, 윤리 기준을 만들 때까지 신간 출고도 중단한다."
+  },
+  {
+   "cat": "industry",
+   "title": "'해리 포터' 출판사 블룸즈버리, Anthropic 저작권 합의금 첫 지급분 720만 파운드 수령",
+   "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+   "topic": "https://news.hada.io/topic?id=38680",
+   "points": 2,
+   "source": "GeekNews",
+   "desc": "Claude 학습용 불법 복제 도서를 둘러싼 15억 달러 규모 미국 집단소송 합의에서 블룸즈버리가 첫 몫으로 약 123억 원을 받아 작가들과 나눈다. 대상 저작물 48만 2천 건 중 91% 이상에 지급 청구가 들어왔다."
+  },
+  {
+   "cat": "industry",
+   "title": "AI가 드러낸 암호 약점, NSA 권고만 따르지 말고 더 보수적인 암호로 바꾸자는 제안",
+   "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+   "topic": "https://news.hada.io/topic?id=38692",
+   "points": 5,
+   "source": "GeekNews",
+   "desc": "NSA가 AI 기업들의 보고 뒤 양자내성암호 전환을 권고했지만 어떤 알고리듬이 약해졌는지는 밝히지 않았다. 글쓴이는 P-256 곡선이 약해졌다는 해석이 퍼진 상황에서 FrodoKEM·SLH-DSA처럼 안전 여유가 큰 대안을 고르자고 주장한다."
+  },
+  {
+   "cat": "essay",
+   "title": "존 카맥, 창작에 생성형 AI를 반대하는 사람들의 동기를 묻다",
+   "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+   "topic": "https://news.hada.io/topic?id=38669",
+   "points": 8,
+   "source": "GeekNews",
+   "desc": "카맥은 사진·고급 언어처럼 새 도구는 늘 기존 숙련의 가치를 낮췄지만 사회 전체 이익이 더 컸다고 보고, AI 반대는 생계 걱정보다 집단 연대가 판단을 대신한 영향이 크다고 썼다."
+  },
+  {
+   "cat": "essay",
+   "title": "Ask HN: AI로 만들 수 있는 게 늘자 오히려 번아웃이 왔다는 개발자와 대처법",
+   "url": "https://news.ycombinator.com/item?id=50808749",
+   "topic": "https://news.hada.io/topic?id=38618",
+   "points": 14,
+   "source": "GeekNews",
+   "desc": "AI로 구현은 쉬워졌는데 따라갈 변화와 하고 싶은 일이 넘쳐 지쳤다는 질문에, 관심 주제를 두세 개로 줄이기, 에이전트 세션을 여러 개 돌리지 않기, 코딩 없는 날 정하기 같은 답이 달렸다."
+  },
+  {
+   "cat": "showgn",
+   "title": "Show GN: 입찰비서 - 공공입찰 공고 87곳을 모아 참가 자격 판정부터 제안서 초안까지 해 주는 AI 도우미",
+   "url": "https://www.ipchalsec.com",
+   "topic": "https://news.hada.io/topic?id=38704",
+   "points": 2,
+   "source": "GeekNews",
+   "desc": "1인 개발자가 나라장터 등 87곳의 공고를 모아, 면허·지역·실적 조건 충족 여부를 제안요청서 쪽수 근거와 함께 판정하고 배점표 순서에 맞춘 제안서 초안(.hwpx/.docx)과 발표 PPT까지 만들어 주는 서비스를 내놨다."
+  },
+  {
+   "cat": "video",
+   "title": "KBS 자막뉴스: 삼성·젠틀몬스터 AI 안경으로 외국인과 실시간 통역 대화",
+   "url": "https://www.youtube.com/watch?v=KHJutpTpAmw",
+   "topic": "https://www.youtube.com/watch?v=KHJutpTpAmw",
+   "points": null,
+   "source": "YouTube · KBS News",
+   "desc": "12월 10일 출시된 삼성·젠틀몬스터 AI 안경을 쓰고 외국인과 통역 없이 대화하는 장면을 보여 주는 2분짜리 KBS 뉴스. 겉보기와 무게는 보통 안경과 거의 차이가 없다고 소개한다."
+  },
+  {
+   "cat": "video",
+   "title": "Meta Muse 한국 상륙과 국내 AI 비서 '피클', 네이버·쿠팡이 긴장하는 이유",
+   "url": "https://www.youtube.com/watch?v=zTnQ1ENdI50",
+   "topic": "https://www.youtube.com/watch?v=zTnQ1ENdI50",
+   "points": null,
+   "source": "YouTube · 교양이를 부탁해",
+   "desc": "Muse의 한국 출시와 주간 이용자 117만 명을 넘긴 국내 AI 비서 피클을 예로 들어, AI 에이전트가 검색과 쇼핑을 대신하면 네이버·쿠팡 같은 플랫폼이 왜 위협받는지 21분 동안 짚는다."
+  },
+  {
+   "cat": "video",
+   "title": "Anthropic, 업무용 에이전트 Claude Duet 정식 출시",
+   "url": "https://www.instagram.com/claudeai/reel/Dgx9ApQhsxf/",
+   "topic": "https://www.instagram.com/claudeai/reel/Dgx9ApQhsxf/",
+   "points": null,
+   "source": "Instagram · @claudeai",
+   "desc": "먼저 나서서 문서 갱신과 앱 간 소통을 챙기는 업무 에이전트 Claude Duet이 연구 프리뷰를 벗어났다. iOS·Android·Mac·웹으로 150여 개국에서 Pro·Max·Ultra·Team 요금제에 포함되며, EEA·영국·스위스는 아직 빠졌다."
+  },
+  {
+   "cat": "video",
+   "title": "OpenAI, ChatGPT 안의 'dot' 소개 릴스",
+   "url": "https://www.instagram.com/openai/reel/Dgx242EJSJN/",
+   "topic": "https://www.instagram.com/openai/reel/Dgx242EJSJN/",
+   "points": null,
+   "source": "Instagram · @openai",
+   "desc": "OpenAI가 ChatGPT에 생긴 'dot'을 거의 모든 일을 도와주는 존재로 소개하는 짧은 영상을 올렸다. 캡션은 한 문장뿐이라 구체적인 기능 설명은 아직 없다."
+  },
+  {
+   "cat": "video",
+   "title": "Meta Muse 한국 출시 정리와 함께 쓰기 좋은 AI 스킬 25가지",
+   "url": "https://www.instagram.com/p/DgwMXFyEugr/",
+   "topic": "https://www.instagram.com/p/DgwMXFyEugr/",
+   "points": null,
+   "source": "Instagram · @ekke.now",
+   "desc": "Muse가 가상 컴퓨터로 장보기 목록·여행 일정을 만들고 무신사·올리브영 등과 연동해 주문까지 처리한다는 점을 정리하고, 디자인·문서·마케팅·개발·테스트용 스킬 25개를 분야별로 묶었다."
+  }
+ ]
+}
