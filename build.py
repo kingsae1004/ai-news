@@ -45,7 +45,7 @@ def kdate(d, weekday=True):
 
 def item_html(it):
     url = it.get("url") or it["topic"]
-    src = e(it.get("source", "GeekNews"))
+    src = e(it.get("source", "GeekNews")).replace(" · ", "<br>")
     pts = it.get("points")
     side = f"{src}<br>{pts}점" if pts else src
     parts = [

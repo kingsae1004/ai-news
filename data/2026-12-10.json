@@ -58,6 +58,33 @@
    "topic": "https://news.hada.io/topic?id=38681",
    "points": 1,
    "source": "GeekNews"
+  },
+  {
+   "cat": "video",
+   "title": "AI News Briefing - December 9, 2026",
+   "url": "https://www.youtube.com/watch?v=LPCawV26gDM",
+   "topic": "https://www.youtube.com/watch?v=LPCawV26gDM",
+   "points": null,
+   "source": "YouTube",
+   "desc": "12월 9일 하루치 AI 소식을 짧게 묶은 영어 브리핑. Microsoft 브래드 스미스의 AI 통제 경고와 안전장치 5단계 제안으로 시작한다."
+  },
+  {
+   "cat": "video",
+   "title": "장난감 우주선 사진 한 장을 대화만으로 레이싱 게임으로 만든 과정",
+   "url": "https://www.instagram.com/openai/reel/DgtLpt9ytEL/",
+   "topic": "https://www.instagram.com/openai/reel/DgtLpt9ytEL/",
+   "points": null,
+   "source": "Instagram · @openai",
+   "desc": "OpenAI가 Astra와 대화하며 기체, 경쟁 레이서, 부스트 레인까지 갖춘 게임을 만드는 릴스를 올렸다."
+  },
+  {
+   "cat": "video",
+   "title": "소상공인용 Claude 스킬 네 가지 소개",
+   "url": "https://www.instagram.com/claudeai/reel/DgvbNiihy91/",
+   "topic": "https://www.instagram.com/claudeai/reel/DgvbNiihy91/",
+   "points": null,
+   "source": "Instagram · @claudeai",
+   "desc": "월급날 전 현금 흐름 점검, 영상 하나로 뉴스레터와 캐러셀 만들기 등 Claude for Small Business 스킬을 연말 할 일 정리용으로 소개했다."
   }
  ]
 }
