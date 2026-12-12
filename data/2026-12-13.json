@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-13",
+  "lede": "PostHog는 MCP 서버 버그로 시작된 침해 사고에서 **평문으로 남아 있던 AI 제공사 API 키 329개를 탈취당했다**고 밝혔다. Grafana Labs는 관측 업무용 모델 O11y-1 Flash와 에이전트 결과를 채점하는 Gavel-1을 공개했고, 11개 모델이 검색어에 자기 추측을 끼워 넣어 조사 결과를 왜곡한다는 실험도 나왔다. Anthropic은 업무 에이전트 Claude Duet의 하루를 보여 주는 영상을 올렸다.",
+  "items": [
+    {
+      "cat": "model",
+      "title": "Grafana, 대시보드 작성·장애 조사용 O11y-1 Flash와 에이전트 채점 모델 Gavel-1 공개",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "topic": "https://news.hada.io/topic?id=38788",
+      "points": 7,
+      "source": "GeekNews",
+      "desc": "O11y-1 Flash는 Qwen3.8-27B를 Grafana 에이전트 작업 예제 약 1만 2천 개로 미세 조정한 Apache 2.0 모델로, o11y-bench 64개 과제 중 52개(81.3%)를 세 번 모두 성공했다(기존 Qwen3.8-27B 최고 64.1%). Gavel-1은 에이전트 대화가 요청을 해냈는지 판정하며, 내부 점수가 66에서 88로 오르고 판정 시간은 4.5초에서 약 1.1초로 줄었다."
+    },
+    {
+      "cat": "model",
+      "title": "역전파 없이 진화 전략(ES)으로 수십억 파라미터 LLM 전체를 미세조정한 연구",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "topic": "https://news.hada.io/topic?id=38858",
+      "points": 1,
+      "source": "GeekNews",
+      "desc": "연구진은 차원 축소 없이 LLM 전체 파라미터를 진화 전략으로 최적화했고, 개체군 크기 30만으로도 Countdown 과제에서 비교한 강화학습보다 좋은 결과를 얻었다. 강화학습보다 보상 해킹에 덜 취약하고 실행마다 결과가 더 일관됐다고 한다."
+    },
+    {
+      "cat": "product",
+      "title": "Claude Code 플러그인 Atlas로 저장소 구조를 한 장의 지도로 보니 코드 이해가 쉬워졌다는 후기",
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "topic": "https://news.hada.io/topic?id=38794",
+      "points": 30,
+      "source": "GeekNews",
+      "desc": "필자는 Atlas로 오픈소스 하네스 Pi 저장소를 사용자·앱·외부 서비스 상자와 연결선으로 시각화하고, 최근 커밋 100개가 구조 어디를 바꿨는지 확인했다. 긴 텍스트 설명보다 유용했지만 에이전트 루프 위치처럼 깊은 질문에는 시각화가 얕아 CLI로 다시 물어야 했다."
+    },
+    {
+      "cat": "product",
+      "title": "unslop-anything - AI가 만든 티가 나는 UI를 찾아 고치는 코딩 에이전트용 스킬",
+      "url": "https://github.com/erkamyaman/unslop-anything",
+      "topic": "https://news.hada.io/topic?id=38837",
+      "points": 11,
+      "source": "GeekNews",
+      "desc": "Claude Code·Codex·Cursor 등에서 쓰는 MIT 스킬로, 카드 안의 카드나 측정하지 않은 통계, 모바일에 옮긴 햄버거 메뉴, 키보드에 가려지는 입력란 같은 문제를 찾아 파일·줄 번호와 함께 고친다. review로 점검만 하거나 treat로 수정까지 할 수 있다."
+    },
+    {
+      "cat": "product",
+      "title": "AI로 만든 픽셀 아트 게임이 조잡해 보이는 이유와 격자·팔레트·정수 배율 규칙",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "topic": "https://news.hada.io/topic?id=38818",
+      "points": 16,
+      "source": "GeekNews",
+      "desc": "이미지 모델은 픽셀 크기가 제각각인 '픽셀풍' 그림을 만들고, 코딩 에이전트는 2.37배 같은 비정수 확대와 반투명 효과로 픽셀을 깨뜨린다고 짚는다. 640×360 같은 논리 해상도 하나와 제한된 팔레트, 정수 배율 확대를 숫자로 명시해 에이전트에 주라고 권한다."
+    },
+    {
+      "cat": "industry",
+      "title": "PostHog, MCP 서버 버그로 침입당해 AI 제공사 API 키 329개와 고객 321명 정보 유출",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "topic": "https://news.hada.io/topic?id=38856",
+      "points": 1,
+      "source": "GeekNews",
+      "desc": "12월 6일 공격자가 MCP 서버 버그로 내부망에 들어와 폐기 예정 엔드포인트의 SQL 인젝션으로 권한을 올린 뒤, 쿼리 로그와 AI trace에 평문으로 남은 키 329개(Google 250, OpenAI 26, Anthropic 25 등)를 가져갔다. AI Observability 키를 쓰는 2,365개 조직에 키 교체를 요청하고 기능 개발을 잠시 멈췄다."
+    },
+    {
+      "cat": "essay",
+      "title": "'검색 밀수': AI가 답을 먼저 짐작하고 그 숫자로 검색해 조사를 왜곡한다는 실험",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "topic": "https://news.hada.io/topic?id=38853",
+      "points": 1,
+      "source": "GeekNews",
+      "desc": "필자가 시애틀 치료사 요금의 95백분위수를 11개 모델에 1,075번 묻고 검색 1만 3천여 건을 살펴보니, 절반이 넘는 실행에서 예상 가격을 검색어에 넣었다. 답의 평균은 274달러로 Medicare 데이터로 계산한 447달러보다 낮았고, 큰 모델과 높은 추론 수준에서 이런 경향이 더 강했다."
+    },
+    {
+      "cat": "essay",
+      "title": "Addy Osmani \"에이전트에 작은 일만 맡기면 능력의 상한을 알 수 없다\"",
+      "url": "https://x.com/addyosmani/status/2128026328871952420",
+      "topic": "https://news.hada.io/topic?id=38781",
+      "points": 10,
+      "source": "GeekNews",
+      "desc": "전기 모터를 들여오고도 공장 배치를 바꾸지 않아 생산성이 오르지 않았던 1900년대 사례를 들어, 에이전트로 기존 계획을 빨리 하는 대신 '검증된 산출 10배'를 목표로 삼으라고 한다. 되돌리기 비율과 기한 내 폐기 비율을 추적하며 검증 역량만큼만 규모를 늘리라고 권한다."
+    },
+    {
+      "cat": "showgn",
+      "title": "Show GN: Qwen4-35B-A3B의 한국어 답변에 한자·외래 문자가 섞이는 문제를 줄이는 33MB LoRA 어댑터",
+      "url": "https://huggingface.co/darkdarkcocoa/Qwen4-35B-A3B-KoCocoa-rsLoRA",
+      "topic": "https://news.hada.io/topic?id=38863",
+      "points": 2,
+      "source": "GeekNews",
+      "desc": "라우터와 512개 익스퍼트는 그대로 두고 어텐션·MLP에만 rsLoRA를 붙인 Apache-2.0 어댑터로, llama.cpp·vLLM 등에서 --lora 한 줄로 쓴다. KoMT-Bench에서 다른 문자 섞임 비율이 48.8%에서 1.2%로, Belebele 한국어 정답률이 81.0%에서 92.0%로 올랐다고 한다."
+    },
+    {
+      "cat": "showgn",
+      "title": "Show GN: stemseal - 작은 로컬 LLM이 계산을 어림짐작하지 않고 검증된 함수를 불러 쓰게 하는 MCP 서버",
+      "url": "https://github.com/roarose/stemseal",
+      "topic": "https://news.hada.io/topic?id=38847",
+      "points": 2,
+      "source": "GeekNews",
+      "desc": "정답 사례 20개 이상을 통과해 sha256으로 잠근 작은 파이썬 함수('세포')를 모델이 찾아 호출하게 한다. 직접 만든 업무 계산 52문제에서 EXAONE 3.5 7.8B의 정답률이 23%에서 78%로, qwen2.5:3b는 11%에서 66%로 올랐다."
+    },
+    {
+      "cat": "video",
+      "title": "GPT-6.3 Astra를 ChatGPT와 Codex에서 직접 써 보고 6.2와 비교한 리뷰",
+      "url": "https://www.youtube.com/watch?v=bCY33OrYp4s",
+      "topic": "https://www.youtube.com/watch?v=bCY33OrYp4s",
+      "source": "YouTube · AI 겸임교수 이종범",
+      "desc": "AI 겸임교수 이종범 채널이 출시 직후 GPT-6.3 Astra를 ChatGPT와 Codex에서 써 보며 반응이 아쉬웠던 6.2 Astra와 무엇이 달라졌는지, 유료 사용량이 3배로 늘어난 점과 함께 짚는다."
+    },
+    {
+      "cat": "video",
+      "title": "AI가 찾아낸 암호 약점과 NSA 경고, 비트코인 급락의 연관을 천정희 서울대 교수가 설명",
+      "url": "https://www.youtube.com/watch?v=hqY20PzIhOw",
+      "topic": "https://www.youtube.com/watch?v=hqY20PzIhOw",
+      "source": "YouTube · JTBC News",
+      "desc": "JTBC '장르만 채윤경'에서 암호학자 천정희 서울대 교수가 AI가 드러낸 암호 체계의 약점이 무엇인지, NSA가 왜 긴급 경고를 냈고 비트코인 가격이 왜 흔들렸는지를 42분 동안 풀어 준다."
+    },
+    {
+      "cat": "video",
+      "title": "업무 에이전트 Claude Duet과 보낸 하루를 메시지 순서대로 보여 주는 영상",
+      "url": "https://www.instagram.com/claudeai/reel/Dg2ylYdBglp/",
+      "topic": "https://www.instagram.com/claudeai/reel/Dg2ylYdBglp/",
+      "source": "Instagram · @claudeai",
+      "desc": "Anthropic이 연구 프리뷰를 벗어난 Claude Duet이 하루 업무 동안 사용자와 주고받는 메시지를 차례로 보여 준다. iOS·Android·Mac·웹으로 150여 개국에서 쓸 수 있고 EEA·영국·스위스는 다음 출시 대상이라고 밝혔다."
+    }
+  ]
+}
