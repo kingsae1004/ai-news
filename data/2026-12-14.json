@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-14",
+  "lede": "Anthropic은 Claude가 64시간 동안 전갈 독소에 붙는 단백질을 설계했고, **실험실 시험에서 17개가 실제로 독소에 결합했다**고 밝혔다. 아직 독에 대한 시험은 하지 않아 해독제는 아니며, 설계안은 공개됐다. OpenAI는 GPT-6.3 Astra가 영상 속 움직임과 소리를 직접 알아듣고, 프레임을 묶어 처리해 토큰을 덜 쓴다고 소개했다.",
+  "items": [
+    {
+      "cat": "video",
+      "title": "Claude가 64시간 동안 전갈 독소에 붙는 단백질을 설계, 17개가 실험실에서 결합 확인",
+      "url": "https://www.instagram.com/claudeai/reel/Dg5Jn6eBwkc/",
+      "topic": "https://www.instagram.com/claudeai/reel/Dg5Jn6eBwkc/",
+      "source": "Instagram · @claudeai",
+      "desc": "전갈에 쏘여 해마다 3,250명 넘게 숨지고 지금의 해독제는 말 혈액으로 몇 달에 걸쳐 만든다는 문제에서 출발해, Claude가 독소에 결합하는 새 단백질을 설계했고 그중 17개가 실험실 시험에서 결합했다. 실제 독에 대한 시험은 아직이라 해독제는 아니며, 설계안은 다른 연구자들이 쓰도록 공개했다."
+    },
+    {
+      "cat": "video",
+      "title": "GPT-6.3 Astra, 영상 속 움직임과 소리를 직접 인식하고 영상 분석 토큰을 줄였다",
+      "url": "https://www.instagram.com/openai/reel/Dg0xrdszoC2/",
+      "topic": "https://www.instagram.com/openai/reel/Dg0xrdszoC2/",
+      "source": "Instagram · @openai",
+      "desc": "OpenAI가 GPT-6.3 Astra는 처음으로 움직임과 소리를 직접 알아들어, 말투 변화나 화면 밖 소리를 화면 속 상황과 연결할 수 있다고 소개한 릴스다. 영상 프레임을 묶어 처리해 토큰을 덜 쓰므로 분석이 더 빠르고 싸며, 영상·애니메이션 생성과 편집도 크게 나아졌다고 밝혔다."
+    }
+  ]
+}
