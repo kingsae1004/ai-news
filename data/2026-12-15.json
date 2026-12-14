@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-15",
+  "lede": "OpenAI가 말이나 글로 시키면 컴퓨터를 대신 조작하는 **ChatGPT Skydive를 macOS 데스크톱 앱에 내놓았다**. 국내에서는 SKT·KT·카카오가 전 국민에게 무료로 여는 '모두의 AI'가 15일 출시를 앞두고 처음 공개됐고, 이미 ChatGPT를 쓰는 사람이 많은 상황에서 자리 잡을 수 있을지가 함께 다뤄졌다.",
+  "items": [
+    {
+      "cat": "video",
+      "title": "OpenAI, 말이나 글로 지시하면 컴퓨터를 대신 조작하는 ChatGPT 'Skydive' 출시",
+      "url": "https://www.instagram.com/openai/reel/Dg8MyJwT2Eo/",
+      "topic": "https://www.instagram.com/openai/reel/Dg8MyJwT2Eo/",
+      "source": "Instagram · @openai",
+      "desc": "ChatGPT에 원하는 일을 말하거나 입력하면 Skydive가 화면을 직접 조작해 빠르게 처리하는 모습을 보여 준다. macOS용 ChatGPT 데스크톱 앱에서 Pro 사용자(EEA·영국·스위스 제외)와 Business Premium 사용자에게 이날부터 배포된다."
+    },
+    {
+      "cat": "video",
+      "title": "장애가 있는 크리에이터 두 사람이 ChatGPT Skydive로 컴퓨터를 써 본 후기",
+      "url": "https://www.instagram.com/openai/reel/Dg8SDhbzYe9/",
+      "topic": "https://www.instagram.com/openai/reel/Dg8SDhbzYe9/",
+      "source": "Instagram · @openai",
+      "desc": "The Good Bad Things의 Steve Way와 Danny Kurtzman이 음성 지시로 컴퓨터를 다루는 Skydive를 직접 사용해 본 영상이다. 두 사람은 AI가 장애인이 세상을 경험하는 방식을 스스로 다시 쓸 기회가 된다고 말한다."
+    },
+    {
+      "cat": "video",
+      "title": "알래스카 상업 어선 선장이 Claude에게 사업 업무를 맡기고 낚시 시간을 늘린 사례",
+      "url": "https://www.instagram.com/claudeai/reel/Dg78cPvhzmU/",
+      "topic": "https://www.instagram.com/claudeai/reel/Dg78cPvhzmU/",
+      "source": "Instagram · @claudeai",
+      "desc": "알래스카의 1세대 상업 어부이자 Outerseas 선장 Kyle Lee가 사업 관리 업무를 Claude에 맡기는 모습을 소개한다. 그 덕분에 쉬는 날 가족·친구와 즐기는 낚시 시간이 늘었다는 내용이다."
+    },
+    {
+      "cat": "video",
+      "title": "SKT·KT·카카오의 전 국민 무료 AI '모두의 AI', 출시 하루 전 첫 공개",
+      "url": "https://www.youtube.com/watch?v=jTRGyO5ErnU",
+      "topic": "https://www.youtube.com/watch?v=jTRGyO5ErnU",
+      "source": "YouTube · MBC뉴스",
+      "desc": "MBC 뉴스데스크(12월 14일)가 정부 '모두의 AI' 사업으로 SKT(에이닷올)·KT(이음큐브)·카카오(톡톡박사)가 15일 무료로 여는 AI 서비스를 소개한다. 대화만 하는 AI가 아니라 KTX 예매 같은 일을 대신 처리하는 '일하는 AI'를 내세웠다."
+    },
+    {
+      "cat": "video",
+      "title": "이미 ChatGPT를 쓰는 사람이 많은데 '모두의 AI'가 자리 잡을 수 있을지 짚은 리포트",
+      "url": "https://www.youtube.com/watch?v=vCehrsqz3nw",
+      "topic": "https://www.youtube.com/watch?v=vCehrsqz3nw",
+      "source": "YouTube · MBC뉴스",
+      "desc": "MBC 뉴스데스크(12월 14일)가 해외 AI 서비스를 이미 쓰는 이용자가 많은 상황에서 무료 '모두의 AI'가 실제로 쓰일 수 있을지를 따져 본다."
+    }
+  ]
+}
