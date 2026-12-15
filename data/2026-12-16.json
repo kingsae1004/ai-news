@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-16",
+  "lede": "정부와 SKT·카카오·KT가 만든 **전 국민 무료 AI 서비스 '모두의 AI'가 12월 15일 출시**됐고, 첫날 일부 서비스에서 이용 차질이 있었다. Google은 한 대화에서 여러 작업을 백그라운드로 맡기는 Gemini Agent를 한국에도 무료로 내놓기 시작했다. 미국에서는 우려 국가 기관이 만든 오픈 모델을 내려받을 때 신원 등록을 요구하는 법안이 발의돼 반대 캠페인이 열렸다.",
+  "items": [
+    {
+      "cat": "product",
+      "title": "Google Gemini Agent - 한 대화 안에서 여러 작업을 백그라운드로 맡기는 AI 비서, 한국에도 무료 출시",
+      "url": "https://gemini.google/overview/agent/",
+      "topic": "https://news.hada.io/topic?id=38998",
+      "points": 1,
+      "source": "GeekNews",
+      "desc": "Google이 대화를 이어 가면서 여러 작업을 동시에 처리하고, Gmail·캘린더를 바탕으로 아침 브리핑과 일정 충돌·미납 요금 알림을 주는 Gemini Agent를 공개했다. 메시지 전송·예약·결제 전에는 사용자 확인을 받으며, 한국·미국·캐나다·호주의 만 18세 이상 개인 계정에 무료로 순차 제공된다."
+    },
+    {
+      "cat": "industry",
+      "title": "전 국민 무료 AI '모두의 AI' 출시 - SKT·카카오·KT 서비스 3종을 전화·문자·카카오톡·TV로 이용",
+      "url": "https://ai4all.go.kr/",
+      "topic": "https://news.hada.io/topic?id=39035",
+      "points": 1,
+      "source": "GeekNews",
+      "desc": "과기정통부가 국내 모델 기반 무료 AI 3종을 12월 15일 함께 내놓았다. SKT '에이닷올'은 앱 없이 전화(1532-1000)·문자로 공공 증명서 79종 발급을 돕고, 카카오 '톡톡박사'는 카카오톡에서 KTX 예매·HWP 편집을, KT '이음큐브'는 100번 전화와 IPTV에서 부동산·금융 등 7개 분야 상담을 맡는다."
+    },
+    {
+      "cat": "industry",
+      "title": "미 하원 TRACE Act 발의 - 우려 국가 기관이 만든 오픈 모델을 내려받으려면 이름·전화번호 등록, 업로더는 신분증 제출",
+      "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+      "topic": "https://news.hada.io/topic?id=38997",
+      "points": 1,
+      "source": "GeekNews",
+      "desc": "12월 9일 발의된 H.R. 11301은 대상 모델과 그 파인튜닝·양자화 파생 모델을 호스팅하는 사이트가 다운로드 전에 이름·국가·소속·이메일·전화번호를 받고 다운로드 기록과 IP를 보관하도록 한다. 아직 위원회 계류 중이며, OSAI Defense는 이용자 등록 대신 유해 행위를 규제하라며 의원에게 반대 의견을 보내자는 캠페인을 벌인다."
+    },
+    {
+      "cat": "essay",
+      "title": "AI 에이전트가 작업·평가·수정을 반복하게 만드는 '루프 엔지니어링' 9가지 원칙 - 하루 PR 병합 100개→200개 사례",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "topic": "https://news.hada.io/topic?id=39053",
+      "points": 1,
+      "source": "GeekNews",
+      "desc": "Pyn 공동 창업자가 자동 병합 비율을 높여 직접 리뷰는 줄이고 하루 병합 PR을 두 배로 늘린 경험을 정리했다. 처리량은 '사람이 리뷰할 수 있는 수 ÷ (1 − 자동 병합 비율)'로 늘고, 빌드를 10분에서 90초로 줄였으며, 열린 PR 상한·루프당 목적 하나·킬 스위치 같은 원칙 9개를 제시한다."
+    },
+    {
+      "cat": "essay",
+      "title": "Ask HN: AI 때문에 생기는 일자리 불안을 어떻게 다루나 - 댓글 637개에 나온 대처법",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "topic": "https://news.hada.io/topic?id=38991",
+      "points": 8,
+      "source": "GeekNews",
+      "desc": "모델 성능이 계속 오르는 걸 보며 대규모 실직을 걱정하는 개발자의 질문에 달린 답을 주제별로 묶었다. 대인관계·아키텍처 역량 키우기, 뉴스를 끊고 가족·건강에 집중하기, 지출을 줄여 재정 여유 만들기, 전문 상담 받기 등이 주로 나왔다."
+    },
+    {
+      "cat": "showgn",
+      "title": "Show GN: roundtable-agent - 안드로이드 폰의 AI 비서 앱 4개에 같은 질문을 보내 답을 표로 비교하고 토론시키는 도구",
+      "url": "https://github.com/bluelikeness/roundtable-agent",
+      "topic": "https://news.hada.io/topic?id=38896",
+      "points": 1,
+      "source": "GeekNews",
+      "desc": "접근성 기능으로 폰 속 비서 앱(Pickle·Muse·Vooy·Cue)을 열어 메시지를 넣고 답을 읽어 오며, Claude Code가 MCP로 붙어 의장 역할을 한다. 전원에게 묻고 비교하기, 찬반 토론, 회의 모드를 지원하고 결제·예약 확정 전에는 먼저 묻는다(MIT, Docker로 셀프 호스팅)."
+    },
+    {
+      "cat": "video",
+      "title": "KBS 뉴스: '모두의 AI' 출시 첫날, 기차표 예매까지 맡길 수 있지만 일부 서비스는 한때 차질",
+      "url": "https://www.youtube.com/watch?v=4x0XYXGqAAU",
+      "topic": "https://www.youtube.com/watch?v=4x0XYXGqAAU",
+      "source": "YouTube · KBS News",
+      "desc": "KBS 박혜진 기자가 AI 이용 격차를 줄이려는 정부 서비스 '모두의 AI'가 12월 15일 출시돼 AI 비서에게 기차표 예매 같은 일을 맡길 수 있게 됐고, 첫날 일부 서비스에서 이용 차질이 빚어졌다고 전하는 리포트다."
+    },
+    {
+      "cat": "video",
+      "title": "잇섭이 출시 첫날 '모두의 AI'를 직접 써 보고 무료로 얼마나 쓸 만한지 평가한 23분 후기",
+      "url": "https://www.youtube.com/watch?v=5EFodH2XbwM",
+      "topic": "https://www.youtube.com/watch?v=5EFodH2XbwM",
+      "source": "YouTube · ITSub잇섭",
+      "desc": "IT 유튜버 잇섭이 정부 주도로 시작된 국산 무료 AI 서비스 '모두의 AI'를 출시 당일 사용해 보고, 어느 정도까지 활용할 수 있는지 23분 동안 보여 준다."
+    },
+    {
+      "cat": "video",
+      "title": "OpenAI가 모은 GPT-6.3 Astra 활용 사례 - 차 소리만 듣고 고장 진단, 착시 영상 해석, 다크 모드 버튼 디자인",
+      "url": "https://www.instagram.com/openai/p/Dg-L5bdG2z8/",
+      "topic": "https://www.instagram.com/openai/p/Dg-L5bdG2z8/",
+      "source": "Instagram · @openai",
+      "desc": "사람들이 GPT-6.3 Astra로 만든 것을 모은 카드 게시물이다. 한 사용자는 자동차 소리만 들려주고 고장 부위를 묻자 5대 중 4대를 맞혔다고 했고, 멈추면 개가 사라지는 착시 영상을 맞힌 사례와 Astra로 만든 다크 모드 토글 UI도 실렸다."
+    },
+    {
+      "cat": "video",
+      "title": "설치 작가 Boris Acket이 Claude Code로 팬 284대가 움직이는 대형 천 설치 작품을 미리 시뮬레이션한 과정",
+      "url": "https://www.instagram.com/claudeai/reel/Dg-T23yh5K_/",
+      "topic": "https://www.instagram.com/claudeai/reel/Dg-T23yh5K_/",
+      "source": "Instagram · @claudeai",
+      "desc": "천장에 띄운 초경량 천 두 장을 팬 284대로 움직이는 연작 'EINDER'를 위해, 작가가 Claude Code로 천의 움직임을 3D로 시뮬레이션하고 인공 폭풍을 만드는 GLSL 셰이더를 짜서 TouchDesigner 제어 시스템에 넣었다는 영상이다."
+    }
+  ]
+}
