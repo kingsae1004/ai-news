@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-18",
+  "lede": "Mistral이 NVIDIA와 함께 만든 오픈 웨이트 모델 Mistral 5 Nano와 Flash를 프리뷰로 공개했고, Meta는 하위 작업을 병렬로 처리하는 경량 모델 Muse Ember 1.1을 내놨다. Google의 사이버 방어 모델 Gemini Titanium은 **Chromium 테스트에서 이전에 알려지지 않은 취약점 140개를 찾았다.** Anthropic은 Claude와 함께 만든 생물학 가설 카탈로그 Claude Conjectures를 공개하고 검증 연구에 최대 1억 달러를 지원하겠다고 밝혔다.",
+  "items": [
+    {
+      "cat": "model",
+      "title": "Mistral 5 Nano·Flash 프리뷰 공개 - NVIDIA와 함께 만든, 자체 서버에서 돌릴 수 있는 오픈 웨이트 모델",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "topic": "https://news.hada.io/topic?id=39191",
+      "source": "GeekNews",
+      "desc": "Nano는 전체 950억·활성 70억 파라미터로 Hopper GPU 한 장에서 돌고, Flash는 전체 4,220억·활성 240억 파라미터로 Artificial Analysis 지수 40.4점을 받아 오픈 웨이트 모델 상위 5위 안에 들었다. 프리뷰 API 가격은 100만 토큰당 Flash 입력 0.21달러·출력 0.60달러, Nano는 그 절반이며, 가중치는 대형 사업자에게 제한을 둔 수정 MIT 라이선스로 풀린다."
+    },
+    {
+      "cat": "model",
+      "title": "Meta Muse Ember 1.1 - 큰 모델이 계획하고 여러 Ember 에이전트가 하위 작업을 병렬로 처리하는 경량 멀티모달 모델",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "topic": "https://news.hada.io/topic?id=39176",
+      "source": "GeekNews",
+      "desc": "텍스트·이미지·오디오·영상을 다루며 컨텍스트 100만 토큰, 가격은 100만 토큰당 입력 0.07달러·출력 0.35달러다. Meta는 13개 벤치마크 중 12개에서 Claude Haiku 5.5와 GPT-6 Luna를 앞섰다고 밝혔고, Terminal-Bench 점수는 1.0의 41.9에서 54.0으로 올랐다."
+    },
+    {
+      "cat": "model",
+      "title": "Google Gemini Titanium - 취약점 발견부터 패치 생성까지 하는 사이버 방어 전용 모델, 검증된 파트너에게만 제공",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "topic": "https://news.hada.io/topic?id=39125",
+      "points": 4,
+      "source": "GeekNews",
+      "desc": "Chrome 보안팀 테스트에서 비슷한 경쟁 모델보다 검증된 취약점을 5배 많이 찾았고 그중 140개는 처음 발견된 것이었으며, 테스터들은 48시간 만에 제로데이 100개 이상을 보고했다. 가격은 100만 토큰당 입력 6달러·출력 30달러이고 'Fairwind Beacon' 심사를 통과한 파트너만 쓸 수 있다."
+    },
+    {
+      "cat": "model",
+      "title": "가중치를 지워서 LLM을 미세 조정하는 '삭제 튜닝' 실험 - Wordle 정확도 81%로 LoRA(68%)보다 높아",
+      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+      "topic": "https://news.hada.io/topic?id=39137",
+      "points": 5,
+      "source": "GeekNews",
+      "desc": "게이트 가중치 일부(전체의 0.05% 미만)만 0으로 만들어 학습시키는 기법을 Liquid LFM3-1.7B로 시험한 글이다. Wordle 정확도는 삭제 튜닝 81%, 전체 미세 조정 69%, LoRA 68%였지만 학습률을 높이면 원래 능력을 가장 잘 지킨 쪽은 LoRA였고, 필자는 시드를 몇 개만 돌린 결과라고 밝혔다."
+    },
+    {
+      "cat": "product",
+      "title": "Opensky - 음성이나 글로 지시하면 여러 앱을 오가며 컴퓨터를 조작하는 오픈소스 AI 에이전트(OpenAI Skydive 대안)",
+      "url": "https://github.com/saadkamal/opensky",
+      "topic": "https://news.hada.io/topic?id=39128",
+      "points": 10,
+      "source": "GeekNews",
+      "desc": "macOS·Windows·Linux에서 돌아가는 MIT 라이선스 프로그램으로, ChatGPT 구독(Codex)이나 Gemini Live에 붙이거나 Ollama·Whisper로 완전히 오프라인으로 쓸 수 있다. 화면 요소를 먼저 로컬에서 찾아 스크린샷 전송을 줄이며, M3 Max에서 음성 스크롤 명령 반응은 266ms였고 공개 데모 영상(33초)은 실제 73초 걸린 작업을 빠르게 편집한 것이다."
+    },
+    {
+      "cat": "product",
+      "title": "네이버, AI 에이전트 서비스 '버드' 출시 - 대기 등록이나 초대장으로 순차 가입",
+      "url": "https://ebird.ai/about/",
+      "topic": "https://news.hada.io/topic?id=39090",
+      "points": 2,
+      "source": "GeekNews",
+      "desc": "네이버가 직접 개발한 AI 에이전트 '버드'를 공개했다. 바로 모두에게 열지 않고 대기열에 등록하거나 초대장을 받은 사람부터 차례로 가입해 쓰게 했다."
+    },
+    {
+      "cat": "industry",
+      "title": "AI 공격 도구가 오래 방치된 보안 허점을 한꺼번에 파고들면서 기업의 기술 부채가 실제 침해로 이어지고 있다",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "topic": "https://news.hada.io/topic?id=39105",
+      "points": 7,
+      "source": "GeekNews",
+      "desc": "여러 AI 에이전트가 사소한 설정 실수·알려진 취약점·노출된 인증 정보를 엮어 관리자 권한을 얻는 ARTEX류 도구로, 한 공격자가 13시간도 안 돼 미국 정부 서버 81대에 웹셸을 심었다. Hunt Intelligence는 표적의 5~10%가 실제로 뚫린다고 봤고, FBI도 공익 경보를 냈다."
+    },
+    {
+      "cat": "industry",
+      "title": "Google이 Gemini 약관 위반 의심만으로 2인 스타트업의 GCP 프로젝트 전체를 정지시킨 사례",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "topic": "https://news.hada.io/topic?id=39189",
+      "source": "GeekNews",
+      "desc": "소상공인용 전화 음성 에이전트를 만드는 라트비아의 Canarics는 구체적 사유 없이 프로젝트의 모든 API가 막혀 주차 차단기를 여는 음성 에이전트가 6시간 넘게 멈췄다. 이메일에는 답이 없다가 Hacker News에 글을 올린 지 2시간 만에 복구됐고, 회사는 이후 데이터를 Azure와 로컬에 따로 백업하기로 했다."
+    },
+    {
+      "cat": "essay",
+      "title": "AI는 주어진 문제를 푸는 데만 강하고, 어떤 문제를 풀지 찾는 과정은 건너뛴다는 fast.ai Rachel Thomas의 글",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "topic": "https://news.hada.io/topic?id=39132",
+      "points": 7,
+      "source": "GeekNews",
+      "desc": "50년 넘는 연구에서 가장 어려운 단계는 문제를 찾고 정의하는 일이었는데 지금 AI는 이미 정의된 문제만 풀도록 학습된다는 주장이다. 한 시간 동안 구도를 탐색하는 데 오래 쓴 미대생일수록 더 독창적이라는 평가를 받은 실험을 근거로 들며, 목표가 계속 바뀌는 일에는 위임형이 아닌 협업형 에이전트가 필요하다고 말한다."
+    },
+    {
+      "cat": "essay",
+      "title": "LLM으로 기술 부채를 갚을 수 있게 됐는데 기업들은 오히려 저품질 코드를 쌓고 있다는 비판",
+      "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
+      "topic": "https://news.hada.io/topic?id=39038",
+      "points": 19,
+      "source": "GeekNews",
+      "desc": "코드 작성 비용이 내려간 지금 50년간 쌓인 소프트웨어 공학 원칙(기술 부채 관리, 양보다 질)이 속도와 보여 주기식 생산성에 밀리고 있다는 글이다. 방향을 잡는 사람 없이 돌리는 AI는 시스템 복잡도만 키우며, 오래 쓸 핵심 시스템에서는 나중에 치를 비용이 크다고 경고한다."
+    },
+    {
+      "cat": "showgn",
+      "title": "Show GN: Source to Sight - 코드베이스를 파일·심볼·줄 번호까지 검증한 오프라인 HTML 지도로 만들어 주는 에이전트 스킬",
+      "url": "https://github.com/silbaram/source-to-sight",
+      "topic": "https://news.hada.io/topic?id=39167",
+      "points": 1,
+      "source": "GeekNews",
+      "desc": "Claude Code나 Codex에서 실행하면 저장소를 프로젝트 지도·동작 흐름·규칙과 설계 이유 3단계로 정리한 HTML 한 장을 만든다. 실제 파일 경로·심볼 이름·줄 번호를 검증 스크립트로 확인해 지어낸 내용을 줄였고, MIT 라이선스로 공개됐다."
+    },
+    {
+      "cat": "video",
+      "title": "2026년 12월 17일 AI 뉴스 브리핑: 네이버 '버드' 출시와 Gemini Titanium의 취약점 100개 발견",
+      "url": "https://www.youtube.com/watch?v=Xf8z9wVRLjY",
+      "topic": "https://www.youtube.com/watch?v=Xf8z9wVRLjY",
+      "source": "YouTube",
+      "desc": "12월 17일 AI 소식을 4분 35초로 묶은 한국어 브리핑 영상으로, 네이버 AI 에이전트 '버드' 출시와 Google 보안 모델 Gemini Titanium이 취약점 100개 이상을 찾아낸 소식을 앞세웠다."
+    },
+    {
+      "cat": "video",
+      "title": "Anthropic, Claude와 함께 만든 생물학 가설 카탈로그 'Claude Conjectures' 공개와 최대 1억 달러 검증 연구 지원",
+      "url": "https://www.instagram.com/claudeai/reel/DhDt776h6Sh/",
+      "topic": "https://www.instagram.com/claudeai/reel/DhDt776h6Sh/",
+      "source": "Instagram · @claudeai",
+      "desc": "Anthropic 분자생물학 팀이 공개 DNA·단백질 데이터로 Claude와 함께 만든 후보 발견 수만 건 가운데 첫 수백 건을 공개했다. 실험으로 확인되지 않은 가설이라 일부는 틀릴 수 있다고 밝혔고, 대학·비영리 연구실이 직접 검증하도록 최대 1억 달러의 연구비를 내건다."
+    },
+    {
+      "cat": "video",
+      "title": "영화감독 Werner Herzog와 Anthropic 철학자 Amanda Askell이 'AI 모델은 어떤 성격이어야 하나'를 두고 나눈 대담",
+      "url": "https://www.instagram.com/claudeai/p/DhBJup9oBIL/",
+      "topic": "https://www.instagram.com/claudeai/p/DhBJup9oBIL/",
+      "source": "Instagram · @claudeai",
+      "desc": "수십 년간 사람을 다룬 영화를 만들어 온 Herzog와 Claude의 성격을 설계하는 Askell이 뉴욕에서 하룻저녁 동안 AI의 캐릭터가 어떠해야 하는지 이야기한 자리를 소개한 게시물이다."
+    }
+  ]
+}
